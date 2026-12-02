@@ -1,0 +1,160 @@
+{
+  "Hyperlink.externalLinkAltText": {
+    "string": "en una nueva pestaña"
+  },
+  "Hyperlink.externalLinkTitle": {
+    "string": "Se abre en una nueva pestaña"
+  },
+  "dropzone.Dropzone.invalidSizeLessError": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "dropzone.Dropzone.invalidSizeMoreError": {
+    "developer_comment": "",
+    "string": "El archivo debe ser menor que {size} ."
+  },
+  "dropzone.Dropzone.invalidType": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "dropzone.Dropzone.multipleDraggedError": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "dropzone.Dropzone.unexpectedValidationError": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "dropzone.Dropzone.uploadError": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.Alert.closeLabel": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.CardCarousel.scrollToNext": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.CardCarousel.scrollToPrevious": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.ChipCarousel.scrollToNext": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.ChipCarousel.scrollToPrevious": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.BaseSelectionStatus.allSelectedText": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.BaseSelectionStatus.clearSelectionText": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.BaseSelectionStatus.selectAllText": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.BaseSelectionStatus.selectedText": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.BaseSelectionStatus.selectedTextPaginated": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.ExpandAll.collapseAllLabel": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.ExpandAll.expandAllLabel": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.FilterStatus.clearFiltersText": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.RowStatus.statusText": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.SidebarFilters.title": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.DataTable.filtersDropdownTitle": {
+    "developer_comment": "Título del menú desplegable de filtros",
+    "string": "Filtros"
+  },
+  "pgn.DataTable.paginationLabel": {
+    "developer_comment": "Nombre accesible para el elemento de navegación de un componente de paginación",
+    "string": "paginación de tabla"
+  },
+  "pgn.Dropzone.DefaultContent.fileSizeBetween": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.Dropzone.DefaultContent.fileSizeMax": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.Dropzone.DefaultContent.fileSizeMin": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.Dropzone.DefaultContent.fileTypeRestriction": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.Dropzone.DefaultContent.label": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.Dropzone.UploadProgress.cancelLabel": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.Dropzone.UploadProgress.uploadLabel": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.FormAutosuggest.iconButtonClosed": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.FormAutosuggest.iconButtonOpened": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.Modal.closeButon": {
+    "developer_comment": "Nombre accesible para el botón de cerrar en el cuadro de diálogo modal",
+    "string": "cerrar"
+  },
+  "pgn.ProductTour.Checkpoint.bottom-position-text": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.ProductTour.Checkpoint.page-index-text": {
+    "developer_comment": "Índice de página que muestra tu lugar en el ProductTour",
+    "string": "{paso} de {totalSteps}"
+  },
+  "pgn.ProductTour.Checkpoint.top-position-text": {
+    "developer_comment": "",
+    "string": ""
+  },
+  "pgn.ProductTour.checkpointHeader.close": {
+    "developer_comment": "Texto alternativo para cerrar el componente ProductTour",
+    "string": "Cerrar tour"
+  },
+  "pgn.Toast.closeLabel": {
+    "developer_comment": "",
+    "string": ""
+  }
+}
