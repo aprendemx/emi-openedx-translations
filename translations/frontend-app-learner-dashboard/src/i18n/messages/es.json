@@ -24,11 +24,7 @@
   "learner-dash.emailSettings.description": "Los correos electrónicos del curso incluyen información importante sobre su curso proporcionada por los instructores.",
   "learner-dash.emailSettings.nevermind": "No importa",
   "learner-dash.emailSettings.save": "Guardar ajustes",
-<<<<<<< ours
-  "learnerVariantDashboard.menu.dashboard.label": "Panel principal",
-=======
   "learnerVariantDashboard.menu.dashboard.label": "Panel de control",
->>>>>>> theirs
   "learnerVariantDashboard.menu.dashboardPersonal.label": "Personal",
   "learnerVariantDashboard.menu.dashboardSwitch.label": "panel principal de conmutación",
   "learnerVariantDashboard.help.label": "Ayuda",
@@ -148,9 +144,6 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Solicitar crédito",
   "learner-dash.courseCard.banners.credit.viewCredit": "Ver crédito",
   "learner-dash.courseCard.banners.credit.viewDetails": "Ver detalles",
-<<<<<<< ours
-  "learner-dash.page.title": "Estudiante | {siteName}"
-=======
+  "learner-dash.page.title": "Estudiante | {siteName}",
   "learner-dash.emi.tabs.certificates": "Certificados"
->>>>>>> theirs
 }
