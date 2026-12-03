@@ -26,9 +26,11 @@ jobs:
         id: filter
         with:
           list-files: shell
+          predicate-quantifier: "every"
           filters: |
             changedtranslations:
               - 'translations/**/*.${{ matrix.file-type }}'
+              - '!translations/**/es.json'
 
       # Clones the openedx-translations repo
       - name: clone openedx/openedx-translations
@@ -45,7 +47,11 @@ jobs:
         uses: actions/setup-python@v5
         id: setup_python
         with:
+<<<<<<< ours
           python-version: "3.12"
+=======
+          python-version: "3.11"
+>>>>>>> theirs
           cache: pip
           cache-dependency-path: |
             requirements/translations.txt

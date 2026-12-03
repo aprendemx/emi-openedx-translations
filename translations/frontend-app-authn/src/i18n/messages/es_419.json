@@ -145,6 +145,7 @@
   "username.format.validation.message": "Los nombres de usuario solo pueden contener letras (A-Z, a-z), números (0-9), guiones bajos (_) y guiones (-). Los nombres de usuario no pueden contener espacios",
   "registration.request.failure.header": "No pudimos crear tu cuenta.",
   "registration.empty.form.submission.error": "Por favor, verifica tus respuestas y vuelve a intentarlo.",
+<<<<<<< ours
   "registration.request.server.error": "Se ha producido un error. Intenta actualizar la página o comprueba tu conexión a Internet.",
   "registration.rate.limit.error": "Demasiados intentos de registro fallidos. Vuelve a intentarlo más tarde.",
   "registration.tpa.session.expired": "Inscripción usando {provider} ha expirado.",
@@ -159,11 +160,28 @@
   "sign.in": "Iniciar sesión",
   "reset.password.page.title": "Restablecer contraseña | {siteName}",
   "reset.password": "Restablecer mi contraseña",
+=======
+  "registration.request.server.error": "Ocurrió un error. Intenta refrescar la página o verifica tu conexión a internet.",
+  "registration.rate.limit.error": "Demasiados intentos de registro. Inténtalo más tarde.",
+  "registration.tpa.session.expired": "La sesión de registro con {provider} expiró.",
+  "registration.forbidden.username": "",
+  "registration.tpa.authentication.failure": "Lo sentimos, no estás autorizado para acceder a {platform_name} por este medio. Contacta a tu administrador. {lineBreak}{lineBreak}Detalles del error:{lineBreak}{errorMessage}",
+  "terms.of.service.and.honor.code": "Términos del servicio y Código de honor",
+  "privacy.policy": "Política de privacidad",
+  "honor.code": "Código de honor",
+  "terms.of.service": "Términos del servicio",
+  "registration.username.suggestion.label": "Nombres de usuario sugeridos",
+  "did.you.mean.alert.text": "Quizá quisiste decir",
+  "sign.in": "Iniciar sesión",
+  "reset.password.page.title": "Restablecer contraseña | {siteName}",
+  "reset.password": "Restablecer contraseña",
+>>>>>>> theirs
   "reset.password.page.instructions": "Ingresa y confirma tu nueva contraseña.",
   "new.password.label": "Nueva contraseña",
   "confirm.password.label": "Confirmar contraseña",
   "passwords.do.not.match": "Las contraseñas no coinciden",
   "confirm.your.password": "Confirma tu contraseña",
+<<<<<<< ours
   "reset.password.failure.heading": "No hemos podido restablecer tu contraseña.",
   "reset.password.form.submission.error": "Por favor, verifica tus respuestas y vuelve a intentarlo.",
   "reset.server.rate.limit.error": "Demasiadas solicitudes.",
@@ -181,4 +199,22 @@
   "register.page.honor.code": "Acepto las {platformName} {tosAndHonorCode}",
   "register.page.terms.of.service": "Acepto las {platformName} {termsOfService}",
   "error.notfound.page.title": "Página no encontrada | {siteName}"
+=======
+  "reset.password.failure.heading": "No pudimos restablecer tu contraseña.",
+  "reset.password.form.submission.error": "Revisa tus respuestas e inténtalo de nuevo.",
+  "reset.server.rate.limit.error": "Demasiadas solicitudes.",
+  "reset.password.success.heading": "Contraseña restablecida",
+  "reset.password.success": "Tu contraseña se ha restablecido. Inicia sesión en tu cuenta.",
+  "rate.limit.error": "Se produjeron demasiadas solicitudes. Inténtalo más tarde.",
+  "start.learning": "Comienza a aprender",
+  "with.site.name": "con {siteName}",
+  "your.career.turning.point": "El punto de giro de tu carrera",
+  "is.here": "está aquí.",
+  "welcome.to.platform": "¡Bienvenido(a) a {siteName}, {fullName}!",
+  "complete.your.profile.1": "Completa",
+  "complete.your.profile.2": "tu perfil",
+  "register.page.terms.of.service.and.honor.code": "",
+  "register.page.honor.code": "",
+  "register.page.terms.of.service": ""
+>>>>>>> theirs
 }
