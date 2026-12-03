@@ -1,0 +1,220 @@
+# edX translation file.
+# Copyright (C) 2026 EdX
+# This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
+# EdX Team <info@edx.org>, 2026.
+# 
+# Translators:
+# Grant Anderson, 2026
+# Sulaiman Muthanna, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.1a\n"
+"Report-Msgid-Bugs-To: openedx-translation@googlegroups.com\n"
+"POT-Creation-Date: 2023-06-13 08:00+0000\n"
+"PO-Revision-Date: 2026-08-07 10:24+0000\n"
+"Last-Translator: Sulaiman Muthanna, 2026\n"
+"Language-Team: Arabic (https://app.transifex.com/open-edx/teams/6205/ar/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: feedback.py:33
+msgid ""
+"Think about the material, and try to synthesize key lessons learned, as well"
+" as key gaps in our presentation."
+msgstr ""
+"تأمّل المادة المطروحة، وحاول أن تستخلص الدروس الرئيسية، وكذلك الفجوات "
+"الرئيسية في عرضنا التقديمي."
+
+#: feedback.py:43 feedback.py:164
+msgid "Excellent"
+msgstr "ممتاز"
+
+#: feedback.py:43 feedback.py:165
+msgid "Good"
+msgstr "جيد"
+
+#: feedback.py:43 feedback.py:166
+msgid "Average"
+msgstr "متوسط"
+
+#: feedback.py:43 feedback.py:167
+msgid "Fair"
+msgstr "مقبول"
+
+#: feedback.py:43 feedback.py:168
+msgid "Poor"
+msgstr "متدني"
+
+#: feedback.py:78
+msgid "Freeform user prompt"
+msgstr "مستخدم إدخال حر"
+
+#: feedback.py:109
+msgid "Feedback"
+msgstr "الآراء والملاحظات"
+
+#: feedback.py:112
+msgid "Display Name"
+msgstr "الاسم الظاهر"
+
+#: feedback.py:113
+msgid "Provide Feedback"
+msgstr "قدِّم ملاحظاتك"
+
+#: feedback.py:119
+msgid "Thank you for voting!"
+msgstr "نشكرك على تصويتك!"
+
+#: feedback.py:124 templates/html/studio_view.html:25
+msgid "Feedback message"
+msgstr "رسالة آراء وملاحظات"
+
+#: feedback.py:125
+msgid "Thank you for your feedback!"
+msgstr "شكرا لك على ملاحظاتك!"
+
+#: feedback.py:387
+msgid "Please vote!"
+msgstr "صوِّت لطفاً!"
+
+#: static/html/feedback_instructor.html:10
+msgid "Component"
+msgstr "مكون"
+
+#: static/html/feedback_instructor.html:13
+msgid "Number of ratings"
+msgstr "عدد التقييمات"
+
+#: static/html/feedback_instructor.html:19
+msgid "Feedback "
+msgstr "الآراء والملاحظات"
+
+#: static/html/feedback_instructor.html:40
+msgid "Comment"
+msgstr "تعليق"
+
+#: static/html/feedback_instructor.html:40
+msgid "Vote"
+msgstr "تصويت"
+
+#: static/html/feedback_instructor.html:40
+msgid "No vote"
+msgstr "لا يوجد تصويت"
+
+#: templates/html/feedback.html:17
+msgid "Submit Feedback"
+msgstr "أرسِل ملاحظاتك"
+
+#: templates/html/studio_view.html:9
+msgid "Display name"
+msgstr "الاسم الظاهر"
+
+#: templates/html/studio_view.html:12
+msgid "The name of the component."
+msgstr "اسم المكون."
+
+#: templates/html/studio_view.html:35
+msgid "False"
+msgstr "خطأ"
+
+#: templates/html/studio_view.html:36
+msgid "True"
+msgstr "صح"
+
+#: templates/html/studio_view.html:39
+msgid "Whether to show the aggregate report to students."
+msgstr "ما إذا كان سيُعرض التقرير الإجمالي للطلاب."
+
+#: templates/html/studio_view.html:44
+msgid "Freeform prompt"
+msgstr "إدخال حر"
+
+#: templates/html/studio_view.html:52
+msgid "Freeform placeholder"
+msgstr "تلميح الإدخال الحر"
+
+#: templates/html/studio_view.html:55
+msgid "This is shown as grayed out text before the student has answered."
+msgstr "سيظهر هذا النص بلون رمادي قبل أن يُجيب الطالب."
+
+#: templates/html/studio_view.html:60
+msgid "Likert icon set"
+msgstr "مجموعة رموز مقياس ليكرت"
+
+#: templates/html/studio_view.html:62
+msgid "Faces (happy to sad)"
+msgstr "الوجوه (من الوجه السعيد إلى الوجه الحزين)"
+
+#: templates/html/studio_view.html:63
+msgid "Faces (sad to happy)"
+msgstr "الوجوه (من الوجه الحزين إلى الوجه السعيد)"
+
+#: templates/html/studio_view.html:64
+msgid "Numeric"
+msgstr "رقمي"
+
+#: templates/html/studio_view.html:65
+msgid "Stars"
+msgstr "نجوم"
+
+#: templates/html/studio_view.html:68
+msgid "We can either show happy/sad faces, numbers 1-5 or stars."
+msgstr ""
+"يمكننا عرض التقييم باستخدام الوجوه السعيد/الحزين، أو التقييم بالأرقام من 1 "
+"إلى 5، أو التقييم بالنجوم."
+
+#: templates/html/studio_view.html:73
+msgid "Likert prompt"
+msgstr "مقياس ليكرت"
+
+#: templates/html/studio_view.html:81
+msgid "Likert option 1"
+msgstr "الخيار رقم 1 في مقياس ليكرت"
+
+#: templates/html/studio_view.html:84
+msgid "Example: Excellent!"
+msgstr "مثال: ممتاز"
+
+#: templates/html/studio_view.html:89
+msgid "Likert option 2"
+msgstr "الخيار رقم 2 في مقياس ليكرت"
+
+#: templates/html/studio_view.html:92
+msgid "Example: Good"
+msgstr "مثال: جيد"
+
+#: templates/html/studio_view.html:97
+msgid "Likert option 3"
+msgstr "الخيار رقم 2 في مقياس ليكرت"
+
+#: templates/html/studio_view.html:100
+msgid "Example: Average"
+msgstr "مثال: متوسط"
+
+#: templates/html/studio_view.html:105
+msgid "Likert option 4"
+msgstr "الخيار رقم 4 في مقياس ليكرت"
+
+#: templates/html/studio_view.html:108
+msgid "Example: Fair"
+msgstr "مثال: مقبول"
+
+#: templates/html/studio_view.html:113
+msgid "Likert option 5"
+msgstr "الخيار رقم 5 في مقياس ليكرت"
+
+#: templates/html/studio_view.html:116
+msgid "Example: Poor"
+msgstr "على سبيل المثال: متدني"
+
+#: templates/html/studio_view.html:123
+msgid "Save"
+msgstr "احفظ"
+
+#: templates/html/studio_view.html:126
+msgid "Cancel"
+msgstr "ألغِ"

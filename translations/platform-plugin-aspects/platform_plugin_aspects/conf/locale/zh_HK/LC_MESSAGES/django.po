@@ -1,0 +1,48 @@
+# edX translation file.
+# Copyright (C) 2024 EdX
+# This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
+# EdX Team <info@edx.org>, 2024.
+# 
+# Translators:
+# Omar Al-Ithawi <i@omardo.com>, 2026
+# Transifex Bot <>, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.1a\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-30 01:04+0000\n"
+"PO-Revision-Date: 2026-07-06 14:41+0000\n"
+"Last-Translator: Transifex Bot <>, 2026\n"
+"Language-Team: Chinese (Hong Kong) (https://app.transifex.com/open-edx/teams/6205/zh_HK/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_HK\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: settings/common.py:114
+msgid "Course"
+msgstr "課程"
+
+#: settings/common.py:122
+msgid "Graded Subsection"
+msgstr "分級小節"
+
+#: settings/common.py:130
+msgid "Problem"
+msgstr "問題"
+
+#: settings/common.py:138
+msgid "Video"
+msgstr "影片"
+
+#: views.py:179
+#, python-brace-format
+msgid "Invalid usage id: '{usage_id}'"
+msgstr "無效的使用 ID：“{usage_id}”"
+
+#: views.py:208
+#, python-brace-format
+msgid "No dashboard for block type: '{block_type}'"
+msgstr "沒有針對區塊類型「{block_type}」的儀表板"

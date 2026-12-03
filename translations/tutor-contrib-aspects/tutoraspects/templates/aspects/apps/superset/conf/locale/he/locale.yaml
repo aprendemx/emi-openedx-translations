@@ -1,0 +1,356 @@
+en:
+  '% Correct': '% נכון'
+  '% Correct All Attempts': '% ניסיונות נכונים'
+  '% Correct First Attempts': '% ניסיונות נכונים בניסיון הראשון'
+  '% Correct Last Attempts': '% ניסיונות נכונים אחרונים'
+  '% Incorrect': '% שגוי'
+  '% Video Seconds Rewatched': '% משניות הווידאו שנצפו מחדש'
+  '% Video Seconds Watched': '% שנצפו וידאו'
+  ? '<dl>
+
+    <dt>Avg % Correct on 1st Attempt </dt>
+
+    <dd> The average percentage of correct answers on the first attempt of the learners who attempted the problem. </dd>
+
+    </dl>'
+  : |-
+    <dl>
+    <dt>אחוז נכון בממוצע בניסיון הראשון </dt>
+    <dd> האחוז הממוצע של התשובות הנכונות בניסיון הראשון של הלומדים שניסו לפתור את הבעיה. </dd>
+    </dl>
+  Action: פעולה
+  Action Count: ספירת פעולות
+  Action Date: תאריך פעולה
+  Active: פעיל
+  Active Courses: קורסים פעילים
+  Active Learner: לומד פעיל
+  Active Learners: לומדים פעילים
+  Active Users Per Organization: משתמשים פעילים לכל ארגון
+  Active Within Last 7 Days: פעיל ב-7 הימים האחרונים
+  Actor ID: מזהה שחקן
+  Actor Id: מזהה שחקן
+  Actors Count: ספירת שחקנים
+  Approving State: מדינה מאשרת
+  At Risk: בסיכון
+  At-Risk Learners: לומדים בסיכון
+  Attempt: ניסיון
+  Attempted At Least One Problem: ניסיתי לפחות בעיה אחת
+  Attempts: נסיונות
+  Average Score: ציון ממוצע
+  Avg % Correct on 1st Attempt: אחוז נכון בממוצע בניסיון הראשון
+  Avg Attempts: ממוצע ניסיונות
+  Avg Correct Attempts Coursewide: ממוצע ניסיונות נכונים בכל הקורס
+  Avg Correct Attempts by Selected Learners: ממוצע ניסיונות נכונים על ידי לומדים שנבחרו
+  Avg Course Grade: ציון ממוצע בקורס
+  Avg Incorrect Attempts Coursewide: ממוצע ניסיונות שגויים בקורס
+  Avg Incorrect Attempts by Selected Learners: ממוצע ניסיונות שגויים על ידי לומדים שנבחרו
+  Avg Score: ציון ממוצע
+  Avg Video Length (seconds): אורך ממוצע של וידאו (בשניות)
+  COUNT(*): לספור(*)
+  Changed By Fk: שונה על ידי Fk
+  Changed On: השתנה ב-
+  Chart showing the number of Superset actions taken on each chart in the selected time period.: תרשים המציג את מספר פעולות Superset שנעשו בכל תרשים בתקופת הזמן שנבחרה.
+  Chart showing the number of Superset actions taken on each dashboard in the selected time period.: תרשים המציג את מספר פעולות Superset שנעשו בכל לוח בקרה בתקופת הזמן שנבחרה.
+  Chart showing the number of registered users over the selected time period.: תרשים המציג את מספר המשתמשים הרשומים במהלך תקופת הזמן שנבחרה.
+  ClickHouse metrics: מדדי ClickHouse
+  Content Level: רמת תוכן
+  Correct Attempts: ניסיונות נכונים
+  Correct Attempts By Learner: ניסיונות נכונים על ידי לומד
+  Correct Attempts by Selected Learner: ניסיונות נכונים על ידי לומד נבחר
+  Count: ספירה
+  Count of Passing Grades: מספר הציונים העוברים
+  Count of Scores: ספירת נקודות
+  Count of unique users who performed an action in Superset over the selected time period.: ספירת המשתמשים הייחודיים שביצעו פעולה ב-Superset במהלך תקופת הזמן שנבחרה.
+  Count over time of unique users who performed an action in Superset over the selected time period.: ספירה לאורך זמן של משתמשים ייחודיים שביצעו פעולה ב-Superset במהלך תקופת הזמן שנבחרה.
+  Course Comparison Dashboard: השוואת קורסים לוח בקרה
+  Course Dashboard: לוח הבקרה של הקורס
+  Course Data JSON: נתוני קורס JSON
+  Course End: סיום הקורס
+  Course Enrollment Mode Status Cnt: הרשמה למצב מזהה קורס Cnt
+  Course Enrollments Over Time: הרשמות לקורסים לאורך זמן
+  Course Grade: ציון בקורס
+  Course Grade %: אחוז ציון בקורס
+  Course ID: מזהה קורס
+  Course Info: מידע על הקורס
+  Course Information: מידע על הקורס
+  Course Key: מפתח קורס
+  Course Key Short: מפתח קורס קצר
+  Course Metrics: מדדי הקורס
+  Course Name: שם הקורס
+  Course Order: סדר הקורס
+  Course Run: הרצת קורס
+  Course Start: תחילת קורס
+  Course Tag: תגית קורס
+  Course grade: ציון בקורס
+  Course name: שם הקורס
+  Course run: ריצת הקורס
+  Courses: קורסים
+  Courses Cnt: קורסים Cnt
+  Courses Per Organization: קורסים לפי ארגון
+  Coursewide % Correct: אחוז התשובות הנכונות בכל הקורס
+  Coursewide Percent Correct: אחוז התשובות הנכונות בכל הקורס
+  Coursewide averages are based on learners who attempted the problem.: הממוצעים בקורס מבוססים על הלומדים שניסו לפתור את הבעיה.
+  Coursewide percentages are based on learners who attempted the problem.: אחוזים לכל הקורס מבוססים על הלומדים שניסו לפתור את הבעיה.
+  Created: נוצר
+  Created By Fk: נוצר על ידי Fk
+  Created On: נוצר ב
+  Cumulative Enrollments by Track: הרשמות מצטברות לפי מסלול
+  Cumulative Interactions: אינטראקציות מצטברות
+  Current Active Enrollments By Mode: הרשמות אקטיביות נוכחיות לפי מצב
+  Current Enrollees: נרשמים נוכחיים
+  Currently Enrolled Users: משתמשים רשומים כרגע
+  Dashboard ID: מזהה לוח בקרה
+  Dashboard Status: מצב לוח בקרה
+  Dashboard Title: כותרת לוח בקרה
+  Datasource ID: מזהה מקור נתונים
+  Datasource Name: שם מקור הנתונים
+  Datasource Type: סוג מקור נתונים
+  Date: תאריך
+  Description: תיאור
+  Display Name: שם לתצוגה
+  Displays the top 10 highest enrollment courses. Selecting different courses in the filter will display those courses.: מציג את 10 הקורסים הגבוהים ביותר בהרשמה. בחירה בקורסים שונים במסנן תציג את הקורסים הללו.
+  Distribution of Course Grades: חלוקת ציוני הקורס
+  Distribution of Current Course Grade: חלוקת ציון הקורס הנוכחי
+  Dump ID: מזהה dump
+  Duration (Seconds): משך (שניות)
+  Email: דוא"ל
+  Emission Day: יום הפליטה
+  Emission Hour: שעת פליטה
+  Emission Time: זמן פליטה
+  Engagement: מעורבות
+  Enrolled At: רשום ב
+  Enrollees by Enrollment Track: נרשמים לפי מסלול הרשמה
+  Enrollees per Enrollment Track: נרשמים לכל מסלול הרשמה
+  Enrollment: הרשמה
+  Enrollment Counts: הרשמות ספירות
+  Enrollment Date: תאריך הרשמה
+  Enrollment Dates: תאריכי הרשמה
+  Enrollment End: סוף ההרשמה
+  Enrollment Mode: מצב הרשמה
+  Enrollment Start: התחלת הרשמה
+  Enrollment Status: מצב הרשמה
+  Enrollment Track: מסלול הרשמה
+  Enrollment status: מצב הרשמה
+  Enrollment track: מסלול הרשמה
+  Enrollments: הרשמות
+  Event Activity: פעילות אירוע
+  Event ID: מזהה אירוע
+  Event String: מחרוזת אירועים
+  Event Time: זמן אירוע
+  Events Cnt: אירועים Cnt
+  Fail Login Count: ספירת התחברות נכשלה
+  Final Response Results: תוצאות התגובה הסופיות
+  First Name: שם פרטי
+  Full Views: צפיות מלאות
+  Grade Bucket: דלי כיתה
+  Grade Range: טווח כיתה
+  Grade range: טווח ציונים
+  Graded: ניתן ציון
+  Graded Learners: לומדים מדורגים
+  Graded Subsection Engagement: התחייבות מדורגת ל- תת מקטע
+  Graded Subsection Performance: ביצועי תת מקטע מדורגים
+  Help: עזרה
+  Http User Agent: Http User Agent
+  Id: מזהה
+  'In-Context Analytics: Course': 'בתוך-ניתוח הקשר: קורס'
+  'In-Context Analytics: Graded Subsection': 'בתוך-ניתוח הקשר: מדורג תת מקטע'
+  'In-Context Analytics: Problem': 'בתוך-ניתוח הקשר: בעיה'
+  'In-Context Analytics: Video': 'בתוך-ניתוח הקשר: וידאו'
+  Incorrect Attempts: ניסיונות לא נכונים
+  Incorrect Attempts By Learner: ניסיונות שגויים על ידי לומד
+  Incorrect Attempts by Selected Learner: ניסיונות שגויים על ידי לומד נבחר
+  Individual Learner: לומד פרטני
+  Initial Numeric Responses: תגובות מספריות ראשוניות
+  Initial Responses: תגובות ראשוניות
+  Instance Health: בריאות למשל
+  Interaction Type: סוג אינטראקציה
+  Last Course Published: הקורס האחרון שפורסם
+  Last Login: כניסה אחרונה
+  Last Name: שם משפחה
+  Last Received Event: אירוע שהתקבל לאחרונה
+  Last Visit Date: תאריך ביקור אחרון
+  Last Visited: ביקר לאחרונה
+  Last course syncronized: הקורס האחרון מסונכרן
+  Learner Performance: ביצועי הלומד
+  Learner Performance Breakdown: פירוט ביצועי הלומדים
+  Learner Status: מצב לומד
+  Learner Summary: סיכום לומד
+  Learners: לומדים
+  Learners with Passing Grade: לומדים עם ציון עובר
+  Login Count: ספירת כניסה
+  Median Attempts: חציון ניסיונות
+  Median Course Grade: ציון חציון בקורס
+  Memory Usage (KB): שימוש בזיכרון (KB)
+  Memory Usage Mb: שימוש בזיכרון Mb
+  Modified: שונה
+  More details: פרטים נוספים
+  Most-used Charts: התרשימים הנפוצים ביותר
+  Most-used Dashboards: לוחות הבקרה הנפוצים ביותר
+  Name: שם
+  Name Org: שם ארגון
+  Number of Learners: מספר לומדים
+  Number of Learners who Attempted the Problem: מספר הלומדים שניסו את הבעיה
+  Number of Videos: מספר הווידאוים
+  Number of Videos Watched: מספר הווידאוים שנצפו
+  Number of Views across Video Duration: מספר הצפיות במשך הוידאו
+  Object ID: מזהה אובייקט
+  Object Id: מזהה אובייקט
+  Object Type: סוג אובייקט
+  Only available in versions Redwood and later: רק גרסאות של Redwood ואילך זמינות
+  Operator Dashboard: לוח בקרה למפעיל
+  Org: Org
+  Organization: ארגון
+  Organizations: ארגונים
+  Overview: סקירה כללית
+  Page Count: ספירת עמודים
+  Page Engagement Over Time: מעורבות בעמוד לאורך זמן
+  Page Engagement per Section: מעורבות דף לכל מקטע
+  Page Engagement per Section/Subsection: מעורבות עמוד לכל מקטע/תת מקטע
+  Page Engagement per Subsection: מעורבות דף לכל תת מקטע
+  Pages: עמודים
+  Partial Views: צפיות חלקיות
+  Partial and Full Video Views: צפיות וידאו חלקיות ומלאות
+  Passed: עבר
+  Passed/Failed: עבר/נכשל
+  Password: סיסמה
+  Performance: ביצועים
+  Problem Attempts: ניסיונות בעיה
+  Problem Attempts and Results: ניסיונות לפתרון הבעיה ותוצאות
+  Problem Engagement: התמודדות עם בעיות
+  Problem Engagement per Section: מעורבות בעיה לכל מקטע
+  Problem Engagement per Section/Subsection: מעורבות בעיה לכל מקטע/תת מקטע
+  Problem Engagement per Subsection: מעורבות בבעיה לכל תת מקטע
+  Problem Id: מזהה בעיה
+  Problem Link: קישור לבעיה
+  Problem Location and Name: מיקום ושם הבעיה
+  Problem Name: שם בעיה
+  Problem Name With Location: שם בעיה עם מיקום
+  Problem Number: מספר הבעיה
+  Problem Part: חלק הבעיה
+  Problem Results: תוצאות בעיות
+  Problem Results Table: טבלה של תוצאות הבעיות
+  Problems: בעיות
+  Query: שאילתא
+  Query Duration Ms: משך שאילתה Ms
+  Query performance: ביצועי שאילתות
+  Read Rows: קרא שורות
+  Repeat Views: צפיות חוזרות
+  Respondents: משיבים
+  Response: תגובה
+  Response Count: ספירת תגובות
+  Response Numeric: תגובה מספרית
+  Responses: תגובות
+  Result: תוצאה
+  Result Rows: שורות תוצאות
+  Rewatched Time: זמן שצפיתי בו שוב
+  Rownum: Rownum
+  Run Metrics: הפעל מדדים
+  Run Name: הפעל שם
+  Scaled Score: ציון מדורג
+  Score Range: טווח ציונים
+  Section Location and Name: מיקום ושם מקטע
+  Section Name: שם המקטע
+  Section Subsection Video Engagement: מקטע תת מקטע מעורבות וידאו
+  Section Summary: סיכום מקטע
+  Section With Name: מקטע עם שם
+  Section with name: מקטע עם שם
+  Section/Subsection Name: שם מקטע/תת מקטע
+  Section/Subsection Page Enggagement: מעורבות עמוד מקטע/תת מקטע
+  Section/Subsection Problem Engagement: מעורבות בעיית מקטע/תת מקטע
+  Section/Subsection Video Engagement: מקטע/תת מקטע מעורבות וידאו
+  Segment Range: טווח פלחים
+  Segment Start: התחלת פלח
+  Selected Learner % Correct: אחוז התשובות הנכונות של הלומדים הנבחרים
+  Selected Learner % Incorrect: אחוז התלמידים שנבחרו שטעו
+  Selected Learner Percent Correct: אחוז התשובות הנכונות של הלומדים הנבחרים
+  Selected Learner Percent Incorrect: אחוז התלמידים שנבחרו שטעו
+  Selected Learners % Correct: תלמידים נבחרים % תשובות נכונות
+  Selected Learners % Incorrect: לומדים נבחרים % תשובות שגויות
+  Self Paced: קצב אישי
+  Slice ID: מזהה פרוסה
+  Slice Name: שם פרוסה
+  Slowest ClickHouse Queries: שאילתות קליקהאוס האיטיות ביותר
+  Start Position: מיקום התחלה
+  Started At: מתחיל ב
+  Subsection Location and Name: תת מקטע מיקום ושם
+  Subsection Name: שם תת מקטע
+  Subsection Number: תת מקטע מספר
+  Subsection Summary: סיכום תת מקטע
+  Subsection With Name: תת מקטע עם שם
+  Subsection with name: תת מקטע עם שם
+  Success: הצלחה
+  Superset: Superset
+  Superset Active Users: Superset משתמשים פעילים
+  Superset Active Users Over Time: הגדר משתמשים פעילים לאורך זמן
+  Superset Registered Users Over Time: Superset משתמשים רשומים לאורך זמן
+  Tables: טבלאות
+  Tag: תגית
+  Tags: תגיות
+  Tags Str: תגיות Str
+  Time Grain: גרעין זמן
+  Time Last Dumped: הזמן האחרון שנשפך
+  Time Range: טווח זמן
+  Time Stamp: חותמת זמן
+  ? To view the number of views across the duration of a single video, click the name of the video in the Video Link column in table above.
+  : כדי לצפות במספר הצפיות לאורך כל משך הזמן של וידאו יחיד, לחץ על שם הווידאו בעמודת קישור הווידאו בטבלה למעלה.
+  Total: סה"כ
+  Total Avg: סה"כ ממוצע
+  Total Courses: סך הכל קורסים
+  Total Organizations: סך הכל ארגונים
+  Total Views: סך כל הצפיות
+  Unique Viewers: צופים ייחודיים
+  Unique vs. Repeat Views: צפיות ייחודיות לעומת צפיות חוזרות
+  User ID: מזהה משתמש
+  User Info: פרטי משתמש
+  User Name: שם משתמש
+  User Registration Date: תאריך רישום משתמש
+  Username: שם משתמש
+  Value: ערך
+  Verb: פועל
+  Verb ID: מזהה פועל
+  Video Count: וידאו ספירה
+  Video Duration: משך וידאו
+  Video Engagement: מעורבות וידאו
+  Video Engagement per Section: מעורבות וידאו לכל מקטע
+  Video Engagement per Section/Subsection: מעורבות וידאו לכל מקטע/תת מקטע
+  Video Engagement per Subsection: מעורבות וידאו לכל תת מקטע
+  Video Event: אירוע וידאו
+  Video ID: מזהה וידאו
+  Video Id: וידאו מזהה
+  Video Link: קישור לוידאו
+  Video Location and Name: מיקום ושם וידאו
+  Video Name: שם וידאו
+  Video Name Location: וידאו שם מיקום
+  Video Name With Location: שם וידאו עם מיקום
+  Video Number: וידאו מספר
+  Video Position: מיקום וידאו
+  Video Segment Count: ספירת קטעי וידאו
+  Videos: וידאו
+  Viewed All Pages: צפה בכל הדפים
+  Viewed All Videos: צפה בכל הסרטונים
+  Viewed At Least One Page: צפה בעמוד אחד לפחות
+  Viewed At Least One Video: צפו בווידאו אחד לפחות
+  Visited On: ביקר ב-On
+  Visualization Bucket: דלי ויזואליזציה
+  Watched Entire Video: צפה בוידאו כולו
+  Watched Segment Count: ספירת פלחים נצפית
+  Watched Time: זמן צפייה
+  failed: נִכשָׁל
+  graded: דורג
+  honor: כבוד
+  order: הזמנה
+  passed: עבר
+  registered: רשום
+  section_subsection_name: מקטע_subsection_name
+  section_subsection_page_engagement: מקטע_subsection_page_engagement
+  section_subsection_problem_engagement: section_subsection_problem_engagement
+  sort: מיין
+  success: הצלחה
+  ungraded: לא מדורג
+  unregistered: לא רשום
+  verified: מאומת
+  '{{ASPECTS_COURSE_COMPARISON_HELP_MARKDOWN}}': '{{ASPECTS_COURSE_COMPARISON_HELP_MARKDOWN}}'
+  '{{ASPECTS_COURSE_OVERVIEW_HELP_MARKDOWN}}': '{{ASPECTS_COURSE_OVERVIEW_HELP_MARKDOWN}}'
+  '{{ASPECTS_INDIVIDUAL_LEARNER_HELP_MARKDOWN}}': '{{ASPECTS_INDIVIDUAL_LEARNER_HELP_MARKDOWN}}'
+  '{{ASPECTS_LEARNER_GROUPS_HELP_MARKDOWN}}': '{{ASPECTS_LEARNER_GROUPS_HELP_MARKDOWN}}'
+  '{{ASPECTS_OPERATOR_HELP_MARKDOWN}}': '{{ASPECTS_OPERATOR_HELP_MARKDOWN}}'

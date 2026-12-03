@@ -1,0 +1,362 @@
+en:
+  '% Correct': '% Правильно'
+  '% Correct All Attempts': '% Правильно Всі спроби'
+  '% Correct First Attempts': '% Правильно Перші Спроби'
+  '% Correct Last Attempts': '% Правильні Останні спроби'
+  '% Incorrect': '% Невірно'
+  '% Video Seconds Rewatched': '% переглянутих секунд відео'
+  '% Video Seconds Watched': '% переглянутого відео в секундах'
+  ? '<dl>
+
+    <dt>Avg % Correct on 1st Attempt </dt>
+
+    <dd> The average percentage of correct answers on the first attempt of the learners who attempted the problem. </dd>
+
+    </dl>'
+  : |-
+    <dl>
+    <dt>Середній процент правильних відповідей з першої спроби </dt>
+    <dd> Середній процент правильних відповідей з першої спроби серед учнів, які намагалися виконати задачу. </dd>
+    </dl>
+  Action: Дія
+  Action Count: Кількість дій
+  Action Date: Дата дії
+  Active: Активний
+  Active Courses: Активні курси
+  Active Learner: Активний учень
+  Active Learners: Активні учні
+  Active Users Per Organization: Активних користувачів на організацію
+  Active Within Last 7 Days: Активні протягом останніх 7 днів
+  Actor ID: ID актора
+  Actor Id: ID актора
+  Actors Count: Граф акторів
+  Approving State: Держава, що затверджує
+  At Risk: У зоні ризику
+  At-Risk Learners: Учні групи ризику
+  Attempt: Спроба
+  Attempted All Problems: Спроба вирішити всі задачі
+  Attempted At Least One Problem: Спроба принаймні однієї задачі
+  Attempts: Спроби
+  Average Score: Середній бал
+  Avg % Correct on 1st Attempt: Середній % Правильно з першої спроби
+  Avg Attempts: Середня кількість спроб
+  Avg Correct Attempts Coursewide: Середній показник правильних спроб по всьому курсу
+  Avg Correct Attempts by Selected Learners: Середній показник правильних спроб для вибраних учнів
+  Avg Course Grade: Середня оцінка курсу
+  Avg Incorrect Attempts Coursewide: Середній показник неправильних спроб по всьому курсу
+  Avg Incorrect Attempts by Selected Learners: Середнє число неправильних спроб для вибраних учнів
+  Avg Score: Середній бал
+  Avg Video Length (seconds): Середня тривалість відео (секунди)
+  Block ID: Блок ID
+  Block Id: Ідентифікатор блоку
+  COUNT(*): РАХУВАТИ(*)
+  Changed By Fk: Змінено Fk
+  Changed On: Змінено на
+  Chart showing the number of Superset actions taken on each chart in the selected time period.: Діаграма, яка показує кількість дій Superset, виконаних на кожній діаграмі за вибраний період часу.
+  Chart showing the number of Superset actions taken on each dashboard in the selected time period.: Діаграма, яка показує кількість дій Superset, виконаних на кожній інформаційній панелі за вибраний період часу.
+  Chart showing the number of registered users over the selected time period.: Діаграма, яка показує кількість зареєстрованих користувачів за вибраний період часу.
+  ClickHouse: ClickHouse
+  ClickHouse metrics: Показники ClickHouse
+  Content Level: Рівень контенту
+  Correct Attempts: Правильні спроби
+  Correct Attempts By Learner: Правильні спроби учня
+  Correct Attempts by Selected Learner: Правильні спроби вибраного учня
+  Count: Кількість
+  Count of Passing Grades: Підрахунок прохідних балів
+  Count of Scores: Підрахунок балів
+  Count of unique users who performed an action in Superset over the selected time period.: Кількість унікальних користувачів, які виконали дію в Superset протягом вибраного періоду часу.
+  Count over time of unique users who performed an action in Superset over the selected time period.: Підрахунок унікальних користувачів, які виконали дію в Superset протягом вибраного періоду часу.
+  Course Comparison Dashboard: Панель порівняння курсів
+  Course Dashboard: Інформаційна панель Курсу
+  Course Data JSON: Дані курсу JSON
+  Course End: Курс завершено
+  Course Enrollment Mode Status Cnt: Режим запису на курс Cnt
+  Course Enrollments Over Time: Записи на Курс з часом
+  Course Grade: Курс Оцінка
+  Course Grade %: Курс Оцінка %
+  Course ID: Id курсу
+  Course Info: Інформація про Курс
+  Course Information: Інформація про Курс
+  Course Key: Курс Key
+  Course Key Short: Короткий ключ до курсу
+  Course Metrics: Показники Курсу
+  Course Name: Назва курсу
+  Course Order: Замовлення Курс
+  Course Run: Запуск курсу
+  Course Start: Курс розпочнеться
+  Course Tag: Мітка Курсу
+  Course grade: Оцінка курсу
+  Course name: Назва курсу
+  Course run: Запуск курсу
+  Courses: Курси
+  Courses Cnt: Курси Cnt
+  Courses Per Organization: Курси на організацію
+  Coursewide % Correct: В цілому по курсу % Правильно
+  Coursewide Percent Correct: Процент правильних відповідей по всьому курсу
+  Coursewide averages are based on learners who attempted the problem.: Середні показники по курсу базуються на учнях, які намагалися розв'язати задачу.
+  Coursewide percentages are based on learners who attempted the problem.: Проценти по всьому курсу базуються на учнях, які намагалися розв'язати задачу.
+  Created: Створено
+  Created By Fk: Створено Fk
+  Created On: Дата створення
+  Cumulative Enrollments by Track: Сукупні записи за треком
+  Cumulative Interactions: Кумулятивні взаємодії
+  Current Active Enrollments By Mode: Поточні активні записи за режимом
+  Current Enrollees: Поточні записані
+  Currently Enrolled Users: На даний час записані користувачі
+  Dashboard ID: Ідентифікатор приладової панелі
+  Dashboard Status: Стан приладової панелі
+  Dashboard Title: Заголовок інформаційної панелі
+  Datasource ID: ID даних
+  Datasource Name: Назва джерела даних
+  Datasource Type: Тип джерела даних
+  Date: Дата
+  Description: Опис
+  Display Name: Назва, що відображається
+  Displays the top 10 highest enrollment courses. Selecting different courses in the filter will display those courses.: Відображає 10 найкращих курсів з найбільшою кількістю записів. Вибираючи різні курси у фільтрі, ви побачите ці курси.
+  Distribution of Course Grades: Розподіл оцінок за Курс
+  Distribution of Current Course Grade: Розподіл поточної оцінки курсу
+  Dump ID: Дамп ID
+  Duration (Seconds): Тривалість (секунди)
+  Email: Електронна пошта
+  Emission Day: День викиду
+  Emission Hour: Година викиду
+  Emission Time: Час викиду
+  Engagement: Залученість
+  Enrolled At: Записаний Ат
+  Enrollees by Enrollment Track: Реєстратори за треком запису
+  Enrollees per Enrollment Track: Учасники на трек запису
+  Enrollment: Запис
+  Enrollment Counts: Кількість записів підраховується
+  Enrollment Date: Дата запису
+  Enrollment Dates: Дати запису на курс
+  Enrollment End: Кінець запису
+  Enrollment Mode: Режим запису
+  Enrollment Start: Початок запису
+  Enrollment Status: Статус запису
+  Enrollment Track: Трек запису
+  Enrollment status: Статус запису
+  Enrollment track: Запис трек
+  Enrollments: Записи на курс
+  Event Activity: Активність подій
+  Event ID: ID події
+  Event String: Рядок події
+  Event Time: Час події
+  Events Cnt: Події Cnt
+  Fail Login Count: Кількість невдалих спроб входу
+  Final Response Results: Остаточні результати відповіді
+  First Name: Ім'я
+  Full Views: Повні перегляди
+  Grade Bucket: Сортовий Ківш
+  Grade Range: Діапазон оцінок
+  Grade range: Діапазон оцінок
+  Graded: Оцінено
+  Graded Learners: Оцінені Учні
+  Graded Subsection Engagement: Градуйований Підрозділ Залучення
+  Graded Subsection Performance: Оцінено Підрозділ продуктивність
+  Help: Допомога
+  Http User Agent: Агент користувача Http
+  Id: Id
+  'In-Context Analytics: Course': 'В-Контекстна аналітика: Курс'
+  'In-Context Analytics: Graded Subsection': 'в-Контекстна аналітика: Градуйований підрозділ'
+  'In-Context Analytics: Problem': 'В контекстній аналітиці: Задача'
+  'In-Context Analytics: Video': 'В-Контекстна аналітика: Відео'
+  Incorrect Attempts: Неправильні спроби
+  Incorrect Attempts By Learner: Неправильні спроби учня
+  Incorrect Attempts by Selected Learner: Неправильні спроби вибраного учня
+  Individual Learner: Індивідуальний учень
+  Initial Numeric Responses: Початкові числові відповіді
+  Initial Responses: Початкові відповіді
+  Instance Health: Екземпляр Health
+  Interaction Type: Тип взаємодії
+  Last Course Published: Останній Курс опубліковано
+  Last Login: Останній вхід
+  Last Name: Прізвище
+  Last Received Event: Остання отримана подія
+  Last Visit Date: Дата останнього відвідування
+  Last Visited: Останнє відвідування
+  Last course syncronized: Останній курс синхронізувався
+  Learner Performance: Успішність учнів
+  Learner Performance Breakdown: Розподіл успішності учнів
+  Learner Status: Статус учня
+  Learner Summary: Резюме учня
+  Learners: Учні
+  Learners with Passing Grade: Учні з прохідним балом
+  Login Count: Кількість входів
+  Median Attempts: Середні спроби
+  Median Course Grade: Середня оцінка Курсу
+  Memory Usage (KB): Використання пам&#39;яті (КБ)
+  Memory Usage Mb: Використання пам'яті МБ
+  Modified: Змінено
+  More details: Більш детальна інформація
+  Most-used Charts: Найбільш використовувані діаграми
+  Most-used Dashboards: Найчастіше використовувані панелі
+  Name: Ім'я
+  Name Org: Ім'я Org
+  Number of Learners: Кількість Учнів
+  Number of Learners who Attempted the Problem: Кількість учнів, які спробували вирішити задачу
+  Number of Videos: Кількість відеороликів
+  Number of Videos Watched: Кількість переглянутих відео
+  Number of Views across Video Duration: Кількість переглядів в залежності від тривалості відео
+  Object ID: ID об'єкта
+  Object Id: Об'єкт ID
+  Object Type: Тип об&#39;єкта
+  Only available in versions Redwood and later: Доступно лише у версіях Redwood та новіших
+  Operator Dashboard: Приладова панель оператора
+  Org: Орг
+  Organization: Організація
+  Organizations: організації
+  Overview: Огляд
+  Page Count: Кількість сторінок
+  Page Engagement Over Time: Залучення сторінки з часом
+  Page Engagement per Section: Залучення сторінки по Розділу
+  Page Engagement per Section/Subsection: Залучення сторінки до Розділу/Підрозділу
+  Page Engagement per Subsection: Залучення сторінки на підрозділ
+  Pages: Сторінки
+  Partial Views: Часткові види
+  Partial and Full Video Views: Часткові та повні перегляди відео
+  Passed: Пройшов
+  Passed/Failed: Складено/Не складено
+  Password: Пароль
+  Performance: Продуктивність
+  Problem Attempts: Задача спроби
+  Problem Attempts and Results: Спроби задачі та результати
+  Problem Engagement: Задача Залучення
+  Problem Engagement per Section: Залучення до задачі на розділ
+  Problem Engagement per Section/Subsection: Залучення до задачі за Розділом/Підрозділом
+  Problem Engagement per Subsection: Залучення до задачі за підрозділом
+  Problem Id: Задача Id
+  Problem Link: Посилання на задачу
+  Problem Location and Name: Місцеположення задачі та назва
+  Problem Name: Назва завдання
+  Problem Name Location: Задача Назва Місцеположення
+  Problem Name With Location: Назва задачи з місцеположенням
+  Problem Number: Задача Номер
+  Problem Part: Частина задачі
+  Problem Results: Результати задачі
+  Problem Results Table: Таблиця результатів задачі
+  Problems: Задачі
+  Query: Запит
+  Query Duration Ms: Тривалість запиту Ms
+  Query performance: Продуктивність запиту
+  Read Rows: Прочитайте рядки
+  Repeat Views: Повторні перегляди
+  Respondents: Респонденти
+  Response: Відповідь
+  Response Count: Кількість відповідей
+  Response Numeric: Відповідь Числове значення
+  Responses: Відповіді
+  Result: Результат
+  Result Rows: Рядки результатів
+  Rewatched Time: Переглянутий час
+  Rownum: Rownum
+  Run Metrics: Показники виконання
+  Run Name: Назва запуску
+  Scaled Score: Перерахований бал
+  Score Range: Діапазон оцінок
+  Section Location and Name: Місцеположення та назва Розділу
+  Section Name: Розділ Ім'я
+  Section Subsection Video Engagement: Розділ Підрозділ Video Engagement
+  Section Summary: Підсумок розділу
+  Section With Name: Розділ з Назвою
+  Section with name: Розділ з назвою
+  Section/Subsection Name: Ім'я Розділ/Підрозділ
+  Section/Subsection Page Enggagement: Залучення сторінки Розділ/Підрозділ
+  Section/Subsection Problem Engagement: Розділ/підрозділ Задача залучення
+  Section/Subsection Video Engagement: Розділ/Підрозділ Відеозалучення
+  Segment Range: Діапазон сегментів
+  Segment Start: Початок сегмента
+  Selected Learner % Correct: Обраний учень відповів % Правильно
+  Selected Learner % Incorrect: Обраний учень % Неправильно
+  Selected Learner Percent Correct: Процент правильних відповідей вибраних учнів
+  Selected Learner Percent Incorrect: Вибраний відсоток учня неправильно
+  Selected Learners % Correct: Вибрані учні відповіли % Правильно
+  Selected Learners % Incorrect: Вибрані учні % Неправильно
+  Self Paced: Самостійне Складання
+  Slice ID: ID фрагмента
+  Slice Name: Назва фрагмента
+  Slowest ClickHouse Queries: Найповільніші запити ClickHouse
+  Start Position: Початкова позиція
+  Started At: Розпочато в
+  Subsection Location and Name: Місцеположення та ім'я підрозділу
+  Subsection Name: Назва підрозділу
+  Subsection Number: Підрозділ Номер
+  Subsection Summary: Підрозділ Підсумок
+  Subsection With Name: Підрозділ з ім'ям
+  Subsection with name: Підрозділ з ім'ям
+  Success: Успіх
+  Superset: Суперсет
+  Superset Active Users: Супермножина активних користувачів
+  Superset Active Users Over Time: Супермножина активних користувачів з часом
+  Superset Registered Users Over Time: Надмножина зареєстрованих користувачів з часом
+  Tables: Таблиці
+  Tag: Тег
+  Tags: Теги
+  Tags Str: Теги Вулиця
+  Time Grain: Зерно часу
+  Time Last Dumped: Час останнього скидання
+  Time Range: Діапазон часу
+  Time Stamp: Відмітка часу
+  ? To view the number of views across the duration of a single video, click the name of the video in the Video Link column in table above.
+  : Щоб переглянути кількість переглядів за весь час існування одного відео, натисніть на назву відео в колонці "Відеопосилання" в таблиці вище.
+  Total: Всього
+  Total Avg: Загальний середній показник
+  Total Courses: Всього курсів
+  Total Organizations: Всього організацій
+  Total Views: Загальна кількість переглядів
+  Unique Viewers: Унікальні глядачі
+  Unique vs. Repeat Views: Унікальні та повторні перегляди
+  User ID: ID користувача
+  User Info: Інформація про користувача
+  User Name: Ім&#39;я користувача
+  User Registration Date: Дата реєстрації користувача
+  Username: Ім'я користувача
+  Value: Значення
+  Verb: Дієслово
+  Verb ID: Ідентифікатор ID
+  Video Count: Кількість відео
+  Video Duration: Тривалість відео
+  Video Engagement: Відеозалучення
+  Video Engagement per Section: Залучення відео по Розділу
+  Video Engagement per Section/Subsection: Залучення відео за Розділом/Підрозділом
+  Video Engagement per Subsection: Залучення відео по підрозділу
+  Video Event: Відеоподія
+  Video ID: ID відео
+  Video Id: ID відео
+  Video Link: Посилання на відео
+  Video Location and Name: Місцеположення та назва відео
+  Video Name: Ім'я відео
+  Video Name Location: Відео Назва місцеположення
+  Video Name With Location: Назва відео з місцеположенням
+  Video Number: Номер відео
+  Video Position: Позиція відео
+  Video Segment Count: Кількість сегментів відео
+  Videos: Відео
+  Viewed All Pages: Переглянуто всі сторінки
+  Viewed All Videos: Переглянули всі відео
+  Viewed At Least One Page: Переглянуто принаймні одну сторінку
+  Viewed At Least One Video: Переглянуто принаймні одне відео
+  Visited On: Відвідав на
+  Visualization Bucket: Відро візуалізації
+  Watched Entire Video: Переглянуто все відео
+  Watched Segment Count: Переглянута кількість сегментів
+  Watched Time: Час перегляду
+  audit: аудит
+  failed: Не складено
+  graded: оцінено
+  honor: почесний
+  order: порядок
+  passed: пройшов
+  registered: зареєстрований
+  section_subsection_name: назва_підрозділу_розділу
+  section_subsection_page_engagement: розділ_subsection_page_engagement
+  section_subsection_problem_engagement: розділ_підрозділ_проблема_залучення
+  sort: вид
+  success: успіх
+  ungraded: без оцінювання
+  unregistered: незареєстрований
+  verified: перевірено
+  '{{ASPECTS_COURSE_COMPARISON_HELP_MARKDOWN}}': '{{ASPECTS_COURSE_COMPARISON_HELP_MARKDOWN}}'
+  '{{ASPECTS_COURSE_OVERVIEW_HELP_MARKDOWN}}': '{{ASPECTS_COURSE_OVERVIEW_HELP_MARKDOWN}}'
+  '{{ASPECTS_INDIVIDUAL_LEARNER_HELP_MARKDOWN}}': '{{ASPECTS_INDIVIDUAL_LEARNER_HELP_MARKDOWN}}'
+  '{{ASPECTS_LEARNER_GROUPS_HELP_MARKDOWN}}': '{{ASPECTS_LEARNER_GROUPS_HELP_MARKDOWN}}'
+  '{{ASPECTS_OPERATOR_HELP_MARKDOWN}}': '{{ASPECTS_OPERATOR_HELP_MARKDOWN}}'

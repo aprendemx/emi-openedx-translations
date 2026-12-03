@@ -1,0 +1,16 @@
+{
+  "footer.powered.by": "بدعم من Open edX",
+  "footer.revealLinks.more": "المزيد",
+  "footer.trademark.notice": "edX وOpen edX علامتان تجاريتان مسجلتان لشركة edX LLC.",
+  "header.help": "المساعدة",
+  "header.navigation.skipNavLink": "انتقل إلى المحتوى الرئيسي.",
+  "header.user.menu.account": "حساب",
+  "header.user.menu.dashboard": "اللوحة الرئيسية",
+  "header.user.menu.login": "تسجيل الدخول",
+  "header.user.menu.logout": "تسجيل الخروج",
+  "header.user.menu.order.history": "سجل الطلبات",
+  "header.user.menu.profile": "الملف الشخصي",
+  "header.user.menu.register": "إنشاء حساب",
+  "home.content": "محتوى الصفحة الرئيسية.",
+  "org.openedx.frontend.slot.header.courseNavigationBar.tabs.label": "شريط تنقل المساق"
+}

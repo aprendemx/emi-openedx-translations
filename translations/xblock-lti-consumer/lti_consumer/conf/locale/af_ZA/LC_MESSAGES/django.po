@@ -1,0 +1,448 @@
+# edX translation file.
+# Copyright (C) 2026 EdX
+# This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
+# EdX Team <info@edx.org>, 2026.
+# 
+# Translators:
+# Brian Smith, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.1a\n"
+"Report-Msgid-Bugs-To: openedx-translation@googlegroups.com\n"
+"POT-Creation-Date: 2023-06-13 08:00+0000\n"
+"PO-Revision-Date: 2026-08-07 10:24+0000\n"
+"Last-Translator: Brian Smith, 2026\n"
+"Language-Team: Afrikaans (South Africa) (https://app.transifex.com/open-edx/teams/6205/af_ZA/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: af_ZA\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: lti_1p3/extensions/rest_framework/authentication.py:41
+msgid "Missing LTI 1.3 authentication token."
+msgstr "LTI 1.3-stawingtoken ontbreek."
+
+#: lti_1p3/extensions/rest_framework/authentication.py:45
+msgid "Invalid token header. No credentials provided."
+msgstr "Ongeldige tekenopskrif. Geen eiebewyse verskaf nie."
+
+#: lti_1p3/extensions/rest_framework/authentication.py:49
+msgid "Invalid token header. Token string should not contain spaces."
+msgstr "Ongeldige tekenopskrif. Tekenstring moet nie spasies bevat nie."
+
+#: lti_1p3/extensions/rest_framework/authentication.py:57
+msgid "LTI configuration not found."
+msgstr "LTI-opstelling nie gevind nie."
+
+#: lti_1p3/extensions/rest_framework/authentication.py:66
+msgid "Invalid token signature."
+msgstr "Ongeldige tekenhandtekening."
+
+#: lti_xblock.py:134
+msgid "No valid user id found in endpoint URL"
+msgstr "Geen geldige gebruiker-ID in eindpunt-URL gevind nie"
+
+#: lti_xblock.py:262
+msgid "Display Name"
+msgstr "Vertoon Naam"
+
+#: lti_xblock.py:268
+msgid "LTI Consumer"
+msgstr "LTI Verbruiker"
+
+#: lti_xblock.py:281
+msgid "Configuration Type"
+msgstr "Konfigurasie Tipe"
+
+#: lti_xblock.py:293
+msgid "LTI Version"
+msgstr "LTI weergawe"
+
+#: lti_xblock.py:315
+msgid "Lti 1.3 passport ID that points to Lti1p3Passport table"
+msgstr "Lti 1.3 paspoort-ID wat na Lti1p3Passport-tabel wys"
+
+#: lti_xblock.py:318
+msgid "Passport ID for a reusable keys."
+msgstr "Paspoort-ID vir herbruikbare sleutels."
+
+#: lti_xblock.py:341
+msgid "Registered Redirect URIs"
+msgstr "Geregistreerde herlei URI&#39;s"
+
+#: lti_xblock.py:353
+msgid "Tool Public Key Mode"
+msgstr "Gereedskap publieke sleutelmodus"
+
+#: lti_xblock.py:365
+msgid "Tool Keyset URL"
+msgstr "Tool Keyset URL"
+
+#: lti_xblock.py:382
+msgid "Tool Public Key"
+msgstr "Gereedskap publieke sleutel"
+
+#: lti_xblock.py:408
+msgid "Deep linking"
+msgstr "Diep skakeling"
+
+#: lti_xblock.py:414
+msgid "Deep Linking Launch URL"
+msgstr "Diepskakeling-begin-URL"
+
+#: lti_xblock.py:425
+msgid "Disabled"
+msgstr "Gedeaktiveer"
+
+#: lti_xblock.py:454
+msgid "LTI URL"
+msgstr "LTI URL"
+
+#: lti_xblock.py:469
+msgid "Custom Parameters"
+msgstr "Pasgemaakte parameters"
+
+#: lti_xblock.py:554
+msgid ""
+"The score kept in the xblock KVS -- duplicate of the published score in "
+"django DB"
+msgstr ""
+"Die telling gehou in die xblok KVS -- duplikaat van die gepubliseerde "
+"telling in django DB"
+
+#: lti_xblock.py:559
+msgid "Comment as returned from grader, LTI2.0 spec"
+msgstr "Kommentaar soos teruggestuur van gradeerder, LTI2.0-spesifikasie"
+
+#: lti_xblock.py:564
+msgid "Hide External Tool"
+msgstr "Versteek eksterne hulpmiddel"
+
+#: lti_xblock.py:605
+msgid "Send extra parameters"
+msgstr "Stuur ekstra parameters"
+
+#: lti_xblock.py:681
+msgid "Custom Parameters must be a list"
+msgstr "Gepasmaakte parameters moet &#39;n lys wees"
+
+#: lti_xblock.py:688
+msgid "Custom Parameters should be strings in \"x=y\" format."
+msgstr "Gepasmaakte parameters moet stringe in &quot;x=y&quot;-formaat wees."
+
+#: lti_xblock.py:698
+msgid ""
+"Reusable configuration ID must be set when using external config (Example: "
+"\"x:y\")."
+msgstr ""
+"Herbruikbare konfigurasie-ID moet gestel word wanneer eksterne konfigurasie "
+"gebruik word (Byvoorbeeld: &quot;x:y&quot;)."
+
+#: lti_xblock.py:722
+msgid ""
+"The specified LTI ID is not configured in this course's Advanced Settings."
+msgstr ""
+"Die gespesifiseerde LTI ID is nie in hierdie kursus se Gevorderde "
+"Instellings opgestel nie."
+
+#: lti_xblock.py:851 lti_xblock.py:1168
+msgid "Could not get user data for current request"
+msgstr "Kon nie gebruikerdata vir huidige versoek kry nie"
+
+#: lti_xblock.py:891
+msgid ""
+"Could not parse LTI passport: {lti_passport!r}. Should be \"id:key:secret\" "
+"string."
+msgstr ""
+"Kon nie LTI-paspoort ontleed nie: {lti_passport!r}. Moet "
+"&quot;id:key:secret&quot;-string wees."
+
+#: lti_xblock.py:909 lti_xblock.py:923 lti_xblock.py:939
+msgid "Could not get user id for current request"
+msgstr "Kon nie gebruiker-ID vir huidige versoek kry nie"
+
+#: lti_xblock.py:1101
+msgid ""
+"Could not parse custom parameter: {custom_parameter!r}. Should be \"x=y\" "
+"string."
+msgstr ""
+"Kon nie gepasmaakte parameter ontleed nie: {custom_parameter!r}. Moet "
+"&quot;x=y&quot;-string wees."
+
+#: lti_xblock.py:1490
+msgid "[LTI]: Real user not found against anon_id: {}"
+msgstr "[LTI]: Regte gebruiker nie gevind teen anon_id: {}"
+
+#: models.py:61
+msgid "Platform's generated Private key. Keep this value secret."
+msgstr "Platform se gegenereerde privaat sleutel. Hou hierdie waarde geheim."
+
+#: models.py:67
+msgid "Platform's generated Private key ID"
+msgstr "Platform se gegenereerde privaatsleutel-ID"
+
+#: models.py:72
+msgid "Platform's generated JWK keyset."
+msgstr "Platform se gegenereerde JWK-sleutelstel."
+
+#: models.py:78
+msgid "Client ID used by LTI tool"
+msgstr "Kliënt-ID wat deur LTI-nutsding gebruik word"
+
+#: models.py:159
+msgid ""
+"LTI Configuration stored on the model for LTI 1.3 must have a value for one "
+"of lti_1p3_tool_public_key or lti_1p3_tool_keyset_url."
+msgstr ""
+"LTI-konfigurasie wat op die model vir LTI 1.3 gestoor word, moet &#39;n "
+"waarde hê vir een van lti_1p3_tool_public_key of lti_1p3_tool_keyset_url."
+
+#: models.py:203
+msgid "Configuration Stored on XBlock fields"
+msgstr "Konfigurasie gestoor op XBlock-velde"
+
+#: models.py:204
+msgid "Configuration Stored on this model"
+msgstr "Konfigurasie Geberg op hierdie model"
+
+#: models.py:205
+msgid "Configuration Stored on external service"
+msgstr "Konfigurasie gestoor op eksterne diens"
+
+#: models.py:239
+msgid "LTI configuration data."
+msgstr "LTI-konfigurasiedata."
+
+#: models.py:246
+msgid "The URL of the external tool that initiates the launch."
+msgstr "Die URL van die eksterne nutsding wat die bekendstelling begin."
+
+#: models.py:251
+msgid "Client key provided by the LTI tool provider."
+msgstr "Kliëntsleutel verskaf deur die LTI-nutsmiddelverskaffer."
+
+#: models.py:257
+msgid "Client secret provided by the LTI tool provider."
+msgstr "Kliëntgeheim verskaf deur die LTI-nutsmiddelverskaffer."
+
+#: models.py:346
+msgid "LTI Configuration stores on XBlock needs a block location set."
+msgstr "LTI-konfigurasiewinkels op XBlock benodig &#39;n blokliggingstel."
+
+#: models.py:351
+msgid ""
+"LTI Configuration using reusable configuration needs a external ID in "
+"\"x:y\" format."
+msgstr ""
+"LTI-konfigurasie wat herbruikbare konfigurasie gebruik, benodig &#39;n "
+"eksterne ID in &quot;x:y&quot;-formaat."
+
+#: models.py:356
+msgid "LTI Configuration for 1.3 requires passport to be set."
+msgstr "LTI-konfigurasie vir 1.3 vereis dat paspoort gestel moet word."
+
+#: models.py:361
+msgid ""
+"CONFIG_ON_XBLOCK and CONFIG_EXTERNAL are not supported for LTI 1.3 "
+"Proctoring Services."
+msgstr ""
+"CONFIG_ON_XBLOCK en CONFIG_EXTERNAL word nie vir LTI 1.3 Proctoring Services"
+" ondersteun nie."
+
+#: models.py:369
+msgid "Invalid LTI configuration."
+msgstr "Ongeldige LTI-opstelling."
+
+#: plugin/views.py:620
+msgid "The selected content type is not supported by Open edX."
+msgstr "Die gekose inhoudtipe word nie deur Open edX ondersteun nie."
+
+#: plugin/views.py:635
+msgid "You don't have access to save LTI Content Items."
+msgstr "Jy het nie toegang om LTI-inhouditems te stoor nie."
+
+#: plugin/views.py:636
+msgid ""
+"Please check that you have course staff permissions and double check this "
+"block's LTI settings."
+msgstr ""
+"Kontroleer asseblief dat jy kursuspersoneeltoestemmings het en "
+"dubbelkontroleer hierdie blok se LTI-instellings."
+
+#: templates/html/lti-dl/dl_response_error.html:6
+msgid "LTI Deep Linking failed."
+msgstr "LTI-diepskakeling het misluk."
+
+#: templates/html/lti-dl/dl_response_saved.html:6
+msgid "LTI Deep Linking"
+msgstr "LTI-diepskakeling"
+
+#: templates/html/lti-dl/dl_response_saved.html:10
+msgid "The LTI Deep Linking content was successfully saved in the LMS."
+msgstr "Die LTI Deep Link-inhoud is suksesvol in die LBS gestoor."
+
+#: templates/html/lti-dl/dl_response_saved.html:13
+msgid "You can safely close this page now."
+msgstr "Jy kan hierdie bladsy veilig nou toemaak."
+
+#: templates/html/lti_1p3_permission_error.html:10
+msgid "Unauthorized."
+msgstr "Ongemagtig."
+
+#: templates/html/lti_1p3_permission_error.html:13
+msgid ""
+"Students don't have permissions to perform LTI Deep Linking configuration "
+"launches."
+msgstr ""
+"Studente het nie toestemmings om LTI Deep Linking-"
+"konfigurasiebekendstellings uit te voer nie."
+
+#: templates/html/lti_1p3_studio.html:3
+msgid "LTI 1.3 Launches can only be performed from the LMS."
+msgstr "LTI 1.3 Bekendstellings kan slegs vanaf die LMS uitgevoer word."
+
+#: templates/html/lti_1p3_studio.html:7
+msgid ""
+"To set up the LTI integration, you need to register the LMS in the tool with"
+" the information provided below."
+msgstr ""
+"Om die LTI-integrasie op te stel, moet jy die LBS in die instrument "
+"registreer met die inligting wat hieronder verskaf word."
+
+#: templates/html/lti_1p3_studio.html:11
+msgid "Client ID: "
+msgstr "Kliënt-ID: "
+
+#: templates/html/lti_1p3_studio.html:16
+msgid "Deployment ID: "
+msgstr "Ontplooiings-ID: "
+
+#: templates/html/lti_1p3_studio.html:21
+msgid "Keyset URL: "
+msgstr "Sleutelstel-URL: "
+
+#: templates/html/lti_1p3_studio.html:26
+msgid "Access Token URL: "
+msgstr "Toegang Token URL: "
+
+#: templates/html/lti_1p3_studio.html:31
+msgid "Login URL: "
+msgstr "Aanmelding-URL: "
+
+#: templates/html/lti_1p3_studio.html:39
+msgid "Deep Linking is configured on this tool."
+msgstr "Diepskakeling is op hierdie instrument opgestel."
+
+#: templates/html/lti_1p3_studio.html:40
+msgid "The Deep Linking configuration stored is presented below:"
+msgstr "Die Deep Link-konfigurasie wat gestoor is, word hieronder aangebied:"
+
+#: templates/html/lti_1p3_studio.html:45
+msgid "If you run deep linking again, the content above will be replaced."
+msgstr "As jy weer diepskakeling gebruik, sal die inhoud hierbo vervang word."
+
+#: templates/html/lti_1p3_studio.html:49
+msgid "You can configure this tool's content using LTI Deep Linking."
+msgstr ""
+"Jy kan hierdie instrument se inhoud opstel deur LTI Deep Linking te gebruik."
+
+#: templates/html/lti_1p3_studio.html:50
+msgid "To do that, make sure the block is published and click the link below:"
+msgstr ""
+"Om dit te doen, maak seker dat die blok gepubliseer is en klik op die skakel"
+" hieronder:"
+
+#: templates/html/lti_1p3_studio.html:53
+msgid "Deep Linking Launch - Configure tool"
+msgstr "Deep Linking Launch - Stel nutsding op"
+
+#: templates/html/lti_launch.html:27
+msgid "Press to Launch"
+msgstr "Druk om te begin"
+
+#: templates/html/lti_launch_error.html:10
+msgid "There was an error while launching the LTI tool: "
+msgstr "Daar was &#39;n fout tydens die bekendstelling van die LTI-nutsding: "
+
+#: templates/html/lti_launch_error.html:16
+#: templates/html/lti_proctoring_start_error.html:13
+msgid ""
+"If you're seeing this on a live course, please contact the course staff."
+msgstr ""
+"As jy dit op &#39;n regstreekse kursus sien, kontak asseblief die "
+"kursuspersoneel."
+
+#: templates/html/lti_proctoring_start_error.html:10
+msgid "There was an error while starting your LTI proctored assessment."
+msgstr ""
+"Daar was &#39;n fout tydens die begin van jou LTI-gekontroleerde "
+"assessering."
+
+#: templates/html/lti_start_assessment.html:11
+msgid "Sending you back to your exam."
+msgstr "Stuur jou terug na jou eksamen."
+
+#: templates/html/lti_start_assessment.html:15
+msgid "Return to exam."
+msgstr "Keer terug na eksamen."
+
+#: static/js/xblock_lti_consumer.js:143
+msgid "Cancel"
+msgstr "Kanselleer"
+
+#: static/js/xblock_lti_consumer.js:145
+msgid "OK"
+msgstr "OK"
+
+#: static/js/xblock_lti_consumer.js:174
+msgid ""
+"Click OK to have your username, full name, and e-mail address sent to a 3rd "
+"party application."
+msgstr ""
+"Klik OK om jou gebruikersnaam, volle naam en e-posadres na &#39;n "
+"derdeparty-toepassing te stuur."
+
+#: static/js/xblock_lti_consumer.js:178
+msgid ""
+"Click OK to have your username and e-mail address sent to a 3rd party "
+"application."
+msgstr ""
+"Klik OK om jou gebruikersnaam en e-posadres na &#39;n derdeparty-toepassing "
+"te stuur."
+
+#: static/js/xblock_lti_consumer.js:181
+msgid ""
+"Click OK to have your username and full name sent to a 3rd party "
+"application."
+msgstr ""
+"Klik OK om jou gebruikersnaam en volle naam na &#39;n derdeparty-toepassing "
+"te stuur."
+
+#: static/js/xblock_lti_consumer.js:184
+msgid ""
+"Click OK to have your full name and e-mail address sent to a 3rd party "
+"application."
+msgstr ""
+"Klik OK om jou volle naam en e-posadres na &#39;n derdeparty-toepassing te "
+"stuur."
+
+#: static/js/xblock_lti_consumer.js:187
+msgid "Click OK to have your username sent to a 3rd party application."
+msgstr ""
+"Klik OK om jou gebruikersnaam na &#39;n derdeparty-toepassing te stuur."
+
+#: static/js/xblock_lti_consumer.js:189
+msgid "Click OK to have your full name sent to a 3rd party application."
+msgstr "Klik OK om jou volle naam na &#39;n derdeparty-toepassing te stuur."
+
+#: static/js/xblock_lti_consumer.js:191
+msgid "Click OK to have your e-mail address sent to a 3rd party application."
+msgstr "Klik OK om jou e-posadres na &#39;n derdeparty-toepassing te stuur."
+
+#: static/js/xblock_lti_consumer.js:198
+msgid "Click Cancel to return to this page without sending your information."
+msgstr ""
+"Klik Kanselleer om na hierdie bladsy terug te keer sonder om jou inligting "
+"te stuur."

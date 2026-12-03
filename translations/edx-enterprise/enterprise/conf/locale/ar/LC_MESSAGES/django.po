@@ -1,0 +1,1042 @@
+# edX translation file.
+# Copyright (C) 2026 EdX
+# This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
+# EdX Team <info@edx.org>, 2026.
+# 
+# Translators:
+# Brian Smith, 2026
+# Grant Anderson, 2026
+# Sulaiman Muthanna, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.1a\n"
+"Report-Msgid-Bugs-To: openedx-translation@googlegroups.com\n"
+"POT-Creation-Date: 2023-06-13 08:00+0000\n"
+"PO-Revision-Date: 2026-08-07 10:24+0000\n"
+"Last-Translator: Sulaiman Muthanna, 2026\n"
+"Language-Team: Arabic (https://app.transifex.com/open-edx/teams/6205/ar/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: consent/admin/__init__.py:119 enterprise/admin/__init__.py:721
+msgid "Preview (course)"
+msgstr "عايِن (المساق)"
+
+#: consent/models.py:269
+msgid ""
+"Fill in a text for first paragraph of page. The following variables may be "
+"available:<br /><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>platform_name: Name of platform.</li><li>item: A string "
+"which is \"course\" or \"program\" depending on the type of "
+"consent.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li><li>course_start_date: Course start date. Available "
+"when type of consent is course.</li></ul>"
+msgstr ""
+"أدخِل نصاً للفقرة الأولى من الصفحة. قد تكون المتغيرات التالية متاحة:<br "
+"/><ul><li>enterprise_customer_name: اسم عميل المؤسسة.</li><li>platform_name:"
+" اسم المنصة.</li><li>item: سلسلة نصية تكون إمّا \"مساق\" أو \"برنامج\" حسب "
+"نوع الموافقة.</li><li>course_title: عنوان المساق. يكون متاحاً عندما تكون نوع"
+" الموافقة \"مساق\".</li><li>course_start_date: تاريخ بدء المساق. يكون متاحاً"
+" عندما تكون نوع الموافقة \"مساق\".</li></ul>"
+
+#: consent/models.py:279
+msgid ""
+"Fill in a text for policy paragraph at the bottom of page. The following "
+"variables may be available:<br /><ul><li>enterprise_customer_name: A name of"
+" enterprise customer.</li><li>platform_name: Name of platform.</li><li>item:"
+" A string which is \"course\" or \"program\" depending on the type of "
+"consent.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li><li>course_start_date: Course start date. Available "
+"when type of consent is course.</li></ul>"
+msgstr ""
+"أدخِل نصاً لفقرة السياسة في أسفل الصفحة. قد تكون المتغيرات التالية متاحة:<br"
+" /><ul><li>enterprise_customer_name: اسم عميل "
+"المؤسسة.</li><li>platform_name: اسم المنصة.</li><li>item: سلسلة نصية تكون "
+"إمّا \"مساق\" أو \"برنامج\" حسب نوع الموافقة.</li><li>course_title: عنوان "
+"المساق. يكون متاحاً عندما تكون نوع الموافقة "
+"\"مساق\".</li><li>course_start_date: تاريخ بدء المساق. يكون متاحاً عندما "
+"تكون نوع الموافقة \"مساق\".</li></ul>"
+
+#: consent/models.py:289
+msgid ""
+"Fill in a text for left sidebar paragraph. The following variables may be "
+"available:<br /><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>platform_name: Name of platform.</li><li>item: A string "
+"which is \"course\" or \"program\" depending on the type of "
+"consent.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li><li>course_start_date: Course start date. Available "
+"when type of consent is course.</li></ul>"
+msgstr ""
+"أدخِل نصاً لفقرة الشريط الجانبي الأيسر. قد تكون المتغيرات التالية متاحة:<br "
+"/><ul><li>enterprise_customer_name: اسم عميل المؤسسة.</li><li>platform_name:"
+" اسم المنصة.</li><li>item: سلسلة نصية تكون إمّا \"مساق\" أو \"برنامج\" حسب "
+"نوع الموافقة.</li><li>course_title: عنوان المساق. يكون متاحاً عندما تكون نوع"
+" الموافقة \"مساق\".</li><li>course_start_date: تاريخ بدء المساق. يكون متاحاً"
+" عندما تكون نوع الموافقة \"مساق\".</li></ul>"
+
+#: consent/models.py:299
+msgid ""
+"Fill in a text for dialog which appears when user decline to provide "
+"consent. The following variables may be available:<br "
+"/><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>item: A string which is \"course\" or \"program\" "
+"depending on the type of consent.</li><li>course_title: Title of course. "
+"Available when type of consent is course.</li><li>course_start_date: Course "
+"start date. Available when type of consent is course.</li></ul>"
+msgstr ""
+"أدخِل نصاً للحوار الذي يظهر عندما يرفض المستخدم تقديم الموافقة. قد تكون "
+"المتغيرات التالية متاحة:<br /><ul><li>enterprise_customer_name: اسم عميل "
+"المؤسسة.</li><li>item: سلسلة نصية تكون إمّا \"مساق\" أو \"برنامج\" حسب نوع "
+"الموافقة.</li><li>course_title: عنوان المساق. يكون متاحاً عندما تكون نوع "
+"الموافقة \"مساق\".</li><li>course_start_date: تاريخ بدء المساق. يكون متاحاً "
+"عندما تكون نوع الموافقة \"مساق\".</li></ul>"
+
+#: consent/models.py:309
+msgid ""
+"Fill in a text for title of the notification which appears on dashboard when"
+" user decline to provide consent. The following variables may be "
+"available:<br /><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li></ul>"
+msgstr ""
+"أدخِل نصاً لعنوان الإشعار الذي يظهر على اللوحة الرئيسية عندما يرفض المستخدم "
+"تقديم الموافقة. قد تكون المتغيرات التالية متاحة:<br "
+"/><ul><li>enterprise_customer_name: اسم عميل المؤسسة.</li><li>course_title: "
+"عنوان المساق. يكون متاحاً عندما تكون نوع الموافقة \"مساق\".</li></ul>"
+
+#: consent/models.py:318
+msgid ""
+"Fill in a text for message of the notification which appears on dashboard "
+"when user decline to provide consent. The following variables may be "
+"available:<br /><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li></ul>"
+msgstr ""
+"أدخِل نصاً لرسالة الإشعار التي تظهر على اللوحة الرئيسية عندما يرفض المستخدم "
+"تقديم الموافقة. قد تكون المتغيرات التالية متاحة:<br "
+"/><ul><li>enterprise_customer_name: اسم عميل المؤسسة.</li><li>course_title: "
+"عنوان المساق. يكون متاحاً عندما تكون نوع الموافقة \"مساق\".</li></ul>"
+
+#: integrated_channels/canvas/models.py:135
+#: integrated_channels/integrated_channel/models.py:155
+#: integrated_channels/moodle/models.py:163
+#: integrated_channels/sap_success_factors/models.py:198
+msgid ""
+"The maximum number of data items to transmit to the integrated channel with "
+"each request."
+msgstr ""
+"الحد الأقصى لعدد عناصر البيانات لإرسالها إلى القناة المدمجة مع كل طلب."
+
+#: integrated_channels/cornerstone/models.py:311
+msgid "This is the edX course key that is used as a unique identifier."
+msgstr "مفتاح مسىاق إدكس المستخدم كمعرّف فريد."
+
+#: integrated_channels/integrated_channel/management/commands/__init__.py:123
+#, python-brace-format
+msgid "Enterprise customer {uuid} not found, or not active"
+msgstr "لم يُعثر على عميل المؤسسة {uuid}، أو أنّه غير نشط"
+
+#: integrated_channels/integrated_channel/management/commands/reset_sapsf_learner_transmissions.py:31
+msgid "Start date and time in YYYY-MM-DDTHH:MM:SSZ format."
+msgstr "تاريخ ووقت البدء بصيغة YYYY-MM-DDTHH:MM:SSZ."
+
+#: integrated_channels/integrated_channel/management/commands/reset_sapsf_learner_transmissions.py:38
+msgid "End date and time in YYYY-MM-DDTHH:MM:SSZ format."
+msgstr "تاريخ ووقت الانتهاء بصيغة YYYY-MM-DDTHH:MM:SSZ."
+
+#: integrated_channels/integrated_channel/models.py:122
+#: integrated_channels/xapi/models.py:30
+msgid "Enterprise Customer associated with the configuration."
+msgstr "عميل المؤسسة المرتبط بالإعداد."
+
+#: integrated_channels/integrated_channel/models.py:136
+#: integrated_channels/xapi/models.py:40
+msgid "Is this configuration active?"
+msgstr "هل هذه الإعدادات نشطة؟"
+
+#: integrated_channels/integrated_channel/models.py:150
+msgid "Displays course price"
+msgstr "يعرض سعر المساق"
+
+#: integrated_channels/moodle/models.py:55
+msgid "The category ID for what edX courses should be associated with."
+msgstr "معرّف الفئة الذي يجب أن ترتبط به مساقات إدكس."
+
+#: integrated_channels/moodle/models.py:169
+msgid "The maximum grade points for the courses. Default: 100"
+msgstr "الحد الأقصى لدرجات التقييم في المساقات. القيمة الافتراضية: 100"
+
+#: integrated_channels/sap_success_factors/models.py:84
+msgid ""
+"The encrypted OAuth client identifier. It will be encrypted when stored in "
+"the database."
+msgstr ""
+"معرّف عميل OAuth المشفّر. سيكون مشفّراً عندما يُخزن في قاعدة البيانات."
+
+#: integrated_channels/sap_success_factors/models.py:117
+msgid "Base URL of success factors API."
+msgstr ""
+"الرابط الأساسي لواجهة برمجة التطبيقات (API) لسكسس فاكترز (Success factors)."
+
+#: integrated_channels/sap_success_factors/models.py:124
+msgid "Success factors company identifier."
+msgstr "معرّف شركة سكسس فاكترز (Success factors)."
+
+#: integrated_channels/sap_success_factors/models.py:131
+msgid "Success factors user identifier."
+msgstr "معرّف مستخدم سكسس فاكترز (Success factors)."
+
+#: integrated_channels/sap_success_factors/models.py:140
+msgid ""
+"The encrypted OAuth client secret. It will be encrypted when stored in the "
+"database."
+msgstr "سر عميل OAuth المشفّر. سيكون مشفّراً عندما يُخزن في قاعدة البيانات."
+
+#: integrated_channels/sap_success_factors/models.py:179
+msgid "A comma-separated list of additional locales."
+msgstr "قائمة مفصولة بفواصل، باللغات والمناطق الإضافية."
+
+#: integrated_channels/sap_success_factors/models.py:184
+msgid "Include totalHours in the transmitted completion data"
+msgstr "اشمِل إجمالي عدد الساعات في بيانات إتمام المساق المرسلة"
+
+#: enterprise/admin/forms.py:68
+msgid "Enroll these learners in this course"
+msgstr "سجِّل هؤلاء المتعلمين في هذا المساق"
+
+#: enterprise/admin/forms.py:69
+msgid "To enroll learners in a course, enter a course ID."
+msgstr "لتسجيل المتعلمين في مساق معين، أدخِل معرف المساق."
+
+#: enterprise/admin/forms.py:72
+msgid "Course enrollment track"
+msgstr "مسار التسجيل للمساق"
+
+#: enterprise/admin/forms.py:76 enterprise/api/v1/serializers.py:1644
+msgid "Professional Education"
+msgstr "التعليم المهني"
+
+#: enterprise/admin/forms.py:77 enterprise/api/v1/serializers.py:1645
+msgid "Professional Education (no ID)"
+msgstr "التعليم المهني (بلا معرّف)"
+
+#: enterprise/admin/forms.py:79 enterprise/api/v1/serializers.py:1647
+msgid "Honor"
+msgstr "فخري"
+
+#: enterprise/admin/forms.py:84
+msgid "Salesforce Opportunity ID"
+msgstr "معرّف الفرصة على Salesforce"
+
+#: enterprise/admin/forms.py:86
+msgid "Discount percentage for manual enrollment"
+msgstr "نسبة الخصم للانضمام اليدوي"
+
+#: enterprise/admin/forms.py:87
+msgid "Discount percentage should be from 0 to 100"
+msgstr "يجب أن تتراوح نسبة الخصم من 0 إلى 100"
+
+#: enterprise/admin/forms.py:104
+msgid "Send email"
+msgstr "أرسِل بريداً الكترونياً"
+
+#: enterprise/admin/forms.py:311
+msgid "Enter an email address or username."
+msgstr "أدخِل عنوان البريد الإلكتروني أو اسم المستخدم."
+
+#: enterprise/admin/forms.py:315
+msgid "Course"
+msgstr "مساق"
+
+#: enterprise/admin/forms.py:316
+msgid "Enter the course run key."
+msgstr "أدخِل مفتاح نسخة المساق."
+
+#: enterprise/admin/forms.py:524
+msgid ""
+"The specified Identity Provider does not exist. For more information, "
+"contact a system administrator."
+msgstr ""
+"مزوّد الهوية المحدد غير موجود. لمزيد من المعلومات، اتصِل بمسؤول النظام."
+
+#: enterprise/admin/forms.py:613
+#, python-brace-format
+msgid ""
+"\"{data_type}\" data type is not supported for enterprise customer "
+"\"{enterprise_customer.name}\". Please select a different data type."
+msgstr ""
+"نوع البيانات \"{data_type}\" غير مدعوم لعميل المؤسسة "
+"\"{enterprise_customer.name}\". من فضلك اختَر نوع بيانات مختلف."
+
+#: enterprise/admin/views.py:238
+msgid "Successfully requested the Data Sharing consent from learner."
+msgstr "طُلبت الموافقة على مشاركة المعلومات من المتعلم بنجاح."
+
+#: enterprise/admin/views.py:492
+#, python-brace-format
+msgid ""
+"The following learners were already associated with this Enterprise "
+"Customer: {list_of_emails}"
+msgstr ""
+"كان المتعلمون الآتون مرتبطين بالفعل بعميل المؤسسة هذا: {list_of_emails}"
+
+#: enterprise/admin/views.py:502
+#, python-brace-format
+msgid ""
+"The following learners are already associated with another Enterprise "
+"Customer. These learners were not added to {enterprise_customer_name}: "
+"{list_of_emails}"
+msgstr ""
+"إنّ المتعلمين الآتين مرتبطون بالفعل بعميل مؤسسة آخر. لم يُضف هؤلاء المتعلمين"
+" إلى {enterprise_customer_name}: {list_of_emails}"
+
+#: enterprise/admin/views.py:514
+#, python-brace-format
+msgid ""
+"The following duplicate email addresses were not added: {list_of_emails}"
+msgstr "لم تُضَف عنواين البريد الإلكتروني المكررة التالية:{list_of_emails}"
+
+#: enterprise/admin/views.py:919
+#, python-brace-format
+msgid "Email {email} is not associated with Enterprise Customer {ec_name}"
+msgstr "البريد الإلكتروني {email} غير مرتبط بعميل المؤسسة {ec_name}"
+
+#: enterprise/api/utils.py:357
+#, python-brace-format
+msgid ""
+"{token_email} from {token_enterprise_name} has requested {token_number_codes} additional codes. Please reach out to them.\n"
+"Additional Notes:\n"
+"{token_notes}."
+msgstr ""
+"طلب {token_email} من {token_enterprise_name} رموزاً إضافية {token_number_codes} . من فضلك تواصل معهم.\n"
+" ملاحظات إضافية:\n"
+"{token_notes}."
+
+#: enterprise/api/utils.py:364
+#, python-brace-format
+msgid ""
+"{token_email} from {token_enterprise_name} has requested "
+"{token_number_codes} additional codes. Please reach out to them."
+msgstr ""
+"طلب {token_email} من {token_enterprise_name} رموزاً إضافية "
+"{token_number_codes} . من فضلك تواصل معهم."
+
+#: enterprise/api/utils.py:370
+#, python-brace-format
+msgid ""
+"{token_email} from {token_enterprise_name} has requested additional codes. Please reach out to them.\n"
+"Additional Notes:\n"
+"{token_notes}."
+msgstr ""
+"طلب {token_email} من {token_enterprise_name}رموزاً إضافية. من فضلك تواصل معهم.\n"
+" ملاحظات إضافية:\n"
+"{token_notes}."
+
+#: enterprise/api/utils.py:376
+#, python-brace-format
+msgid ""
+"{token_email} from {token_enterprise_name} has requested additional codes. "
+"Please reach out to them."
+msgstr ""
+"طلب {token_email} من {token_enterprise_name} رموزاً إضافية. من فضلك تواصل "
+"معهم."
+
+#: enterprise/api/v1/views/enterprise_subsidy_fulfillment.py:500
+#: enterprise/api/v1/views/enterprise_subsidy_fulfillment.py:554
+#: enterprise_learner_portal/api/v1/views.py:69
+#: enterprise_learner_portal/api/v1/views.py:132
+msgid ""
+"To use this endpoint, this package must be installed in an Open edX "
+"environment."
+msgstr ""
+"لاستخدام نقطة النهاية هذه، يجب أن تُثبَّت هذه الحزمة في بيئة Open edX."
+
+#: enterprise/api_client/discovery.py:60
+#: enterprise/api_client/discovery.py:399 enterprise/utils.py:1642
+msgid ""
+"To get a CatalogIntegration object, this package must be installed in an "
+"Open edX environment."
+msgstr ""
+"للحصول على كائن CatalogIntegration، يجب أن تُثبَّت هذه الحزمة في بيئة Open "
+"edX."
+
+#: enterprise/api_client/discovery.py:65
+msgid ""
+"To parse a Catalog API response, this package must be installed in an Open "
+"edX environment."
+msgstr ""
+"لتحليل استجابة واجهة برمجة التطبيقات (API) الخاصة بالدليل، يجب أن تُثبَّت "
+"هذه الحزمة في بيئة Open edX."
+
+#: enterprise/api_client/discovery.py:413
+msgid "There is no active CatalogIntegration."
+msgstr "لا يوجد CatalogIntegration نشط."
+
+#: enterprise/api_client/ecommerce.py:43
+msgid ""
+"To get a ecommerce_api_client, this package must be installed in an Open edX"
+" environment."
+msgstr ""
+"للحصول على ecommerce_api_client، يجب أن تُثبَّت هذه الحزمة في بيئة Open edX."
+
+#: enterprise/constants.py:25
+#, python-brace-format
+msgid "Welcome to {platform_name}."
+msgstr "مرحباً بك في {platform_name}."
+
+#: enterprise/forms.py:18
+msgid "Enter the organization name"
+msgstr "أدخِل اسم المؤسسة"
+
+#: enterprise/forms.py:60
+msgid "Enterprise not found"
+msgstr "لم يُعثر على المؤسسة"
+
+#: enterprise/forms.py:64
+msgid "Wrong Enterprise"
+msgstr "مؤسسة خاطئة"
+
+#: enterprise/management/commands/migrate_enterprise_catalogs.py:30
+msgid "Username of a user authorized to access the Enterprise Catalog API."
+msgstr ""
+"اسم المستخدم للمستخدم المخول بالوصول إلى واجهة برمجة التطبيقات (API) لدليل "
+"المؤسسة."
+
+#: enterprise/management/commands/migrate_enterprise_catalogs.py:36
+msgid "Comma separated list of uuids of enterprise catalogs to migrate."
+msgstr ""
+"قائمة مفصول بفواصل بالمعرّفات الفريدة (uuids) الخاصة بأدلة المؤسسة التي "
+"يُراد ترحيلها."
+
+#: enterprise/management/commands/update_config_last_errored_at.py:64
+msgid ""
+"\n"
+"    Set error state for configurations.\n"
+"    "
+msgstr ""
+"\n"
+"    عيِّن حالة الخطأ للإعدادات.\n"
+"    "
+
+#: enterprise/models.py:147
+msgid "Enterprise Customer Type"
+msgstr "نوع عميل المؤسسة"
+
+#: enterprise/models.py:148
+msgid "Enterprise Customer Types"
+msgstr "أنواع عملاء المؤسسة"
+
+#: enterprise/models.py:155
+msgid "Specifies enterprise customer type."
+msgstr "يحدد نوع عميل المؤسسة."
+
+#: enterprise/models.py:215 enterprise/models.py:3405
+msgid "Enterprise Customer"
+msgstr "عميل المؤسسة"
+
+#: enterprise/models.py:216
+msgid "Enterprise Customers"
+msgstr "عملاء المؤسسة"
+
+#: enterprise/models.py:223
+msgid "Enterprise Customer name."
+msgstr "اسم عميل المؤسسة."
+
+#: enterprise/models.py:243
+msgid "Hides course price on learning platform course confirmation screen."
+msgstr "اخفِ سعر المساق من شاشة تأكيد المساق في منصة التعلم."
+
+#: enterprise/models.py:287
+msgid ""
+"Allows learners enrolling through learning platforms to select the audit "
+"track."
+msgstr "يتيح للمتعلمين المُسجَّلين عبر منصات التعلّم اختيار مسار المُستمِع."
+
+#: enterprise/models.py:327
+msgid ""
+"If checked, learners and admins will not receive notifications leading up to"
+" the expiration date for learner credit plans. This includes removing the "
+"expiration date from the subsidy box for upcoming expirations. The subsidy "
+"summary box will not display for expired plans. Other notifications "
+"signaling the expiration (and loss of usability) itself will still appear."
+msgstr ""
+"إذا حُدد هذا الخيار، فلن يتلقى المتعلمون والمسؤولون إشعارات في الفترة التي "
+"تسبق تاريخ انتهاء صلاحية خطط الساعات الدراسية المعتمدة للمتعلم. بما في ذلك "
+"إزالة تاريخ انتهاء الصلاحية من صندوق الدعم لتواريخ الانتهاء القادمة. لن "
+"يُعرض صندوق ملخص الدعم للخطط منتهية الصلاحية. وستبقى الإشعارات الأخرى التي "
+"تُشير إلى انتهاء الصلاحية (وفقدان قابلية الاستخدام) ظاهرةً."
+
+#: enterprise/models.py:415
+msgid ""
+"If checked, the learners will be able to see the pathways on the learner "
+"portal dashboard."
+msgstr ""
+"إذا حُدد هذا الخيار، فسيتمكن المتعلمون من رؤية المسارات في اللوحة الرئيسية "
+"لبوابة المتعلم."
+
+#: enterprise/models.py:438
+msgid ""
+"If checked, search will be replaced with one academy on enterprise learner "
+"portal."
+msgstr ""
+"إذا حُدد، فسيُتبدل البحث بأكاديمية واحدة في بوابة المتعلم الخاصة بالمؤسسة."
+
+#: enterprise/models.py:508
+msgid "Specifies the default language for learners of the organization."
+msgstr "يحدّد اللغة الافتراضية للمتعلمي المؤسسة."
+
+#: enterprise/models.py:537
+msgid ""
+"Text shown on the learner portal dashboard for customer specific purposes. "
+"Open HTML field."
+msgstr ""
+"نص يظهر على اللوحة الرئيسية لبوابة المتعلم لأغراض خاصة بالعميل. افتح حقل "
+"HTML."
+
+#: enterprise/models.py:1109
+msgid "Enterprise Customer Learner"
+msgstr "متعلم عميل المؤسسة"
+
+#: enterprise/models.py:1110
+msgid "Enterprise Customer Learners"
+msgstr "متعلمو عملاء المؤسسة"
+
+#: enterprise/models.py:1739
+msgid "Logo images must be in .png format."
+msgstr "يجب أن تكون صور الشعار بصيغة png."
+
+#: enterprise/models.py:1766
+msgid "Branding Configuration"
+msgstr "إعداد العلامة التجارية"
+
+#: enterprise/models.py:1767
+msgid "Branding Configurations"
+msgstr "إعدادات العلامة التجارية"
+
+#: enterprise/models.py:2389
+msgid ""
+"Whether the enterprise subsidy is revoked, e.g., when a user's license is "
+"revoked."
+msgstr ""
+"ما إذا كان قد أُلغي الدعم المالي المؤسسة، على سبيل المثال، عند إلغاء ترخيص "
+"المستخدم."
+
+#: enterprise/models.py:2550
+msgid "The customer for which this default enrollment will be realized."
+msgstr "العميل الذي سيُنفّذ التسجيل الافتراضي له."
+
+#: enterprise/models.py:2559
+msgid "The type of content (e.g. a course vs. a course run)."
+msgstr "نوع المحتوى (مثلاً: مساق مقابل نسخة المساق)."
+
+#: enterprise/models.py:2567
+msgid ""
+"A course or course run that related users should be automatically enrolled "
+"into."
+msgstr ""
+"المساق أو نسخة المساق الذي يجب على المستخدمين المرتبطين به أن يسجّلوا "
+"تلقائياً فيه."
+
+#: enterprise/models.py:2739
+#, python-brace-format
+msgid ""
+"A default enrollment intention with this enterprise customer and content key"
+" already exists, but is soft-deleted. Please restore it <a "
+"href=\"{existing_record_admin_url}\">here</a>."
+msgstr ""
+"يوجد نية تسجيل افتراضية بالفعل مع عميل المؤسسة هذا ومفتاح المحتوى، لكنها "
+"محذوفة بشكل مؤقت. يرجى استعادتها من <a "
+"href=\"{existing_record_admin_url}\">هنا</a>."
+
+#: enterprise/models.py:2754
+msgid "The content key did not resolve to a valid course run."
+msgstr "تعذّر وصول مفتاح المحتوى إلى نُسخة مساق صالحة."
+
+#: enterprise/models.py:2822
+msgid ""
+"Query parameters which will be used to filter the discovery service's "
+"search/all endpoint results, specified as a JSON object. An empty JSON "
+"object means that all available content items will be included in the "
+"catalog.  Must be unique."
+msgstr ""
+"متغيرات الاستعلام التي ستُستخدم لتصفية نتائج بحث/جميع نتائج نقطة النهاية "
+"الخاصة بـ Discovery Service، محددة على أنّها كائن JSON. كائن JSON الفارغ "
+"يعني أنّ جميع عناصر المحتوى المتاحة ستُدرج في الدليل. يجب أن تكون هذه "
+"المتغيرات فريدة من نوعها."
+
+#: enterprise/models.py:2844
+msgid "Enterprise Catalog Query"
+msgstr "الاستفسار عن دليل المؤسسة"
+
+#: enterprise/models.py:2958
+msgid ""
+"Query parameters which will be used to filter the discovery service's "
+"search/all endpoint results, specified as a Json object. An empty Json "
+"object means that all available content items will be included in the "
+"catalog."
+msgstr ""
+"متغيرات الاستعلام التي ستُستخدم لتصفية نتائج بحث/جميع نتائج نقطة النهاية "
+"الخاصة بـ Discovery Service، محددة على أنّها كائن JSON. كائن JSON الفارغ "
+"يعني أنّ جميع عناصر المحتوى المتاحة ستُدرج في الدليل."
+
+#: enterprise/models.py:2979
+msgid "Enterprise Customer Catalog"
+msgstr "دليل عميل المؤسسة"
+
+#: enterprise/models.py:2980 enterprise/models.py:3527
+msgid "Enterprise Customer Catalogs"
+msgstr "أدلة عملاء المؤسسة"
+
+#: enterprise/models.py:3247
+msgid ""
+"Fill in a standard Django template that, when rendered, produces the email you want sent to newly-enrolled Enterprise Customer learners. The following variables may be available:\n"
+"<ul><li>user_name: A human-readable name for the person being emailed. Be sure to handle the case where this is not defined, as it may be missing in some cases. It may also be a username, if the learner hasn't configured their \"real\" name in the system.</li>    <li>organization_name: The name of the organization sponsoring the enrollment.</li>    <li>enrolled_in: Details of the course or program that was enrolled in. It may contain:    <ul><li>name: The name of the enrollable item (e.g., \"Demo Course\").</li>        <li>url: A link to the homepage of the enrolled-in item.</li>        <li>branding: A custom branding name for the enrolled-in item. For example, the branding of a MicroMasters program would be \"MicroMasters\".</li>     <li>start: The date the enrolled-in item becomes available. Render this to text using the Django `date` template filter (see <a href=\"https://docs.djangoproject.com/en/1.8/ref/templates/builtins/#date\">the Django documentation</a>).</li><li>type: Whether the enrolled-in item is a course, a program, or something else.</li></ul></ul>"
+msgstr ""
+"أدخِل نصاً لقالب Django القياسي، ليُنتج عند عرضه البريد الإلكتروني الذي ترغب في إرساله إلى المتعلمين المسجّلين حديثاً لدى عملاء المؤسسة. قد تكون المتغيرات التالية متاحة:\n"
+"<ul><li>user_name: اسم قابِل للقراءة من قبل الإنسان للشخص الذي يُرسَل إليه البريد الإلكتروني. احرِص على التعامل مع الحالة التي قد لا يكون فيها الاسم معروفاً، إذ قد يكون مفقوداً في بعض الحالات. وقد يكون أيضاً اسم مستخدم إذا لم يَقُم المتعلم بإعداد اسمه \"الحقيقي\" في النظام.</li><li>organization_name: اسم المؤسسة الراعية للتسجيل.</li><li>enrolled_in: تفاصيل المساق أو البرنامج الذي سجّل فيه. قد يحتوي على:<ul><li>name: وهو اسم العنصر المسجّل (على سبيل المثال، \"مساق تجريبي\")</li>        <li>url: وهو رابط يؤدي إلى الصفحة الرئيسية للعنصر المسجّل.</li>        <li>branding: وهو اسم العلامة التجارية المخصص للعنصر المسجّل. على سبيل المثال، العلامة التجارية لبرنامج MicroMasters ستكون \"MicroMasters\".</li>     <li>start: وهو التاريخ الذي سيكون فيه العنصر المسجّل متاحاً. حَوِّله إلى نص باستخدام فلتر القالب \"date\" في Django (اطّلِع على <a href=\"https://docs.djangoproject.com/en/1.8/ref/templates/builtins/#date\"> وثائق Django</a>).</li><li>type: فيما إذا كان العنصر المسجّل \"مساق\" أو \"برنامج\" أو \"شيء آخر\".</li></ul></ul>"
+
+#: enterprise/models.py:3265
+#, python-brace-format
+msgid ""
+"Enter a string that can be used to generate a dynamic subject line for "
+"notification emails. The placeholder {course_name} will be replaced with the"
+" name of the course or program that was enrolled in."
+msgstr ""
+"أدخِل نصاً يمكن أن يُستخدم لإنشاء سطر متحرك للموضوع لإشعارات رسائل البريد "
+"الإلكتروني. سيُستبدل {course_name} باسم المساق أو البرنامج الذي كان مسجّلاً "
+"فيه."
+
+#: enterprise/models.py:3407
+msgid "Active"
+msgstr "نشط"
+
+#: enterprise/models.py:3421
+msgid ""
+"Specifies whether report should be compressed. Without compression files "
+"will not be password protected or encrypted."
+msgstr ""
+"يحدد ما إذا كان يجب ضغط التقرير. بدون ضغط، لن تكون الملفات محمية بكلمة مرور "
+"ولن تكون مشفرة."
+
+#: enterprise/models.py:3494
+msgid "SFTP Host name"
+msgstr "اسم مضيف SFTP"
+
+#: enterprise/models.py:3495
+msgid "If the delivery method is sftp, the host to deliver the report to."
+msgstr ""
+"إذا كانت طريقة تسليم الملفات عبر sftp، فيجب على المضيف تسليم التقرير إليه."
+
+#: enterprise/models.py:3500
+msgid "SFTP Port"
+msgstr "منفذ SFTP"
+
+#: enterprise/models.py:3501
+msgid "If the delivery method is sftp, the port on the host to connect to."
+msgstr ""
+"إذا كانت طريقة تسليم الملفات عبر sftp، فهو المنفذ الموجود على المضيف للاتصال"
+" به."
+
+#: enterprise/models.py:3508
+msgid "SFTP username"
+msgstr "اسم مستخدم SFTP"
+
+#: enterprise/models.py:3509
+msgid ""
+"If the delivery method is sftp, the username to use to securely access the "
+"host."
+msgstr ""
+"إذا كانت طريقة تسليم الملفات عبر sftp، فسيكون اسم المستخدم الذي يُستخدم "
+"للوصول بأمان إلى المضيف."
+
+#: enterprise/models.py:3515
+msgid ""
+"If the delivery method is sftp, the password to use to securely access the "
+"host. The password will be encrypted when stored in the database."
+msgstr ""
+"إذا كانت طريقة تسليم الملفات عبر sftp، فستكون كلمة المرور المستخدمة للوصول "
+"بأمان إلى المضيف. سيتم تشفير كلمة المرور عند تخزينها في قاعدة البيانات."
+
+#: enterprise/models.py:3522
+msgid "SFTP file path"
+msgstr "مسار ملف SFTP"
+
+#: enterprise/models.py:3523
+msgid ""
+"If the delivery method is sftp, the path on the host to deliver the report "
+"to."
+msgstr ""
+"إذا كانت طريقة تسليم الملفات عبر sftp، فهو المسار الموجود على المضيف لتسليم "
+"التقرير إليه."
+
+#: enterprise/models.py:3660
+msgid "Email(s) must be set if the delivery method is email."
+msgstr ""
+"يجب تعيين عنوان البريد الإلكتروني (أو عناوين البريد الإلكتروني) إذا كانت "
+"طريقة تسليم الملفات عبر البريد الإلكتروني."
+
+#: enterprise/models.py:3664
+msgid "Decrypted password must be set if the delivery method is email."
+msgstr ""
+"يجب تعيين كلمة المرور التي تم فك تشفيرها إذا كانت طريقة تسليم الملفات عبر "
+"البريد الإلكتروني."
+
+#: enterprise/models.py:3668
+msgid "SFTP Hostname must be set if the delivery method is sftp."
+msgstr "يجب تعيين اسم مضيف SFTP إذا كانت طريقة تسليم الملفات عبر sftp."
+
+#: enterprise/models.py:3670
+msgid "SFTP username must be set if the delivery method is sftp."
+msgstr "يجب تعيين اسم مستخدم SFTP إذا كانت طريقة تسليم الملفات عبر sftp."
+
+#: enterprise/models.py:3672
+msgid "SFTP File Path must be set if the delivery method is sftp."
+msgstr "يجب تعيين مسار ملف SFTP إذا كانت طريقة تسليم الملفات عبر sftp."
+
+#: enterprise/models.py:3675
+msgid "Decrypted SFTP password must be set if the delivery method is SFTP."
+msgstr ""
+"يجب تعيين كلمة مرور SFTP التي تم فك تشفيرها إذا كانت طريقة تسليم الملفات عبر"
+" SFTP."
+
+#: enterprise/models.py:4027
+msgid "Filters to show banner notifications conditionally."
+msgstr "المُرشِّحات المستخدمة لإظهار لافتة الإشعارات بشكل مشروط."
+
+#: enterprise/models.py:4032
+msgid "Admin Notification Filter"
+msgstr "مُرشِّحات إشعارات المشرف"
+
+#: enterprise/models.py:4033
+msgid "Admin Notification Filters"
+msgstr "مُرشِّحات إشعارات المشرف"
+
+#: enterprise/models.py:4085
+msgid "Admin Notifications"
+msgstr "إشعارات المشرف"
+
+#: enterprise/models.py:4124
+msgid "Admin Notifications Read"
+msgstr "لقد قُرِئت إشعارات المشرف"
+
+#: enterprise/models.py:4383
+msgid "Enterprise Customer SSO Configuration"
+msgstr "إعداد تسجيل الدخول الموحد (SSO) لعملاء المؤسسة"
+
+#: enterprise/models.py:4384
+msgid "Enterprise Customer SSO Configurations"
+msgstr "إعدادات تسجيل الدخول الموحد (SSO) لعملاء المؤسسة"
+
+#: enterprise/models.py:4415
+msgid ""
+"Specifies whether the integration with the SSO orchestration is active."
+msgstr "يحدد ما إذا كان التكامل مع تنسيق الدخول الموحد (SSO) نشطاً أم لا."
+
+#: enterprise/models.py:4424
+msgid "The identity provider integrated with by the SSO orchestrator ."
+msgstr "لقد دُمج مزوّد الهوية بواسطة منسّق تسجيل الدخول الموحد (SSO)."
+
+#: enterprise/models.py:4433
+msgid "The metadata url of the identity provider."
+msgstr "رابط البيانات الوصفية لمزوّد الهوية."
+
+#: enterprise/models.py:4513
+msgid ""
+"The date and time when the configuration was submitted to the SSO "
+"orchestration."
+msgstr ""
+"التاريخ والوقت الذي أُرسل فيه الإعداد بواسطة تنسيق الدخول الموحد (SSO)."
+
+#: enterprise/models.py:4521
+msgid ""
+"The date and time when the configuration was completed by the SSO "
+"orchestration."
+msgstr ""
+"التاريخ والوقت الذي اكتمل فيه الإعداد بواسطة تنسيق الدخول الموحد (SSO). "
+
+#: enterprise/models.py:4529
+msgid ""
+"The date and time when the configuration was validated and used for the "
+"first time."
+msgstr "تاريخ ووقت التحقق من صحة الإعداد واستخدامه لأول مرة."
+
+#: enterprise/models.py:4537
+msgid ""
+"The date and time when the orchestrator encountered an error during "
+"configuration."
+msgstr "التاريخ والوقت الذي واجه فيه المنسّق خطأً أثناء الإعداد."
+
+#: enterprise/models.py:4584
+msgid ""
+"SAP specific configuration: the root url of the SAP SuccessFactors OAuth "
+"API."
+msgstr ""
+"الإعدادات الخاصة بشركة SAP: رابط الجذر لواجهة برمجة التطبيقات (API) لـ SAP "
+"SuccessFactors OAuth API. "
+
+#: enterprise/models.py:4641
+msgid "Field is locked as the configuration has already been submitted."
+msgstr "لقد أُغلق الحقل، حيث أُرسلت الإعدادات بالفعل."
+
+#: enterprise/models.py:4679
+msgid "Record has already been submitted for configuration."
+msgstr "لقد أُرسل السِجِل بالفعل إلى الإعدادات."
+
+#: enterprise/models.py:4729
+msgid "Specifies enterprise group name."
+msgstr "يحدد اسم مجموعة المؤسسة."
+
+#: enterprise/models.py:4744
+msgid "The type of enterprise group"
+msgstr "نوع مجموعة المؤسسة"
+
+#: enterprise/models.py:4750
+msgid "Enterprise Group"
+msgstr "مجموعة المؤسسة"
+
+#: enterprise/models.py:4751
+msgid "Enterprise Groups"
+msgstr "مجموعات المؤسسة"
+
+#: enterprise/models.py:4881
+msgid ""
+"The moment at which the membership record was revoked by an Enterprise "
+"admin."
+msgstr "اللحظة التي أُلغي فيها سِجل العضوية بواسطة مسؤول المؤسسة."
+
+#: enterprise/models.py:4889
+msgid ""
+"The last time the membership action was in an error state. Null means the "
+"membership is not errored."
+msgstr ""
+"آخر وقت كانت فيه إجراءات العضوية في حالة خطأ. إذا لم تُكتب أيّ قيمة، فيعني "
+"أنّ العضوية ليست في حالة خطأ."
+
+#: enterprise/models.py:4894
+msgid "Enterprise Group Membership"
+msgstr "عضوية مجموعة المؤسسة"
+
+#: enterprise/models.py:4895
+msgid "Enterprise Group Memberships"
+msgstr "عضويات مجموعة المؤسسة"
+
+#: enterprise/models.py:4964
+msgid "Title summarizing the onboarding flow."
+msgstr "عنوان يلخص مسار عملية التسجيل."
+
+#: enterprise/models.py:4970
+msgid ""
+"Specifies whether this flow is active and shown to admin users in the "
+"onboarding tour."
+msgstr ""
+"يحدد ما إذا كان هذا المسار نشطاً ومعروضاً للمشرفين في الجولة التعريفية."
+
+#: enterprise/templates/enterprise/admin/clear_learners_data_sharing_consent.html:33
+#: enterprise/templates/enterprise/admin/clear_learners_data_sharing_consent.html:40
+msgid "Clear Data Sharing Consent"
+msgstr "ألغِ الموافقة على مشاركة البيانات"
+
+#: enterprise/templates/enterprise/admin/manage_learners.html:68
+msgid "Search Term: "
+msgstr "ابحث في المصطلحات:"
+
+#: enterprise/templates/enterprise/admin/manage_learners.html:87
+msgid "Search email address or username"
+msgstr "ابحث باستخدام  عنوان البريد الإلكتروني أو اسم المستخدم"
+
+#: enterprise/templates/enterprise/admin/setup_auth_org_id.html:46
+msgid "Cancel"
+msgstr "ألغِ"
+
+#: enterprise/utils.py:154
+#, python-brace-format
+msgid ""
+"Enrollment track {course_mode} is not available for course {course_id}."
+msgstr "مسار التسجيل {course_mode} غير متاح للمساق {course_id}."
+
+#: enterprise/utils.py:156
+msgid "Select a course enrollment track for the given course(s)."
+msgstr "اختَر مسار التسجيل للمساق (أو المساقات) المحدد."
+
+#: enterprise/utils.py:165
+#, python-brace-format
+msgid "{argument} does not appear to be a valid email address."
+msgstr "لا يبدو أنّ {argument} هو عنوان بريد إلكتروني صالح."
+
+#: enterprise/utils.py:167
+#, python-brace-format
+msgid ""
+"{argument} does not appear to be a valid email address or known username"
+msgstr ""
+"لا يبدو أنّ {argument} هو عنوان بريد إلكتروني صالح أو اسم مستخدم معروف"
+
+#: enterprise/utils.py:182
+msgid "User is not linked with Enterprise Customer"
+msgstr "المستخدم غير مرتبط بعميل المؤسسة"
+
+#: enterprise/utils.py:183
+#, python-brace-format
+msgid "User with email address {email} doesn't exist."
+msgstr "لا يوجد مستخدم يمتلك هذا البريد الإلكتروني {email}."
+
+#: enterprise/utils.py:184
+#, python-brace-format
+msgid "Course ID {course_id} doesn't exist in Enterprise Customer's Catalog"
+msgstr "معرّف المساق {course_id} غير موجود في دليل عميل المؤسسة"
+
+#: enterprise/utils.py:192
+msgid "Discount percentage should be from 0 to 100."
+msgstr "يجب أن تتراوح نسبة الخصم من 0 إلى 100."
+
+#: enterprise/validators.py:52
+#, python-format
+msgid "The logo image file size must be less than or equal to %s KB."
+msgstr "يجب أن يكون حجم ملف صورة الشعار أقل من أو يساوي %s كيلوبايت."
+
+#: enterprise/views.py:395
+#, python-brace-format
+msgid "My {platform_name} username"
+msgstr "اسم المستخدم الخاص بي فى {platform_name}"
+
+#: enterprise/views.py:398
+msgid ""
+"What courses and/or programs I've enrolled in or unenrolled from, what track"
+" I enrolled in (audit or verified) and the date when I enrolled in each "
+"course or program"
+msgstr ""
+"ماهي المساقات و/أو البرامج التعليمية التي سجّلت فيها أو ألغيت تسجيلك بها، "
+"وما هو المسار الذي اخترته (مسار المستمع، أم مسار الشهادة الموثقة) وما هو "
+"تاريخ تسجيلك في كل مساق أو برنامج"
+
+#: enterprise/views.py:410
+msgid ""
+"My overall percentage completion of each course or program on a periodic "
+"basis, including the total time spent in each course or program, the date "
+"when I last logged in to each course or program and how much of the course "
+"or program content I have consumed"
+msgstr ""
+"النسبة المئوية الإجمالية لإنجازي في كل مساق أو برنامج خلال فترات معينة، بما "
+"في ذلك الوقت الكلي الذي قضيته في كل مساق أو برنامج، وتاريخ آخر تسجيل دخول "
+"لكل مساق أو برنامج، ومقدار محتوى المساق أو البرنامج الذي اطّلعت عليه."
+
+#: enterprise/views.py:416
+msgid ""
+"My final grade in each course or program, and the date when I completed each"
+" course or program"
+msgstr ""
+"درجتي النهائية في كل مساق أو برنامج، وتاريخ انتهائي من كل مساق أو برنامج"
+
+#: enterprise/views.py:439
+msgid "Are you sure you want to decline?"
+msgstr "هل أنت واثق من رغبتك في الرفض؟"
+
+#: enterprise/views.py:601
+#, python-brace-format
+msgid ""
+"To access this {item} and use your discount, you {bold_start}must{bold_end} "
+"consent to sharing your {item} data with {enterprise_customer_name}. If you "
+"decline now, you will be redirected to the previous page."
+msgstr ""
+"للوصول إلى هذا {item} واستخدام الخصم الخاص بك، {bold_start}يجب أن{bold_end} "
+"توافق على مشاركة {item} بياناتك مع {enterprise_customer_name}. إذا رفضت ذلك "
+"الآن، فسيُعاد توجيهك إلى الصفحة السابقة."
+
+#: enterprise/views.py:616
+msgid "your learning progress"
+msgstr "تقدمك في التعلم"
+
+#: enterprise/views.py:1109
+msgid "Select Organization"
+msgstr "اختَر المؤسسة"
+
+#: enterprise/views.py:1110
+msgid "Select an organization"
+msgstr "اختَر مؤسسة"
+
+#: enterprise/views.py:1264
+msgid "Instructor-Paced"
+msgstr "التعلم بإشراف معلم"
+
+#: enterprise/views.py:1265
+msgid "Self-Paced"
+msgstr "تعلم ذاتي"
+
+#: enterprise/views.py:1455
+msgid "FREE"
+msgstr "مجاناً"
+
+#: enterprise/views.py:1459
+msgid "Earn a verified certificate!"
+msgstr "احصل على شهادة موثّقة!"
+
+#: enterprise/views.py:1580
+#, python-brace-format
+msgid ""
+"Discount provided by {strong_start}{enterprise_customer_name}{strong_end}"
+msgstr "الخصم مقدم من {strong_start}{enterprise_customer_name}{strong_end}"
+
+#: enterprise/views.py:1609
+msgid "View Course Details"
+msgstr "اعرض تفاصيل المساق"
+
+#: enterprise/views.py:1618 enterprise/views.py:2116
+msgid "About This Course"
+msgstr "حول هذا المساق"
+
+#: enterprise/views.py:1619 enterprise/views.py:2117
+msgid "Course Staff"
+msgstr "طاقم المساق"
+
+#: enterprise/views.py:2056
+#, python-brace-format
+msgid "{count} Course"
+msgid_plural "{count} Courses"
+msgstr[0] "لا يوجد مساقات"
+msgstr[1] "مساق واحد"
+msgstr[2] "مساقان"
+msgstr[3] "{count} مساقات"
+msgstr[4] "{count} مساقاً"
+msgstr[5] "{count} مساق"
+
+#: enterprise/views.py:2063
+msgid "{}-{} hours per week, per course"
+msgstr "{}-{} ساعة في الأسبوع، لكل مساق"
+
+#: enterprise/views.py:2070
+msgid "{}-{} weeks per course"
+msgstr "{}-{} أسابيع لكل مساق"
+
+#: enterprise/views.py:2102
+msgid "enrolled"
+msgstr "مسجل"
+
+#: enterprise/views.py:2120
+#, python-brace-format
+msgid "What is an {platform_name} {program_type}?"
+msgstr "ما هو {platform_name} {program_type}؟"
+
+#: enterprise/views.py:2124
+#, python-brace-format
+msgid "What is {platform_name}?"
+msgstr "ما هو {platform_name}؟"
+
+#: enterprise/views.py:2129
+#, python-brace-format
+msgid "Presented by {organization}"
+msgstr "قُدِّم من قِبل {organization}"
+
+#: enterprise/views.py:2143
+msgid "Self-paced; courses can be taken in any order"
+msgstr "تعلم ذاتي؛ مساقات يمكن أن تؤخذ وفقاً لأيّ ترتيب"
+
+#: enterprise_learner_portal/api/v1/serializers.py:40
+msgid ""
+"To use this EnterpriseCourseEnrollmentSerializer, this package must be "
+"installed in an Open edX environment."
+msgstr ""
+"لاستخدام هذا الـ EnterpriseCourseEnrollmentSerializer، يجب أن تُثبَّت هذه "
+"الحزمة في بيئة Open edX."

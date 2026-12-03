@@ -1,0 +1,1388 @@
+# #-#-#-#-#  django.po (edx-proctoring)  #-#-#-#-#
+# edX translation file
+# Copyright (C) 2018 edX
+# This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
+# EdX Team <info@edx.org>, 2018.
+# 
+# Translators:
+# Brian Smith, 2026
+# Grant Anderson, 2026
+# Sulaiman Muthanna, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: edx-proctoring\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-30 01:03+0000\n"
+"PO-Revision-Date: 2026-08-07 10:24+0000\n"
+"Last-Translator: Sulaiman Muthanna, 2026\n"
+"Language-Team: Arabic (https://app.transifex.com/open-edx/teams/6205/ar/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: admin.py:142
+msgid "active proctored exams"
+msgstr "الامتحانات المُراقَبة النشطة"
+
+#: admin.py:197
+msgid "courses with active proctored exams"
+msgstr "المساقات التي فيها امتحانات مُراقَبة نشطة"
+
+#: admin.py:354
+msgid "Course Id"
+msgstr "معرف المساق"
+
+#: admin.py:392
+msgid "Created"
+msgstr "أُنشئ"
+
+#: admin.py:401
+msgid "Verified"
+msgstr "موثق"
+
+#: admin.py:403
+msgid "Error"
+msgstr "حدث خطأ"
+
+#: admin.py:407
+msgid "Onboarding Missing"
+msgstr "التسجيل مفقود"
+
+#: admin.py:408
+msgid "Onboarding Failed"
+msgstr "تعذّر التسجيل"
+
+#: admin.py:409
+msgid "Onboarding Pending"
+msgstr "التسجيل معلق"
+
+#: admin.py:410
+msgid "Onboarding Expired"
+msgstr "انتهت صلاحية التسجيل"
+
+#: api.py:1654
+msgid "your course"
+msgstr "مساقك"
+
+#: api.py:2238
+msgid "Taking As Proctored Exam"
+msgstr "يُجريه كامتحان مراقب"
+
+#: api.py:2253 api.py:2258
+msgid "Pending Session Review"
+msgstr "مراجعة الجلسة المعلقة"
+
+#: api.py:2263
+msgid "Passed Proctoring"
+msgstr "نجح في المراقبة"
+
+#: api.py:2287
+msgid "Ungraded Practice Exam"
+msgstr "امتحان تدريبي غير مقيّم"
+
+#: api.py:2292
+msgid "Practice Exam Completed"
+msgstr "اكتمل الامتحان التدريبي"
+
+#: api.py:2297
+msgid "Practice Exam Failed"
+msgstr "فشل الامتحان التدريبي"
+
+#: api.py:2305
+msgid "Timed Exam"
+msgstr "امتحان محدد بوقت"
+
+#: api.py:2888
+msgid "Onboarding status question"
+msgstr "سؤال حالة التسجيل"
+
+#: models.py:391
+msgid "Taking as Proctored"
+msgstr "يُجريه كامتحان مراقب"
+
+#: models.py:413
+msgid "Is Resumable"
+msgstr "يمكن استئنافه"
+
+#: models.py:421
+msgid "Resumed"
+msgstr "استُئنف"
+
+#: models.py:524
+msgid "Additional Time (minutes)"
+msgstr "الوقت الإضافي (بالدقائق)"
+
+#: models.py:525
+msgid "Review Policy Exception"
+msgstr "راجِع استثناء السياسة"
+
+#: templates/common/waiting_banner.html:3
+msgid ""
+"\n"
+"        The result will be visible after <strong id=\"wait_deadline\"> Loading... </strong>\n"
+"    "
+msgstr ""
+"\n"
+"        ستظهر النتيجة بعد <strong id=\"wait_deadline\">جاري التحميل...</strong>    "
+
+#: templates/emails/proctoring_attempt_satisfactory_email.html:12
+#, python-format
+msgid ""
+"\n"
+"        Your proctored exam \"%(exam_name)s\" in\n"
+"        <a href=\"%(course_url)s\">%(course_name)s</a> was reviewed and you\n"
+"        met all proctoring requirements.\n"
+"    "
+msgstr ""
+"\n"
+"        لقد تمّت مراجعة امتحانك المراقب \"%(exam_name)s\" في\n"
+"        <a href=\"%(course_url)s\">%(course_name)s</a>\n"
+"        ولقد استوفيت جميع متطلبات المراقبة.\n"
+"    "
+
+#: templates/emails/proctoring_attempt_submitted_email.html:12
+#, python-format
+msgid ""
+"\n"
+"        Your proctored exam \"%(exam_name)s\" in\n"
+"        <a href=\"%(course_url)s\">%(course_name)s</a> was submitted\n"
+"        successfully and will now be reviewed to ensure all exam\n"
+"        rules were followed. You should receive an email with your exam\n"
+"        status within 5 business days. Final grades may take longer.\n"
+"    "
+msgstr ""
+"\n"
+"        أُرسل امتحانك المُراقَب \"%(exam_name)s\" في\n"
+"        <a href=\"%(course_url)s\">%(course_name)s</a> بنجاح، وسيُراجَع الآن\n"
+"        للتأكّد من اتّباع جميع قواعد الامتحان. يُفترض أن\n"
+"        تتلقى بريداً إلكترونياً يتضمن حالة امتحانك في غضون\n"
+"        خمسة أيام عمل. وربما تستغرق الدرجات النهائية وقتاً أطول.\n"
+"    "
+
+#: templates/emails/proctoring_attempt_unsatisfactory_email.html:12
+#, python-format
+msgid ""
+"\n"
+"        Your proctored exam \"%(exam_name)s\" in\n"
+"        <a href=\"%(course_url)s\">%(course_name)s</a> was reviewed and the\n"
+"        course team has identified one or more violations of the proctored exam rules. Examples\n"
+"        of issues that may result in a rules violation include browsing\n"
+"        the internet, blurry or missing photo identification, using a phone,\n"
+"        or getting help from another person. As a result of the identified issue(s),\n"
+"        you did not successfully meet the proctored exam requirements.\n"
+"    "
+msgstr ""
+"\n"
+"        تمّت مراجعة امتحانك المُراقَب \"%(exam_name)s\" في\n"
+"        <a href=\"%(course_url)s\">%(course_name)s</a>، ووجد فريق المساق انتهاكاً \n"
+"        واحداً أو أكثر لقواعد الامتحان المُراقَب.\n"
+"وعلى سبيل المثال،\n"
+"        من المشكلات التي قد تؤدي إلى انتهاك القواعد هي تصفح الإنترنت،\n"
+"        أو عدم وضوح صورة الهوية أو فقدانها، أو استخدام الهاتف،\n"
+"        أو الحصول على مساعدة من شخص آخر. وكنتيجة للمشكلات\n"
+"        التي تم تحديدها، لم تستوفِ متطلبات الامتحان المُراقَب بنجاح.\n"
+"    "
+
+#: templates/emails/proctoring_attempt_unsatisfactory_email.html:25
+#, python-format
+msgid ""
+"\n"
+"        To appeal your proctored exam results, please reach out with any relevant information\n"
+"        about your exam at \n"
+"        <a href=\"%(contact_url)s\">\n"
+"            %(contact_url_text)s\n"
+"        </a>.\n"
+"    "
+msgstr ""
+"\n"
+"        لاستئناف نتائج امتحانك المراقب، يُرجى التواصل وتقديم أيّ معلومات \n"
+"        ذات صِلة حول امتحانك على\n"
+"        <a href=\"%(contact_url)s\">\n"
+"            %(contact_url_text)s\n"
+"        </a>\n"
+"    "
+
+#: templates/onboarding_exam/entrance.html:5
+msgid ""
+"\n"
+"    Proctoring onboarding exam\n"
+"  "
+msgstr ""
+"\n"
+"    مُراقَبة امتحان القبول\n"
+"  "
+
+#: templates/onboarding_exam/entrance.html:12
+msgid ""
+"\n"
+"      Why this is important to you:\n"
+"    "
+msgstr ""
+"\n"
+"      لماذا يُعد هذا مهماً بالنسبة لك:\n"
+"    "
+
+#: templates/onboarding_exam/entrance.html:18
+msgid ""
+"\n"
+"        Establish your identity with the proctoring system to take a proctored exam\n"
+"      "
+msgstr ""
+"\n"
+"        أنشِئ هويتك في نظام المُراقَبة لتُجري امتحاناً مُراقَباً\n"
+"      "
+
+#: templates/onboarding_exam/entrance.html:23
+msgid ""
+"\n"
+"        Create your onboarding profile for faster access in the future\n"
+"      "
+msgstr ""
+"\n"
+"        أنشِئ ملف تسجيلك لوصول أسرع في المستقبل\n"
+"      "
+
+#: templates/onboarding_exam/entrance.html:28
+msgid ""
+"\n"
+"        Practice taking a proctored test\n"
+"      "
+msgstr ""
+"\n"
+"        التدرب على إجراء امتحان مراقب\n"
+"      "
+
+#: templates/onboarding_exam/entrance.html:34
+#, python-format
+msgid ""
+"\n"
+"      Proctoring for this course is provided via %(provider_name)s.  Onboarding review, including identity verification, can take 2+ business days.\n"
+"    "
+msgstr ""
+"\n"
+"      تُجرى المُراقَبة لهذا الامتحان بواسطة %(provider_name)s. يمكن أن تستغرق مراجعة التسجيل، بما في ذلك التحقق من الهوية، يومَي عمل أو أكثر.\n"
+"     \n"
+"    "
+
+#: templates/onboarding_exam/entrance.html:40
+#, python-format
+msgid ""
+"\n"
+"        Once your profile has been reviewed, you will receive an email with review results. The email will come from\n"
+"        <a href=\"mailto:%(learner_notification_from_email)s\">%(learner_notification_from_email)s</a>.\n"
+"        Make sure this email has been added to your inbox filter.\n"
+"      "
+msgstr ""
+"\n"
+"        بمجرد أن يُراجع ملفك الشخصي، ستتلقى بريداً إلكترونياً يتضمّن نتائج المراجعة. سيصل هذا البريد الإلكتروني من\n"
+"        <a href=\"mailto:%(learner_notification_from_email)s\">%(learner_notification_from_email)s</a>\n"
+"        تأكد من إضافة هذا البريد الإلكتروني إلى مُرشِّح بريدك الوارد.\n"
+"      "
+
+#: templates/onboarding_exam/entrance.html:49
+#, python-format
+msgid ""
+"\n"
+"        Please contact\n"
+"        <a href=\"mailto:%(integration_specific_email)s\">%(integration_specific_email)s</a>\n"
+"        if you have questions.\n"
+"      "
+msgstr ""
+"\n"
+"        يُرجى التواصل مع\n"
+"        <a href=\"mailto:%(integration_specific_email)s\">%(integration_specific_email)s</a> \n"
+"        إذا كانت لديك أسئلة.\n"
+"      "
+
+#: templates/onboarding_exam/entrance.html:58
+msgid "Continue to onboarding"
+msgstr "استمِر في التسجيل"
+
+#: templates/onboarding_exam/error.html:4
+msgid ""
+"\n"
+"    Error: There was a problem with your onboarding session\n"
+"  "
+msgstr ""
+"\n"
+"    خطأ: حدثت مشكلة في جلسة التسجيل الخاصة بك\n"
+"  "
+
+#: templates/onboarding_exam/error.html:13
+msgid ""
+"\n"
+"    Your proctoring session ended before you completed this onboarding exam.\n"
+"    You should retry this onboarding exam.\n"
+"  "
+msgstr ""
+"\n"
+"    انتهت جلسة المُراقَبة الخاصة بك قبل أن تُنهي امتحان القبول هذا.\n"
+"    لذلك يجب عليك إعادة هذا الامتحان.\n"
+"  "
+
+#: templates/onboarding_exam/ready_to_submit.html:6
+#, python-format
+msgid ""
+"\n"
+"      You are taking \"%(exam_display_name)s\" as an onboarding exam. You must click “Yes, end my proctored exam” and submit your proctoring session to complete onboarding.\n"
+"    "
+msgstr ""
+"\n"
+"      أنت تُجري امتحان \"%(exam_display_name)s\" كامتحان قبول. يجب عليك أن تنقر على \"نعم، أنهِ امتحاني المُراقَب\" ثم ترسل جلسة المُراقَبة الخاصة بك لإتمام عملية التسجيل.\n"
+"    "
+
+#: templates/onboarding_exam/rejected.html:5
+msgid ""
+"\n"
+"    Your onboarding session was reviewed, but did not pass all requirements\n"
+"  "
+msgstr ""
+"\n"
+"    تمّت مراجعة جلسة التسجيل الخاصة بك، ولكنها لم تستوفِ جميع المتطلبات\n"
+"  "
+
+#: templates/onboarding_exam/rejected.html:12
+#, python-format
+msgid ""
+"\n"
+"      Please contact\n"
+"      <a href=\"mailto:%(integration_specific_email)s\">\n"
+"        %(integration_specific_email)s\n"
+"      </a> if you have questions. You may retake this onboarding exam by clicking \"Retry my exam\".\n"
+"    "
+msgstr ""
+"\n"
+"      من فضلك اتصِل بـ\n"
+"      <a href=\"mailto:%(integration_specific_email)s\">\n"
+"        %(integration_specific_email)s\n"
+"      </a> إذا كانت لديك أسئلة. يمكنك إعادة إجراء امتحان القبول هذا من خلال النقر على \"إعادة الامتحان\".\n"
+"    "
+
+#: templates/onboarding_exam/rejected.html:20
+#: templates/onboarding_exam/submitted.html:47
+#: templates/practice_exam/error.html:29
+#: templates/practice_exam/submitted.html:18
+msgid "Retry my exam"
+msgstr "إعادة الامتحان"
+
+#: templates/onboarding_exam/rejected.html:21
+#: templates/practice_exam/error.html:30
+#: templates/practice_exam/submitted.html:19
+msgid "Resetting Onboarding Exam"
+msgstr "إعادة تعيين امتحان القبول"
+
+#: templates/onboarding_exam/submitted.html:4
+msgid ""
+"\n"
+"    You have submitted this onboarding exam\n"
+"  "
+msgstr ""
+"\n"
+"    لقد قدّمت امتحان القبول\n"
+"  "
+
+#: templates/onboarding_exam/submitted.html:11
+msgid ""
+"\n"
+"      If you do not have an onboarding profile with the system,\n"
+"      Verificient will review your submission and create an onboarding\n"
+"      profile to grant you access to proctored exams. Onboarding\n"
+"      profile review can take 2+ business days.\n"
+"    "
+msgstr ""
+"\n"
+"      إذا لم يَكُن لديك ملف تسجيل في النظام،\n"
+"      فإنّ Verificient ستراجع طلبك وتنشئ ملف تسجيل\n"
+"      لمنحك صلاحية الوصول إلى الامتحانات المُراقَبة. قد\n"
+"      تستغرق مراجعة ملف التسجيل يومَي عمل أو أكثر.\n"
+"    "
+
+#: templates/onboarding_exam/submitted.html:19
+#, python-format
+msgid ""
+"\n"
+"      Once your profile has been reviewed, you will receive an email\n"
+"      with review results. The email will come from\n"
+"      <a href=\"mailto:%(learner_notification_from_email)s\">\n"
+"        %(learner_notification_from_email)s\n"
+"      </a>,\n"
+"      so make sure this email has been added to your inbox filter.\n"
+"    "
+msgstr ""
+"\n"
+"      بمجرد أن يُراجع ملفك الشخصي، ستتلقى بريداً إلكترونياً\n"
+"      يتضمّن نتائج المراجعة. سيصل هذا البريد الإلكتروني من\n"
+"      <a href=\"mailto:%(learner_notification_from_email)s\">\n"
+"        %(learner_notification_from_email)s\n"
+"      </a>\n"
+"      لذا تأكد من إضافة هذا البريد الإلكتروني إلى مُرشِّح بريدك الوارد.\n"
+"    "
+
+#: templates/onboarding_exam/submitted.html:29
+msgid ""
+"\n"
+"      If you already have an onboarding profile approved through another course,\n"
+"      this submission will not be reviewed. You may retry this exam at any time\n"
+"      to validate that your setup still meets the requirements for proctoring.\n"
+"    "
+msgstr ""
+"\n"
+"      إذا كان لديك بالفعل ملف تسجيل تمت الموافقة عليه عبر مساق آخر،\n"
+"      فلن يُراجَع هذا التسجيل. يمكنك إعادة هذا الامتحان في أيّ وقت\n"
+"      للتحقق من أنّ الإعدادات الخاصة بك لا تزال تُلبّي متطلبات المُراقَبة.\n"
+"    "
+
+#: templates/onboarding_exam/submitted.html:36
+msgid ""
+"\n"
+"      If you have made an error in this submission you may restart the onboarding process. \n"
+"      Your current submission will be removed and will not receive a review.\n"
+"    "
+msgstr ""
+"\n"
+"      إذا ارتكبت خطأً في هذا التقديم، فيمكنك إعادة عملية التسجيل.\n"
+"      سيُزال تقديمك الحالي ولن يُراجَع. \n"
+"    "
+
+#: templates/onboarding_exam/submitted.html:41
+msgid "I understand and want to reset this onboarding exam."
+msgstr "أفهم ذلك، وأرغب في إعادة تعيين امتحان القبول هذا."
+
+#: templates/onboarding_exam/submitted.html:53
+#: templates/onboarding_exam/verified.html:16
+#, python-format
+msgid ""
+"\n"
+"      Please contact\n"
+"      <a href=\"mailto:%(integration_specific_email)s\">\n"
+"        %(integration_specific_email)s\n"
+"      </a> if you have questions.\n"
+"    "
+msgstr ""
+"\n"
+"      يُرجى التواصل مع\n"
+"      <a href=\"mailto:%(integration_specific_email)s\">\n"
+"        %(integration_specific_email)s\n"
+"      </a> إذا كانت لديك أسئلة.\n"
+"    "
+
+#: templates/onboarding_exam/verified.html:4
+msgid ""
+"\n"
+"    Your onboarding profile was reviewed successfully\n"
+"  "
+msgstr ""
+"\n"
+"    تمّت مراجعة ملف تسجيلك بنجاح\n"
+"  "
+
+#: templates/onboarding_exam/verified.html:11
+msgid ""
+"\n"
+"      Your profile has been established, and you're ready to take proctored exams in this course.\n"
+"    "
+msgstr ""
+"\n"
+"      لقد أُنشئ ملفك الشخصي، وبإمكانك أن تقدم الامتحانات المراقبة في هذا المساق.\n"
+"    "
+
+#: templates/practice_exam/entrance.html:5
+msgid ""
+"\n"
+"        Try a proctored exam\n"
+"      "
+msgstr ""
+"\n"
+"        حاول إجراء امتحان مراقب\n"
+"      "
+
+#: templates/practice_exam/entrance.html:12
+msgid ""
+"\n"
+"        Get familiar with proctoring for real exams later in the course. This practice exam has no impact\n"
+"        on your grade in the course.\n"
+"      "
+msgstr ""
+"\n"
+"        تعرّف على طريقة عمل مُراقَبة الامتحانات، لتستعد للامتحانات المُراقَبة الحقيقية لاحقاً في هذا المساق. هذا الامتحان التدريبي ليس له أيّ أثر \n"
+"        على درجتك في المساق.\n"
+"      "
+
+#: templates/practice_exam/entrance.html:20
+msgid "Continue to my practice exam"
+msgstr "انتقِل إلى الامتحان التدريبي"
+
+#: templates/practice_exam/error.html:5
+msgid ""
+"\n"
+"        There was a problem with your practice proctoring session\n"
+"      "
+msgstr ""
+"\n"
+"        كانت هناك مشكلة في جلسة المُراقَبة التدريبية الخاصة بك\n"
+"      "
+
+#: templates/practice_exam/error.html:13
+msgid ""
+"\n"
+"      Your practice proctoring results: <b class=\"failure\"> Unsatisfactory </b>\n"
+"    "
+msgstr ""
+"\n"
+"      نتائج المراقبة التدريبية لك هي: <b class=\"failure\"> غير مُرضية </b>\n"
+"    "
+
+#: templates/practice_exam/error.html:21
+msgid ""
+"\n"
+"        Your proctoring session ended before you completed this practice exam.\n"
+"        You can retry this practice exam if you had problems setting up the online proctoring software.\n"
+"      "
+msgstr ""
+"\n"
+"        انتهت جلسة المُراقَبة الخاصة بك قبل إتمامك هذا الامتحان التدريبي.\n"
+"        يمكنك إعادة هذا الامتحان التدريبي إذا واجهت مشاكل في إعداد برنامج المُراقَبة عبر الإنترنت.\n"
+"      "
+
+#: templates/practice_exam/submitted.html:5
+msgid ""
+"\n"
+"        You have submitted this practice proctored exam\n"
+"      "
+msgstr ""
+"\n"
+"        لقد قدمت هذا الامتحان التدريبي المراقب\n"
+"      "
+
+#: templates/practice_exam/submitted.html:13
+msgid ""
+"\n"
+"        Practice exams do not affect your grade.\n"
+"        You have completed this practice exam and can continue with your course work.\n"
+"      "
+msgstr ""
+"\n"
+"        الامتحانات التدريبية لا تؤثر على درجتك.\n"
+"        لقد أتممت هذا الامتحان التدريبي، ويمكنك الاستمرار في مساقك.\n"
+"      "
+
+#: templates/proctored_exam/confirm-decline.html:5
+msgid ""
+"\n"
+"        Are you sure you want to take this exam without proctoring?\n"
+"      "
+msgstr ""
+"\n"
+"        هل أنت واثق من رغبتك في تقديم هذا الامتحان دون مُراقَبة؟\n"
+"      "
+
+#: templates/proctored_exam/confirm-decline.html:10
+msgid ""
+"\n"
+"        If you take this exam without proctoring, you will not be eligible for course credit or the MicroMasters credential if either applies to this course.\n"
+"      "
+msgstr ""
+"\n"
+"        إذا أجريت هذا الامتحان دون مراقبة، فلن تكون مؤهلاً للحصول على ساعات دراسية معتمدة أو بيانات اعتماد MicroMasters إذا كان واحد منهما ينطبق على هذه المساق.\n"
+"      "
+
+#: templates/proctored_exam/confirm-decline.html:16
+msgid "Continue Exam Without Proctoring"
+msgstr "استمِر في الامتحان دون مراقبة"
+
+#: templates/proctored_exam/confirm-decline.html:19
+msgid "Go Back"
+msgstr "عُد"
+
+#: templates/proctored_exam/entrance.html:9
+msgid ""
+"\n"
+"      To be eligible for credit or the program credential associated with this course, you must pass the proctoring review for this exam.\n"
+"\n"
+"    "
+msgstr ""
+"\n"
+"      لكي تكون مؤهلاً للحصول على ساعات معتمدة أو بيانات اعتماد البرنامج المرتبطة بهذا المساق، يجب عليك اجتياز المراجعة المُراقَبة لهذا الامتحان.\n"
+"\n"
+"    "
+
+#: templates/proctored_exam/entrance.html:15
+#: templates/proctored_exam/ready_to_resume.html:19
+msgid "Continue to my proctored exam."
+msgstr "انتقِل إلى امتحاني المراقب."
+
+#: templates/proctored_exam/entrance.html:18
+#: templates/proctored_exam/ready_to_resume.html:22
+msgid ""
+"\n"
+"        You will be guided through steps to set up online proctoring software and verify your identity.</br>\n"
+"      "
+msgstr ""
+"\n"
+"        سيجري إرشادك في خطوات لإعداد برنامج المراقبة عبر الإنترنت وللتحقق من هويتك.</br>\n"
+"      "
+
+#: templates/proctored_exam/error.html:4
+#: templates/proctored_exam/error_wrong_browser.html:4
+msgid ""
+"\n"
+"      Error with proctored exam\n"
+"    "
+msgstr ""
+"\n"
+"      حدث خطأ في الامتحان المراقب\n"
+"    "
+
+#: templates/proctored_exam/error.html:11
+#, python-format
+msgid ""
+"\n"
+"        A system error has occurred with your proctored exam. Please reach out to your course \n"
+"        team at <a href=\"mailto:%(proctoring_escalation_email)s\">%(proctoring_escalation_email)s</a> \n"
+"        for assistance, and return to the exam once you receive further instructions.\n"
+"      "
+msgstr ""
+"\n"
+"لقد حدث خطأ في النظام أثناء امتحانك المُراقَب. يُرجى التواصل مع فريق مساقك على <a href=\"mailto:%(proctoring_escalation_email)s\">%(proctoring_escalation_email)s</a>للمساعدة،ثم عُد إلى الامتحان عندما تتلقى تعليمات إضافية."
+
+#: templates/proctored_exam/error.html:17
+#, python-format
+msgid ""
+"\n"
+"        A system error has occurred with your proctored exam. Please reach out to \n"
+"        <a href=\"%(link_urls.contact_us)s\" target=\"_blank\">%(platform_name)s Support</a> for \n"
+"        assistance, and return to the exam once you receive further instructions.\n"
+"      "
+msgstr ""
+"\n"
+"        لقد حدث خطأ في النظام أثناء امتحانك المُراقَب. يُرجى التواصل مع\n"
+"        <a href=\"%(link_urls.contact_us)s\" target=\"_blank\">فريق دعم %(platform_name)s</a> للمساعدة،\n"
+"        ثم عُد إلى الامتحان عندما تتلقى تعليمات إضافية.\n"
+"      "
+
+#: templates/proctored_exam/error_wrong_browser.html:10
+msgid ""
+"\n"
+"      The content of this exam can only be viewed through the RPNow\n"
+"      application. If you have yet to complete your exam, please\n"
+"      return to the RPNow application to proceed.\n"
+"    "
+msgstr ""
+"\n"
+"      لا يمكن الاطِّلاع على محتوى هذا الامتحان إلّا من خلال تطبيق RPNow.\n"
+"      إذا لم تَكُن قد أتممت امتحانك بعد، فمن فضلك\n"
+"      عُد إلى تطبيق RPNow للمتابعة.\n"
+"    "
+
+#: templates/proctored_exam/error_wrong_browser.html:22
+msgid "End My Exam"
+msgstr "أنهِ امتحاني"
+
+#: templates/proctored_exam/expired.html:9 templates/timed_exam/expired.html:9
+msgid ""
+"\n"
+"      Because the due date has passed, you are no longer able to take this exam.\n"
+"    "
+msgstr ""
+"\n"
+"      نظراً لانقضاء الموعد المحدد، لم يعد بإمكانك إجراء هذا الامتحان.\n"
+"    "
+
+#: templates/proctored_exam/failed-prerequisites.html:9
+msgid ""
+"\n"
+"    You did not satisfy the requirements for taking this exam with proctoring.\n"
+"    "
+msgstr ""
+"\n"
+"    لم تستوفِ متطلبات إجراء هذا الامتحان مع المراقبة.\n"
+"    "
+
+#: templates/proctored_exam/failed-prerequisites.html:14
+msgid ""
+"\n"
+"    You did not satisfy the following prerequisites:\n"
+"    "
+msgstr ""
+"\n"
+"    لم تستوفِ الشروط التالية:\n"
+"    "
+
+#: templates/proctored_exam/failed-prerequisites.html:32
+msgid ""
+"\n"
+"        Due to unsatisfied prerequisites, you can only take this exam without proctoring.\n"
+"      "
+msgstr ""
+"\n"
+"        نظراً لعدم استيفاء المتطلبات، لا يمكنك إجراء هذا الامتحان إلا دون مُراقَبة.\n"
+"      "
+
+#: templates/proctored_exam/failed-prerequisites.html:40
+#, python-format
+msgid ""
+"\n"
+"      If you have questions about the status of your requirements, contact %(platform_name)s Support.\n"
+"    "
+msgstr ""
+"\n"
+"      إذا كانت لديك أسئلة عن حالة نتائج امتحاناتك المُراقَبة، فاتصِل بفريق دعم %(platform_name)s .\n"
+"    "
+
+#: templates/proctored_exam/inactive_account.html:4
+msgid ""
+"\n"
+"      You have not activated your account.\n"
+"    "
+msgstr ""
+"\n"
+"      لم تفعّل حسابك.\n"
+"    "
+
+#: templates/proctored_exam/inactive_account.html:10
+#, python-format
+msgid ""
+"\n"
+"      Your %(platform_name)s account has not yet been activated. To take the proctored exam,\n"
+"      you are required to activate your account.\n"
+"    "
+msgstr ""
+"\n"
+"      لم يُفعّل حسابك في %(platform_name)s بعد. لإجراء الامتحان المُراقَب، \n"
+"      يجب عليك تفعيل حسابك.\n"
+"    "
+
+#: templates/proctored_exam/inactive_account.html:16
+#, python-format
+msgid ""
+"\n"
+"      Please check your registered email's Inbox and Spam folders for an activation email from\n"
+"      %(platform_name)s.\n"
+"    "
+msgstr ""
+"\n"
+"      من فضلك تحقَّق من مجلدات البريد الوارد والبريد العشوائي في بريدك الإلكتروني الذي سجَّلت به، للعثور على رسالة تفعيل عبر البريد الإلكتروني من\n"
+"      %(platform_name)s.\n"
+"    "
+
+#: templates/proctored_exam/inactive_account.html:21
+#, python-format
+msgid ""
+"\n"
+"        If you cannot find this email, you can <a href=\"%(reset_link)s\" target=\"_blank\">reset your password</a> to\n"
+"        activate your account.\n"
+"      "
+msgstr ""
+"\n"
+"        إذا لم تتمكن من العثور على هذا البريد الإلكتروني، فيمكنك <a href=\"%(reset_link)s\" target=\"_blank\">إعادة تعيين كلمة مرورك</a>\n"
+"        لتفعيل حسابك.\n"
+"      "
+
+#: templates/proctored_exam/inactive_account.html:26
+msgid ""
+"\n"
+"        If you cannot find this email, you can reset your password to activate your account.\n"
+"      "
+msgstr ""
+"\n"
+"        إذا لم تتمكن من العثور على هذا البريد الإلكتروني، فيمكنك إعادة تعيين كلمة مرورك لتفعيل حسابك.\n"
+"      "
+
+#: templates/proctored_exam/inactive_account.html:32
+#, python-format
+msgid ""
+"\n"
+"      If you continue to have trouble please contact <a href=\"%(link_urls.contact_us)s\" target=\"_blank\">\n"
+"      %(platform_name)s Support</a>.\n"
+"    "
+msgstr ""
+"\n"
+"      إذا لم تُحل المشكلة بعد، فيُرجى الاتصال <a href=\"%(link_urls.contact_us)s\" target=\"_blank\">\n"
+"      بفريق دعم %(platform_name)s</a>.\n"
+"    "
+
+#: templates/proctored_exam/instructions.html:6
+msgid ""
+"\n"
+"      Set up and start your proctored exam\n"
+"    "
+msgstr ""
+"\n"
+"      قُم بإعداد وبدء امتحانك المراقب\n"
+"    "
+
+#: templates/proctored_exam/instructions.html:12
+msgid ""
+"\n"
+"          Note: As part of the proctored exam setup, you will be asked\n"
+"          to verify your identity. Before you begin, make sure you are\n"
+"          on a computer with a webcam, and that you have a valid form\n"
+"          of photo identification such as a driver’s license or\n"
+"          passport.\n"
+"        "
+msgstr ""
+"\n"
+"          ملاحظة: كجزء من إعداد الامتحان المُراقَب، سيُطلب \n"
+"          منك تأكيد هويتك. قبل أن تبدأ، تأكَّد من أنّك \n"
+"          تستخدم حاسوباً مزوداً بكاميرا ويب، وأنّ لديك وثيقة صالحة \n"
+"          لإثبات هويتك تحمل صورة لك، مثلاً: رخصة القيادة أو\n"
+"           جواز السفر.\n"
+"        "
+
+#: templates/proctored_exam/instructions.html:27
+#, python-format
+msgid ""
+"\n"
+"            If you have issues relating to proctoring, you can contact %(provider_name)s technical support by emailing %(provider_tech_support_email)s  or by calling %(provider_tech_support_phone)s.\n"
+"          "
+msgstr ""
+"\n"
+"            إذا كانت لديك مشاكل تتعلق بالمُراقَبة، فيمكنك التواصل مع الدعم الفني لـ %(provider_name)s عبر البريد الإلكتروني على %(provider_tech_support_email)s أو عن طريق الاتصال بالرقم %(provider_tech_support_phone)s.\n"
+"          "
+
+#: templates/proctored_exam/instructions.html:33
+#: templates/proctored_exam/instructions.html:78
+msgid "Start System Check"
+msgstr "ابدأ فحص النظام"
+
+#: templates/proctored_exam/instructions.html:40
+msgid ""
+"\n"
+"          Step 1\n"
+"        "
+msgstr ""
+"\n"
+"          الخُطوة الأولى\n"
+"        "
+
+#: templates/proctored_exam/instructions.html:45
+msgid ""
+"\n"
+"          Copy this unique exam code. You will be prompted to paste this code later before you start the exam.\n"
+"        "
+msgstr ""
+"\n"
+"          انسخ رمز الامتحان الفريد هذا. إذ سيُطلب منك لصقه لاحقاً قبل بدء الامتحان.\n"
+"        "
+
+#: templates/proctored_exam/instructions.html:54
+msgid ""
+"\n"
+"        Select the exam code, then copy it using Control + C (Windows) or Command + C (Mac).\n"
+"      "
+msgstr ""
+"\n"
+"        حَدِّد رمز الامتحان، ثم انسخه بالضغط على Control + C (لنظام ويندوز) أو Command + C (لنظام ماك).\n"
+"      "
+
+#: templates/proctored_exam/instructions.html:59
+msgid ""
+"\n"
+"          Step 2\n"
+"        "
+msgstr ""
+"\n"
+"          الخُطوة الثانية\n"
+"        "
+
+#: templates/proctored_exam/instructions.html:64
+msgid ""
+"\n"
+"        Start your system check now. A new window will open for this step and you will verify your identity.\n"
+"      "
+msgstr ""
+"\n"
+"        ابدأ فحص نظامك الآن. ستُفتح نافذة جديدة لهذه الخطوة وستؤكد هويتك.\n"
+"      "
+
+#: templates/proctored_exam/instructions.html:74
+msgid "Have a computer with a functioning webcam"
+msgstr "جهِّز حاسوباً مزوّداً بكاميرا ويب تعمل"
+
+#: templates/proctored_exam/instructions.html:75
+msgid "Have your valid photo ID (e.g. driver's license or passport) ready"
+msgstr ""
+"جهِّز بطاقة هوية صالحة تحتوي على صورة شخصية (على سبيل المثال، رخصة القيادة "
+"أو جواز السفر)"
+
+#: templates/proctored_exam/instructions.html:81
+msgid ""
+"\n"
+"          Step 3\n"
+"        "
+msgstr ""
+"\n"
+"          الخُطوة الثالثة\n"
+"        "
+
+#: templates/proctored_exam/instructions.html:86
+msgid ""
+"\n"
+"          For security and exam integrity reasons, we ask you to sign in to your edX account. Then we will direct you to the RPNow proctoring experience.\n"
+"        "
+msgstr ""
+"\n"
+"          لأسباب أمنية ولسلامة الامتحان، نطلب منك تسجيل الدخول إلى حسابك في إدكس، ثم سنوجهك إلى تجربة مُراقَبة RPNow.\n"
+"        "
+
+#: templates/proctored_exam/instructions.html:100
+#: templates/proctored_exam/proctoring_opt_out_button.html:5
+msgid "Take this exam without proctoring."
+msgstr "قدِّم هذا الامتحان دون مُراقَبة."
+
+#: templates/proctored_exam/onboarding_error.html:4
+msgid ""
+"\n"
+"      You must complete an onboarding exam before taking this proctored exam\n"
+"    "
+msgstr ""
+"\n"
+"      ينبغي عليك إتمام امتحان القبول، قبل أن تُجري هذا الامتحان المُراقَب\n"
+"    "
+
+#: templates/proctored_exam/onboarding_error.html:11
+msgid ""
+"\n"
+"      Please complete an onboarding exam before attempting this exam.\n"
+"    "
+msgstr ""
+"\n"
+"      يُرجى إتمام امتحان القبول، قبل أن تحاول إجراء هذا الامتحان.\n"
+"    "
+
+#: templates/proctored_exam/onboarding_error.html:17
+#: templates/proctored_exam/onboarding_error.html:32
+msgid "Navigate to onboarding exam"
+msgstr "انتقِل إلى امتحان القبول"
+
+#: templates/proctored_exam/onboarding_error.html:21
+msgid ""
+"\n"
+"    Your onboarding exam is being reviewed. Before attempting this exam, please allow 2+ business days for your onboarding exam to be reviewed.\n"
+"  "
+msgstr ""
+"\n"
+"    تجري حالياً مراجعة امتحان القبول الخاص بك. قبل أن تحاول إجراء هذا الامتحان، يُرجى الانتظار ليومَي عمل أو أكثر حتى تكتمل مراجعة امتحان القبول.\n"
+"  "
+
+#: templates/proctored_exam/onboarding_error.html:26
+msgid ""
+"\n"
+"      Your onboarding exam failed to pass all requirements.\n"
+"    "
+msgstr ""
+"\n"
+"      لم يَكُن أداؤك في امتحان القبول كافياً لاجتياز جميع المتطلبات.\n"
+"    "
+
+#: templates/proctored_exam/onboarding_error.html:38
+#, python-format
+msgid ""
+"\n"
+"      Proctoring for your exam is provided via %(provider_name)s.\n"
+"      If you have questions about the status of your onboarding exam, contact\n"
+"      <a href=\"mailto:%(integration_specific_email)s\">%(integration_specific_email)s</a>.\n"
+"    "
+msgstr ""
+"\n"
+"      خدمة المُراقَبة لامتحانك مقدمة من %(provider_name)s.\n"
+"      إذا كانت لديك أسئلة حول امتحان القبول الخاص بك، فتواصل مع\n"
+"      <a href=\"mailto:%(integration_specific_email)s\">%(integration_specific_email)s</a>.\n"
+"    "
+
+#: templates/proctored_exam/pending-prerequisites.html:9
+msgid ""
+"\n"
+"    You have not completed the prerequisites for this exam. All requirements must be satisfied before you can take this proctored exam.\n"
+"    "
+msgstr ""
+"\n"
+"    لم تكمل المتطلبات الأساسية لهذا الامتحان. عليك أن تستوفي جميع المتطلبات قبل أن تتمكن من إجراء هذا الامتحان المراقب.\n"
+"    "
+
+#: templates/proctored_exam/pending-prerequisites.html:14
+msgid ""
+"\n"
+"    The following prerequisites are in a <strong>pending</strong> state and must be successfully completed before you can proceed:\n"
+"    "
+msgstr ""
+"\n"
+"    المتطلبات المسبقة التالية في وضع <strong>متطلبات معلقة</strong> ويجب أن تكملها بنجاح قبل أن تتمكن من المتابعة:\n"
+"    "
+
+#: templates/proctored_exam/proctoring_launch_callback.html:165
+#, python-format
+msgid ""
+" From this point in time, you must follow the <a "
+"href=\"%(link_urls.online_proctoring_rules)s\" target=\"_blank\">online "
+"proctoring rules</a> to pass the proctoring review for your exam. "
+msgstr ""
+"ابتداءً من الآن، يجب عليك اتّباع <a "
+"href=\"%(link_urls.online_proctoring_rules)s\" target=\"_blank\">قواعد "
+"المُراقَبة عبر الانترنت</a> لاجتياز المراجعة المُراقَبة الخاصة بامتحانك."
+
+#: templates/proctored_exam/proctoring_launch_callback.html:173
+#, python-format
+msgid ""
+"\n"
+"            Return to the %(platform_name)s course window to start your exam. When you have finished your exam and\n"
+"            have marked it as complete, you can close this window to end the proctoring session\n"
+"            and upload your proctoring session data for review.\n"
+"          "
+msgstr ""
+"\n"
+"            عُد إلى نافذة مساق %(platform_name)s لتبدأ امتحانك. وعندما \n"
+"تنهي امتحانك \n"
+"            وتضع علامةً عليه على أنّه مكتمل، يمكنك حينها إغلاق هذه النافذه لإنهاء جلسة \n"
+"المُراقَبة \n"
+"            ورفع بيانات جلسة المُراقَبة لتتم مراجعتها\n"
+"          "
+
+#: templates/proctored_exam/ready_to_resume.html:14
+msgid ""
+"\n"
+"        To be eligible for credit or the program credential associated with this course, you must pass the proctoring review for this exam.\n"
+"    "
+msgstr ""
+"\n"
+"        لكي تكون مؤهلاً للحصول على ساعات معتمدة أو بيانات اعتماد البرنامج المرتبطة بهذا المساق، يجب عليك اجتياز المراجعة المُراقَبة لهذا الامتحان.\n"
+"    "
+
+#: templates/proctored_exam/ready_to_start.html:10
+#, python-format
+msgid ""
+"\n"
+"        &#8226; You have %(total_time)s to complete this exam. </br>\n"
+"        &#8226; Once you start the exam, you cannot stop the timer. </br>\n"
+"        &#8226; For all question types, you must click \"submit\" to complete your answer. </br>\n"
+"        &#8226; If time expires before you click \"End My Exam\", only your submitted answers will be graded.\n"
+"      "
+msgstr ""
+"\n"
+"        • لديك %(total_time)s لإتمام هذا الامتحان.</br>\n"
+"        • بمجرد بدء الامتحان، فلا يمكنك إيقاف المؤقت.</br>\n"
+"        • بالنسبة لجميع أنواع الأسئلة، يجب عليك أن تنقر على \"أرسِل\" وذلك لإتمام جوابك.</br>\n"
+"        • إذا انتهى الوقت قبل أن تنقر على \"أنهِ امتحاني\"، فستُقيّم أجوبتك المرسلة فقط.\n"
+"      "
+
+#: templates/proctored_exam/ready_to_start.html:23
+msgid ""
+"\n"
+"         You must adhere to the following rules while you complete this exam.\n"
+"         <strong>If you violate these rules, you will receive a score of 0 on the exam, and you will not be eligible for academic course credit.\n"
+"         </strong></br>\n"
+"      "
+msgstr ""
+"\n"
+"         يجب عليك الالتزام بالقواعد التالية أثناء إتمامك هذا الامتحان.\n"
+"         <strong> إذا انتُهكت هذه القواعد، فستحصل على درجة 0 في الامتحان، ولن تكون مؤهلاً للحصول على ساعات دراسية معتمدة في المساق.\n"
+"         </strong></br>\n"
+"      "
+
+#: templates/proctored_exam/ready_to_start.html:29
+#, python-format
+msgid ""
+"\n"
+"          %(platform_name)s Rules for Online Proctored Exams\n"
+"      "
+msgstr ""
+"\n"
+"          قواعد %(platform_name)s للامتحانات المُراقَبة عبر الإنترنت\n"
+"      "
+
+#: templates/proctored_exam/ready_to_start.html:41
+#, python-format
+msgid ""
+"\n"
+"        The following additional rules apply to this exam. These rules take precedence over the Rules for Online Proctored Exams.</br> </br>\n"
+"\n"
+"        %(exam_review_policy)s </br>\n"
+"      "
+msgstr ""
+"\n"
+"        تنطبق القواعد الإضافية التالية على هذا الامتحان. تتمتع هذه القواعد بالأولوية على قواعد الامتحانات المُراقَبة عبر الإنترنت.</br></br>\n"
+"\n"
+"        %(exam_review_policy)s</br>\n"
+"      "
+
+#: templates/proctored_exam/ready_to_submit.html:4
+msgid ""
+"\n"
+"      Are you sure you want to end your proctored exam?\n"
+"    "
+msgstr ""
+"\n"
+"      هل أنت واثق من رغبتك في إنهاء الامتحان المُراقَب؟\n"
+"    "
+
+#: templates/proctored_exam/ready_to_submit.html:12
+msgid ""
+"Once you click \"Yes, end my proctored exam\", the exam will be closed, and "
+"your proctoring session will be submitted for review."
+msgstr ""
+"بمجرد النقر على \"نعم، أنهِ امتحاني المُراقَب\" سيُغلق الامتحان، وستُرسل "
+"جلسة المُراقَبة الخاصة بك للمراجعة."
+
+#: templates/proctored_exam/ready_to_submit.html:15
+msgid "Yes, end my proctored exam"
+msgstr "نعم، أنهِ امتحاني المُراقَب"
+
+#: templates/proctored_exam/ready_to_submit.html:21
+msgid ""
+"\n"
+"        No, I'd like to continue working\n"
+"      "
+msgstr ""
+"\n"
+"        كلّا، أريد مواصلة العمل\n"
+"      "
+
+#: templates/proctored_exam/rejected.html:5
+msgid ""
+"\n"
+"        Your proctoring session was reviewed, but did not pass all requirements\n"
+"      "
+msgstr ""
+"\n"
+"        تمّت مراجعة جلسة المراقبة الخاصة بك، لكنها لم تستوفِ جميع المتطلبات\n"
+"      "
+
+#: templates/proctored_exam/rejected.html:13
+#, python-format
+msgid ""
+"\n"
+"        If you have questions about the status of your proctoring session results, contact %(platform_name)s Support.\n"
+"      "
+msgstr ""
+"\n"
+"        إذا كانت لديك أسئلة عن حالة نتائج امتحاناتك المُراقَبة، فاتصِل بفريق دعم %(platform_name)s.\n"
+"      "
+
+#: templates/proctored_exam/submitted.html:9
+msgid "Your recorded data should now be uploaded for review."
+msgstr "يجب أن تُرفع بياناتك المُسجّلة الآن للمراجعة."
+
+#: templates/proctored_exam/submitted.html:13
+msgid ""
+"Proctoring results are usually available within 5 business days after you "
+"submit your exam."
+msgstr ""
+"عادةً ما تكون نتائج المراقبة متاحة في غضون خمسة أيام عمل بعد تقديم الامتحان."
+
+#: templates/proctored_exam/submitted.html:19
+#, python-format
+msgid ""
+"\n"
+"      If you have questions about the status of your proctored exam results, contact %(platform_name)s Support.\n"
+"    "
+msgstr ""
+"\n"
+"       إذا كانت لديك أسئلة عن حالة نتائج امتحاناتك المُراقَبة، فاتصِل بفريق دعم %(platform_name)s. \n"
+"    "
+
+#: templates/proctored_exam/verified.html:5
+msgid ""
+"\n"
+"                Your proctoring session was reviewed successfully. Go to your progress page to view your exam grade.\n"
+"            "
+msgstr ""
+"\n"
+"                تمّت مراجعة جلسة المراقبة الخاصة بك بنجاح. انتقِل إلى صفحة التقدم الخاصة بك لرؤية درجتك في الامتحان.\n"
+"            "
+
+#: templates/proctored_exam/visit_exam_content.html:5
+msgid ""
+"\n"
+"      To view your exam questions and responses, select <strong>View my exam</strong>. The exam's review status is shown in the left navigation pane.\n"
+"    "
+msgstr ""
+"\n"
+"      لرؤية أسئلة الامتحان وإجاباتك عنها، اختَر <strong>اعرض امتحاني</strong>. ستظهر حالة مراجعة الامتحان في لوحة التنقل اليمنى.\n"
+"    "
+
+#: templates/proctored_exam/visit_exam_content.html:11
+msgid "View my exam"
+msgstr "اعرض امتحاني"
+
+#: templates/timed_exam/entrance.html:4
+#, python-format
+msgid ""
+"\n"
+"    %(exam_name)s is a Timed Exam (%(total_time)s)\n"
+"    "
+msgstr ""
+"\n"
+"    %(exam_name)s هو امتحان محدد بوقت (%(total_time)s)\n"
+"    "
+
+#: templates/timed_exam/entrance.html:11
+msgid "To pass this exam, you must complete the problems in the time allowed."
+msgstr "لاجتياز هذا الامتحان، يجب عليك حل جميع المسائل خلال الوقت المتاح."
+
+#: templates/timed_exam/entrance.html:13
+msgid "After you select "
+msgstr "بعد اختيارك"
+
+#: templates/timed_exam/entrance.html:15
+msgid "I am ready to start this timed exam,"
+msgstr "أنا مستعد لبدء هذا الامتحان المحدد بوقت."
+
+#: templates/timed_exam/entrance.html:17
+msgid "you will have "
+msgstr "سيتوجب عليك أن"
+
+#: templates/timed_exam/entrance.html:17
+msgid " to complete and submit the exam."
+msgstr " لإتمام وإرسال الامتحان."
+
+#: templates/timed_exam/entrance.html:21
+msgid ""
+"\n"
+"        I am ready to start this timed exam.\n"
+"      "
+msgstr ""
+"\n"
+"        أنا مستعد لبدء هذا الامتحان المحدد بوقت.\n"
+"      "
+
+#: templates/timed_exam/footer.html:3
+msgid "Can I request additional time to complete my exam?"
+msgstr "هل يمكنني أن أطلب وقتاً إضافياً لإتمام امتحاني؟"
+
+#: templates/timed_exam/ready_to_submit.html:4
+msgid ""
+"\n"
+"      Are you sure that you want to submit your timed exam?\n"
+"    "
+msgstr ""
+"\n"
+"      هل أنت واثق من رغبتك في إرسال امتحانك المحدد بوقت؟\n"
+"    "
+
+#: templates/timed_exam/ready_to_submit.html:9
+msgid ""
+"\n"
+"      Make sure that you have selected \"Submit\" for each problem before you submit your exam.\n"
+"    "
+msgstr ""
+"\n"
+"      تأكَّد من اختيارك \"أرسِل\" لكل مسألة، قبل تسليم الامتحان.\n"
+"    "
+
+#: templates/timed_exam/ready_to_submit.html:14
+msgid ""
+"\n"
+"      After you submit your exam, your exam will be graded.\n"
+"    "
+msgstr ""
+"\n"
+"      بعد تسليم إجاباتك، سيُقيَّم امتحانك.\n"
+"    "
+
+#: templates/timed_exam/ready_to_submit.html:19
+msgid ""
+"\n"
+"      Yes, submit my timed exam.\n"
+"    "
+msgstr ""
+"\n"
+"      نعم، أرسِل امتحاني المحدد بوقت.\n"
+"    "
+
+#: templates/timed_exam/ready_to_submit.html:25
+msgid ""
+"\n"
+"        No, I want to continue working.\n"
+"      "
+msgstr ""
+"\n"
+"        كلّا، أريد مواصلة العمل.\n"
+"      "
+
+#: templates/timed_exam/submitted.html:6
+msgid ""
+"\n"
+"                The time allotted for this exam has expired. Your exam has been submitted and any work you completed\n"
+"                will be graded.\n"
+"            "
+msgstr ""
+"\n"
+"                لقد انتهى الوقت المخصص لهذا الامتحان. لقد أُرسل امتحانك، وسيُقيَّم أيّ \n"
+"                عمل أتممته فيه.\n"
+"            "
+
+#: templates/timed_exam/submitted.html:11
+msgid ""
+"\n"
+"                You have submitted your timed exam.\n"
+"            "
+msgstr ""
+"\n"
+"                لقد أرسلت امتحانك المحدد بوقت.\n"
+"            "
+
+#: templates/timed_exam/submitted.html:21
+msgid ""
+"\n"
+"                After the due date has passed, you can review the exam, but you cannot change your answers.\n"
+"            "
+msgstr ""
+"\n"
+"                بعد انقضاء الموعد المحدد، يمكنك مراجعة الامتحان، لكن لن تتمكن من تغيير إجاباتك.\n"
+"            "
+
+#: utils.py:342
+msgid "a proctored exam"
+msgstr "امتحان مُراقَب"
+
+#: utils.py:345
+msgid "a timed exam"
+msgstr "امتحان محدد بوقت"
+
+#: utils.py:348
+msgid "an onboarding exam"
+msgstr "امتحان القبول"
+
+#: utils.py:350
+msgid "a practice exam"
+msgstr "امتحان تدريبي"
+
+#: views.py:664
+msgid "Missing required query parameter course_id"
+msgstr "متغير الاستعلام المطلوب course_id مفقود"
+
+#: views.py:694 views.py:875
+msgid "There is no onboarding exam related to this course id."
+msgstr "لا يوجد امتحان قبول مرتبط بمعرّف هذا المساق."
+
+#: views.py:723
+msgid "There is no onboarding exam accessible to this user."
+msgstr "لا يوجد امتحان قبول يمكن لهذا المستخدم الوصول إليه."
+
+#: views.py:773
+#, python-brace-format
+msgid "No onboarding status API for {proctor_service}"
+msgstr "لا توجد واجهة برمجة تطبيقات لحالة الإعداد لـ {proctor_service}"
+
+#: views.py:925
+msgid ""
+"The onboarding service is temporarily unavailable. Please try again later."
+msgstr "خدمة التسجيل غير متاحة مؤقتاً. من فضلك حاول مجدداً في وقت لاحق."
+
+#: views.py:2158
+#, python-brace-format
+msgid "No exams in course {course_id}."
+msgstr "لا توجد امتحانات في مساق {course_id}."
+
+#: views.py:2164
+#, python-brace-format
+msgid "No proctored exams in course {course_id}"
+msgstr "لا توجد امتحانات مُراقَبة في المساق {course_id}"
+
+#: views.py:2191
+#, python-brace-format
+msgid "No instructor dashboard for {proctor_service}"
+msgstr "ليس هناك لوحة للمعلم لـ {proctor_service}"

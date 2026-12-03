@@ -1,0 +1,2034 @@
+# #-#-#-#-#  django.po (edx-ora2)  #-#-#-#-#
+# edX translation file
+# Copyright (C) 2018 edX
+# This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
+# EdX Team <info@edx.org>, 2018.
+# 
+# Translators:
+# Brian Smith, 2026
+# Grant Anderson, 2026
+# Sulaiman Muthanna, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: edx-ora2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-30 01:00+0000\n"
+"PO-Revision-Date: 2026-08-07 10:24+0000\n"
+"Last-Translator: Sulaiman Muthanna, 2026\n"
+"Language-Team: Arabic (https://app.transifex.com/open-edx/teams/6205/ar/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: assessment/api/student_training.py:179
+msgid "Could not parse serialized rubric"
+msgstr "تعذّر تحليل معيار التقييم التسلسلي"
+
+#: assessment/api/student_training.py:191
+msgid ""
+"If your assignment includes a learner training step, the rubric must have at"
+" least one criterion, and that criterion must have at least one option."
+msgstr ""
+"إذا كان واجبك يتضمّن خطوة تدريب للمتعلمين، فيجب أن يتضمّن معيار التقييم "
+"مقياساً واحداً على الأقل، وأن يتضمّن هذا المقياس خياراً واحداً على الأقل."
+
+#: assessment/api/student_training.py:203
+#, python-brace-format
+msgid "Example {example_number} has a validation error: {error}"
+msgstr "نتج عن المثال {example_number} خطأ في التحقق: {error}"
+
+#: assessment/api/student_training.py:217
+#, python-brace-format
+msgid ""
+"Example {example_number} has an invalid option for \"{criterion_name}\": "
+"\"{option_name}\""
+msgstr ""
+"يوجد في المثال {example_number} خيار غير صحيح لـ\"{criterion_name}\": "
+"\"{option_name}\""
+
+#: assessment/api/student_training.py:227
+#, python-brace-format
+msgid "Example {example_number} has an extra option for \"{criterion_name}\""
+msgstr "يوجد في المثال {example_number} خيار إضافي لـ\"{criterion_name}\""
+
+#: assessment/api/student_training.py:240
+#, python-brace-format
+msgid "Example {example_number} is missing an option for \"{criterion_name}\""
+msgstr "يفتقد المثال {example_number} خياراً لـ\"{criterion_name}\""
+
+#: assessment/score_type_constants.py:21 xblock/grade_mixin.py:547
+msgid "Peer"
+msgstr "الزميل"
+
+#: assessment/score_type_constants.py:22
+msgid "Self"
+msgstr "ذاتي"
+
+#: assessment/score_type_constants.py:23
+msgid "Staff"
+msgstr "الطاقم"
+
+#: assessment/score_type_constants.py:25
+msgid "Unknown"
+msgstr "غير معروف"
+
+#: data.py:584
+#, python-brace-format
+msgid "Criterion {number}: {label}"
+msgstr "المقياس {number}: {label}"
+
+#: data.py:586
+#, python-brace-format
+msgid "Points {number}"
+msgstr "الدرجات {number}"
+
+#: data.py:587
+#, python-brace-format
+msgid "Median Score {number}"
+msgstr "النتيجة الوسطى {number}"
+
+#: data.py:588
+#, python-brace-format
+msgid "Feedback {number}"
+msgstr "الآراء والملاحظات {number}"
+
+#: data.py:917
+msgid "Item ID"
+msgstr "معرف العنصر"
+
+#: data.py:918
+msgid "Submission ID"
+msgstr "معرف الإرسال"
+
+#: data.py:930
+msgid "Anonymized Student ID"
+msgstr "معرف الطالب مخفي الهوية"
+
+#: data.py:961
+msgid "Assessment ID"
+msgstr "معرّف التقييم"
+
+#: data.py:962
+msgid "Assessment Scored Date"
+msgstr "تاريخ تسجيل نتيجة التقييم"
+
+#: data.py:963
+msgid "Assessment Scored Time"
+msgstr "وقت تسجيل نتيجة التقييم"
+
+#: data.py:964
+msgid "Assessment Type"
+msgstr "نوع التقييم"
+
+#: data.py:965
+msgid "Anonymous Scorer Id"
+msgstr "معرف صاحب النتيجة مخفي الهوية"
+
+#: data.py:967
+#: templates/legacy/staff_area/oa_student_info_assessment_detail.html:59
+msgid "Overall Feedback"
+msgstr "إجمالي الآراء والملاحظات"
+
+#: data.py:973
+msgid "Feedback Statements Selected"
+msgstr "الآراء والملاحظات التي تم انتقاؤها"
+
+#: data.py:974
+msgid "Feedback on Assessment"
+msgstr "الآراء والملاحظات المتعلقة بالتقييم"
+
+#: data.py:976
+msgid "Response Files"
+msgstr "ملفات الإجابات"
+
+#: data.py:1626 templates/legacy/edit/oa_edit_criterion.html:54
+#: xblock/studio_mixin.py:58
+msgid "None"
+msgstr "لا شيء"
+
+#: templates/legacy/edit/oa_edit.html:28
+msgid "Save"
+msgstr "احفظ"
+
+#: templates/legacy/edit/oa_edit.html:32
+msgid "Cancel"
+msgstr "ألغِ"
+
+#: templates/legacy/edit/oa_edit_assessment_steps.html:6
+msgid ""
+"Open Response Assessments allow you to configure single or multiple steps in"
+" a rubric based open response assessment sequence. The steps available below"
+" can be enabled, disable, and ordered for a flexible set of pedagogical "
+"needs."
+msgstr ""
+"تتيح لك تقييم الإجابات المفتوحة إعداد خطوة واحدة أو خطوات متعددة في تسلسل "
+"تقييم الإجابات المفتوحة المعتمدة على معيار التقييم. يمكن تفعيل الخطوات "
+"المتاحة أدناه وتعطيلها وترتيبها لبناء مجموعة مرنة من الاحتياجات التعليمية."
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:5
+msgid "Display Name "
+msgstr "الاسم الظاهر"
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:8
+msgid "The display name for this component."
+msgstr "الاسم الظاهر لهذا المكون."
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:20
+msgid ""
+"Specify whether learners must include a text based response to this "
+"problem's prompt."
+msgstr "حدِّد ما إذا كان يجب على المتعلمين إدخال إجابات نصية لهذه المسألة."
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:25
+msgid "Response Editor"
+msgstr "محرر الإجابات"
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:33
+msgid ""
+"Select which editor learners will use to include a text based response to "
+"this problem's prompt."
+msgstr ""
+"حدد المحرر الذي سيستخدمه المتعلمون لإدخال إجاباتهم النصية لهذه المسألة."
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:38
+msgid "File Uploads Response"
+msgstr "الإجابة بإرسال ملفات"
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:46
+msgid ""
+"Specify whether learners are able to upload files as a part of their "
+"response."
+msgstr "حدد ما إذا كان بإمكان المتعلمين رفع الملفات كجزء من الإجابة."
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:56
+msgid ""
+"Specify whether learners can upload more than one file. This has no effect "
+"if File Uploads Response is set to None. This is automatically set to True "
+"for Team Assignments. "
+msgstr ""
+"حدد ما إذا كان بإمكان المتعلمين رفع أكثر من ملف واحد. ليس لهذا الخيار أثر "
+"إذا عُيّنت قيمة \"الإجابة بإرسال ملفات\" إلى \"لا شيء\". يُعيّن ذلك تلقائياً"
+" إلى \"نعم\" لمهام الفريق."
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:91
+msgid "Allow LaTeX Responses"
+msgstr "إتاحة الإجابات بصيغة \"LaTeX\""
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:97
+msgid "Specify whether learners can write LaTeX formatted strings"
+msgstr "حدد ما إذا كان بإمكان الطلاب أن يكتبوا نصوصاً بصيغة \"LaTeX\""
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:104
+msgid " (Disabled)"
+msgstr "(معطّل)"
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:129
+msgid "Teams Enabled"
+msgstr "الفرق مفعّلة"
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:141
+msgid "Select Team-Set"
+msgstr "اختَر مجموعة الفِرق"
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:155
+msgid "Show Rubric During Response"
+msgstr "أظهِر معيار التقييم أثناء الإجابة"
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:162
+msgid ""
+"Specify whether learners can see the rubric while they are working on their "
+"response."
+msgstr ""
+"حدد ما إذا كان بإمكان المتعلمين رؤية معيار التقييم أثناء تحضيرهم إجاباتهم."
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:174
+msgid ""
+"Set to TRUE to allow learners to resubmit ungraded work. Set to FALSE if "
+"resubmissions are not allowed."
+msgstr ""
+"اختَر \"نعم\" لتسمح للمتعلمين بإعادة تقديم الإجابات غير المقيّمة. اختَر "
+"\"خطأ\" إذا كان ذلك غير مسموح به."
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:178
+msgid "Resubmission Grace Period"
+msgstr "فترة السماح بتسليم الواجبات المتأخرة"
+
+#: templates/legacy/edit/oa_edit_basic_settings_list.html:187
+msgid ""
+"Specify the maximum period during which resubmissions are allowed. If left "
+"blank, learners will be able to reset their submission as long as it has not"
+" been graded. The grace period starts once the learner has submitted their "
+"response."
+msgstr ""
+"حدد المدة القصوى التي يُسمح خلالها بتسليم الواجبات المتأخرة. إذا تُرك هذا "
+"الحقل فارغاً، فسيُسمح للمتعلمين بإعادة تعيين واجباتهم المرسلة ما لم تكن قد "
+"صُحّحت. تبدأ فترة السماح بمجرد أن يسلم المتعلم واجبه."
+
+#: templates/legacy/edit/oa_edit_criterion.html:6
+#: templates/legacy/staff_area/oa_student_info.html:122
+#: templates/legacy/staff_area/oa_student_info_assessment_detail.html:25
+msgid "Criterion"
+msgstr "المقياس"
+
+#: templates/legacy/edit/oa_edit_criterion.html:7
+msgid "You cannot delete a criterion after the assignment has been released."
+msgstr "لا يمكنك حذف أحد المقاييس بعد أن يُنشر الواجب."
+
+#: templates/legacy/edit/oa_edit_criterion.html:9
+#: templates/legacy/edit/oa_edit_option.html:7
+#: templates/legacy/edit/oa_edit_prompt.html:10
+#: templates/legacy/edit/oa_training_example.html:10
+msgid "Remove"
+msgstr "احذف"
+
+#: templates/legacy/edit/oa_edit_criterion.html:17
+msgid "Criterion Name"
+msgstr "اسم المقياس"
+
+#: templates/legacy/edit/oa_edit_criterion.html:29
+msgid "Criterion Prompt"
+msgstr "السؤال المرتبط بالمقياس"
+
+#: templates/legacy/edit/oa_edit_criterion.html:52
+msgid "Feedback for This Criterion"
+msgstr "الآراء والملاحظات على هذا المقياس"
+
+#: templates/legacy/edit/oa_edit_criterion.html:61
+msgid ""
+"Select one of the options above. This describes whether or not the reviewer "
+"will have to provide criterion feedback."
+msgstr ""
+"حدِّد أحد الخيارات أعلاه. يصف هذا؛ ما إذا كان على المراجع تقديم ملاحظات "
+"تتعلق بمقياس التقييم."
+
+#: templates/legacy/edit/oa_edit_header_and_validation.html:8
+#: templates/legacy/edit/oa_edit_prompt.html:7
+msgid "Prompt"
+msgstr "السؤال"
+
+#: templates/legacy/edit/oa_edit_header_and_validation.html:15
+msgid "Rubric"
+msgstr "معيار التقييم"
+
+#: templates/legacy/edit/oa_edit_header_and_validation.html:29
+msgid "Assessment steps"
+msgstr "خطوات التقييم"
+
+#: templates/legacy/edit/oa_edit_header_and_validation.html:36
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: templates/legacy/edit/oa_edit_option.html:29
+msgid "Option Points"
+msgstr "درجات الخيار"
+
+#: templates/legacy/edit/oa_edit_option.html:42
+msgid "Option Explanation"
+msgstr "شرح الخيار"
+
+#: templates/legacy/edit/oa_edit_peer_assessment.html:10
+msgid "Step: Peer Assessment"
+msgstr "الخطوة: تقييم الزملاء"
+
+#: templates/legacy/edit/oa_edit_peer_assessment.html:15
+msgid ""
+"Peer Assessment allows students to provide feedback to other students and "
+"also receive feedback from others in their final grade. Often, though not "
+"always, this step is preceded by Self Assessment or Learner Training steps."
+msgstr ""
+"يسمح تقييم الزملاء للمتعلمين بتقديم ملاحظاتهم إلى الطلاب الآخرين والحصول "
+"عليها أيضاً من زملائهم عند التقييم النهائي. غالباً ما تُسبق هذه الخطوة "
+"بخطوات التقييم الذاتي أو تدريب المتعلمين، ولكن ليس دائما."
+
+#: templates/legacy/edit/oa_edit_peer_assessment.html:18
+msgid ""
+"Configuration: For this step to be configured you must specify the number of"
+" peer reviews a student will be assessed with, and the number of peer a "
+"student must grade. Additional options can be specified."
+msgstr ""
+"الإعداد: لكي يتم إعداد هذه الخطوة، يجب تحديد عدد مراجعات الزملاء التي سيتم "
+"تقييم المتعلم بناء عليها، وعدد الزملاء الذين يجب على المتعلم تقييمهم. يمكن "
+"تحديد خيارات إضافية."
+
+#: templates/legacy/edit/oa_edit_peer_assessment.html:32
+msgid ""
+"Specify the number of peer assessments that each learner must complete. "
+"Valid numbers are 1 to 99."
+msgstr ""
+"حدِّد عدد تقييمات الزملاء التي يجب على كل متعلم إكمالها. الأرقام الصالحة من "
+"1 إلى 99."
+
+#: templates/legacy/edit/oa_edit_peer_assessment.html:43
+msgid "Enable Flexible Peer Grade Averaging"
+msgstr "فعِّل الاحتساب المرن لمتوسط تقييمات الزملاء"
+
+#: templates/legacy/edit/oa_edit_peer_assessment.html:53
+msgid ""
+"This feature is being enabled by the course-level setting. It can be found "
+"under the Open Response Assessment Settings card on the Pages & Resources "
+"studio page."
+msgstr ""
+"فُعّلت هذه الميزة من خلال إعدادات المساق. يمكن العثور على هذا الإعداد ضِمن "
+"بطاقة \"إعدادات تقييم الإجابات المفتوحة\" في صفحة استوديو \"الصفحات "
+"والموارد\"."
+
+#: templates/legacy/edit/oa_edit_peer_assessment.html:60
+msgid "Grading strategy for the peer assessment"
+msgstr "استراتيجية التقييم الدرجات في تقييم الزملاء"
+
+#: templates/legacy/edit/oa_edit_peer_assessment.html:66
+msgid ""
+"Select the preferred grading strategy for the peer assessment. By default, "
+"the median across all peer reviews is used to calculate the final grade. If "
+"you select the mean, the average of all peer reviews will be used."
+msgstr ""
+"اختَر استراتيجية التقييم المفضلة لتقييم الزملاء. في الحالة الافتراضية، "
+"يُستخدم الوسيط لجميع مراجعات الزملاء في احتساب الدرجة النهائية. فيما لو حددت"
+" المتوسط، فسيُستخدم معدل جميع مراجعات الزملاء."
+
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:5
+msgid "Peer Assessment Deadlines"
+msgstr "المواعيد النهائية لتقييم الزملاء"
+
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:10
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:10
+msgid "Start Date"
+msgstr "تاريخ البدء"
+
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:27
+msgid "The date and time when learners can begin assessing peer responses."
+msgstr "وقت وتاريخ إتاحة تقييم المتعلمين لزملائهم."
+
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:40
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:40
+msgid "Due Time"
+msgstr "وقت الاستحقاق"
+
+#: templates/legacy/edit/oa_edit_peer_assessment_schedule.html:48
+msgid "The date and time when all peer assessments must be complete."
+msgstr "التاريخ والوقت الذي يجب إتمام جميع تقييمات الزملاء قبلهما. "
+
+#: templates/legacy/edit/oa_edit_prompt.html:8
+msgid "You cannot delete a prompt after the assignment has been released."
+msgstr "لا يمكنك حذف السؤال بعد أن يُنشر الواجب."
+
+#: templates/legacy/edit/oa_edit_prompts.html:10
+msgid ""
+"Prompts. Replace the sample text with your own text. For more information, "
+"see the ORA documentation."
+msgstr ""
+"الأسئلة. استبدِل المثال النصيّ بنصّك. للمزيد من المعلومات، راجِع وثائق تقييم"
+" الإجابات المفتوحة \"ORA\"."
+
+#: templates/legacy/edit/oa_edit_prompts.html:22
+msgid "Add Prompt"
+msgstr "أضِف سؤالاً"
+
+#: templates/legacy/edit/oa_edit_rubric.html:14
+msgid ""
+"Rubrics are made up of criteria, which usually contain one or more options. "
+"Each option has a point value. This template contains two sample criteria "
+"and their options. Replace the sample text with your own text. For more "
+"information, see the ORA documentation."
+msgstr ""
+"يتكون معيار التقييم من مقاييس تحتوي عادةً خياراً واحداً أو أكثر، ولكل خيار "
+"قيمة معيّنة من النقاط. يحوي هذا النموذج نموذجَي مقياسين مع خياراتهما. استبدل"
+" المثال النصي بنصك. للحصول على مزيد من المعلومات، راجِع وثائق تقييم الإجابات"
+" المفتوحة (ORA)."
+
+#: templates/legacy/edit/oa_edit_rubric.html:29
+msgid "Add Criterion"
+msgstr "أضِف مقياساً"
+
+#: templates/legacy/edit/oa_edit_rubric.html:35
+msgid "Feedback for This Response"
+msgstr "الآراء والملاحظات على هذه الإجابة"
+
+#: templates/legacy/edit/oa_edit_rubric.html:40
+msgid "Feedback Instructions"
+msgstr "تعليمات الآراء والملاحظات"
+
+#: templates/legacy/edit/oa_edit_rubric.html:44
+msgid ""
+"Encourage learners to provide feedback on the response they have graded. You"
+" can replace the sample text with your own."
+msgstr ""
+"شجِّع المتعلمين على تقديم آرائهم وملاحظاتهم على الإجابات التي صحّحوها. "
+"ويمكنك استبدال المثال النصّي بنصّ خاص بك."
+
+#: templates/legacy/edit/oa_edit_rubric.html:49
+msgid "Default Feedback Text"
+msgstr "النص الافتراضي للآراء والملاحظات"
+
+#: templates/legacy/edit/oa_edit_rubric.html:53
+msgid ""
+"Enter feedback text that learners will see before they enter their own "
+"feedback. Use this text to show learners a good example peer assessment."
+msgstr ""
+"أدخِل نص الآراء والملاحظات الذي سيراه المتعلّمون قبل كتابة آراءهم "
+"وملاحظاتهم. استخدِم هذا النص لتُريَ المتعلمين مثالاً جيداً على تقييم "
+"الزملاء."
+
+#: templates/legacy/edit/oa_edit_schedule.html:9
+msgid "Select a deadline configuration option"
+msgstr "حدّد خيارات إعداد الموعد النهائي"
+
+#: templates/legacy/edit/oa_edit_schedule.html:35
+msgid "Response Start Date"
+msgstr "تاريخ بداية الإجابة"
+
+#: templates/legacy/edit/oa_edit_schedule.html:48
+msgid "Response Start Time"
+msgstr "وقت بداية الإجابة"
+
+#: templates/legacy/edit/oa_edit_schedule.html:57
+msgid "The date and time when learners can begin submitting responses."
+msgstr "التاريخ والوقت الذي يُسمح فيه للمتعلمين ببدء تقديم إجاباتهم."
+
+#: templates/legacy/edit/oa_edit_schedule.html:65
+msgid "Response Due Date"
+msgstr "تاريخ استحقاق الإجابة"
+
+#: templates/legacy/edit/oa_edit_schedule.html:78
+msgid "Response Due Time"
+msgstr "وقت استحقاق الإجابات"
+
+#: templates/legacy/edit/oa_edit_schedule.html:87
+msgid "The date and time when learners can no longer submit responses."
+msgstr "التاريخ الوقت الذي يُمنع بعده المتعلمون من تقديم إجاباتهم."
+
+#: templates/legacy/edit/oa_edit_self_assessment.html:8
+msgid "Step: Self Assessment"
+msgstr "الخطوة: التقييم الذاتي"
+
+#: templates/legacy/edit/oa_edit_self_assessment.html:12
+msgid ""
+"Self Assessment asks learners to grade their own submissions against the "
+"rubric."
+msgstr "يطلب التقييم الذاتي من المتعلمين تقييم إجاباتهم وفقاً لمعيار التقييم."
+
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:5
+msgid "Self Assessment Deadlines"
+msgstr "المواعيد النهائية للتقييم الذاتي"
+
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:27
+msgid "The date and time when learners can begin assessing their responses."
+msgstr "التاريخ والوقت الذي يمكن للمتعلمين البدء بتقييم إجاباتهم بدءاً منه."
+
+#: templates/legacy/edit/oa_edit_self_assessment_schedule.html:48
+msgid "The date and time when all self assessments must be complete."
+msgstr "التاريخ والوقت الذي يجب إتمام جميع التقييمات الذاتية قبله."
+
+#: templates/legacy/edit/oa_edit_staff_assessment.html:12
+msgid ""
+"Staff Assessment gates sets the final grade for students if enabled with "
+"other steps, though it can also be used as a standalone step."
+msgstr ""
+"تحدد بوابات تقييم الطاقم الدرجة النهائية للطلاب إذا فُعلت مع خطوات أخرى، "
+"ويمكن أيضاً أن تُستخدم كخطوة مستقلة."
+
+#: templates/legacy/edit/oa_edit_student_training.html:9
+msgid "Step: Learner Training"
+msgstr "الخطوة: تدريب المتعلمين"
+
+#: templates/legacy/edit/oa_edit_student_training.html:14
+msgid ""
+"Learner Training is used to help students practice grading a simulated peer "
+"submission in order to train them on the rubric and ensure learner's "
+"understand the rubric for either Self or Peer Assessment steps."
+msgstr ""
+"يُستخدم تدريب المتعلمين لمساعدة المتعلمين على التدرب على تصحيح الإجابات "
+"باستخدام المحاكاة، وذلك لغرض تدريبهم على معيار التقييم ولضمان فهم المتعلم "
+"لمعيار التقييم، ليتمكنوا من تطبيقه في التقييم الذاتي أوتقييم الزملاء."
+
+#: templates/legacy/edit/oa_edit_student_training.html:17
+msgid ""
+"Configuration: For this step to be fully configured you must provide one or "
+"more graded sample responses. Learners must then match this instructor score"
+" to advance and are provided feedback when their score doesn't match the "
+"sample response."
+msgstr ""
+"الإعداد: لكي يتم إعداد هذه الخطوة بالكامل، يجب أن توفّر نموذجاً واحداً أو "
+"أكثر من الإجابات التي قُيّمت. ويجب على المتعلمين بعد ذلك مطابقة تقييم المعلم"
+" ليتقدموا إلى الخطوة التالية، ويقدّموا ملاحظات عندما لا تتطابق نتيجتهم مع "
+"نموذج الإجابة."
+
+#: templates/legacy/edit/oa_edit_student_training.html:22
+msgid "View / Add Sample Responses"
+msgstr "اعرض/ أضِف إجابة نموذجية"
+
+#: templates/legacy/edit/oa_edit_student_training.html:32
+msgid "Add Sample Response"
+msgstr "أضِف إجابة نموذجية"
+
+#: templates/legacy/edit/oa_rubric_reuse.html:4
+msgid "Clone Rubric"
+msgstr "انسَخ معيار التقييم"
+
+#: templates/legacy/edit/oa_rubric_reuse.html:7
+msgid ""
+"To clone a rubric from an existing published or unpublished draft, you can "
+"search by the Block ID. Note that cloning is one-way, meaning changes made "
+"after cloning will only affect the rubric being modified, and will not "
+"modify any rubric it was cloned from."
+msgstr ""
+"لنسخ معيار تقييم من مُسوّدة موجودة مسبقاً منشورة كانت أو غير منشورة، يمكنك "
+"البحث بمعرّف الكتلة. لاحظ أنّ الاستنساخ أحادي الاتجاه، أي أنّ التغييرات التي"
+" تُجرى بعد الاستنساخ، ستُطبّق فقط على معيار التقييم الذي يجري تعديله، ولن "
+"تؤثّر على أيّ معيار تقييم استُنسِخ منه."
+
+#: templates/legacy/edit/oa_rubric_reuse.html:31
+msgid "Clone"
+msgstr "استنسِخ"
+
+#: templates/legacy/edit/oa_rubric_reuse.html:37
+msgid "Rubric Successfully Cloned from Block ID: "
+msgstr "نجح استنساخ معيار التقييم من معرّف الكتلة:"
+
+#: templates/legacy/edit/oa_training_example_criterion.html:15
+#: templates/legacy/oa_rubric.html:43
+#: templates/legacy/student_training/student_training.html:128
+msgid "points"
+msgstr "الدرجات"
+
+#: templates/legacy/grade/oa_assessment_feedback.html:8
+#, python-format
+msgid ""
+"\n"
+"                %(start_tag)s%(title)s%(end_tag)s%(start_grade_tag)s - %(grade)s%(end_tag)s\n"
+"              "
+msgstr ""
+"\n"
+"                %(start_tag)s%(title)s%(end_tag)s%(start_grade_tag)s - %(grade)s%(end_tag)s\n"
+"              "
+
+#: templates/legacy/grade/oa_assessment_title.html:7
+#, python-format
+msgid ""
+"\n"
+"                      %(assessment_title)s - %(points)s point\n"
+"                  "
+msgid_plural ""
+"\n"
+"                      %(assessment_title)s - %(points)s points\n"
+"                  "
+msgstr[0] ""
+"\n"
+"                      %(assessment_title)s - صفر\n"
+"                  "
+msgstr[1] ""
+"\n"
+"                      %(assessment_title)s - درجة واحدة\n"
+"                  "
+msgstr[2] ""
+"\n"
+"                      %(assessment_title)s - درجتان\n"
+"                  "
+msgstr[3] ""
+"\n"
+"                      %(assessment_title)s - %(points)s درجات\n"
+"                  "
+msgstr[4] ""
+"\n"
+"                      %(assessment_title)s - %(points)s درجة\n"
+"                  "
+msgstr[5] ""
+"\n"
+"                      %(assessment_title)s - %(points)s درجة\n"
+"                  "
+
+#: templates/legacy/grade/oa_grade_cancelled.html:14
+#: templates/legacy/grade/oa_grade_complete.html:15
+#: templates/legacy/grade/oa_grade_complete.html:26
+#: templates/legacy/grade/oa_grade_incomplete.html:14
+#: templates/legacy/grade/oa_grade_not_started.html:14
+#: templates/legacy/grade/oa_grade_waiting.html:14
+msgid "Your Grade"
+msgstr "درجتك"
+
+#: templates/legacy/grade/oa_grade_cancelled.html:19
+#, python-format
+msgid ""
+"\n"
+"                                        %(points_earned)s out of %(points_possible)s\n"
+"                                    "
+msgstr ""
+"\n"
+"                                        %(points_earned)s من %(points_possible)s\n"
+"                                    "
+
+#: templates/legacy/grade/oa_grade_cancelled.html:38
+msgid "Your submission has been cancelled."
+msgstr "لقد أُلغيت إجابتك."
+
+#: templates/legacy/grade/oa_grade_complete.html:19
+#, python-format
+msgid ""
+"\n"
+"                                            %(points_earned)s out of %(points_possible)s\n"
+"                                        "
+msgstr ""
+"\n"
+"                                            %(points_earned)s من %(points_possible)s\n"
+"                                        "
+
+#: templates/legacy/grade/oa_grade_complete.html:38
+#: templates/legacy/response/oa_response.html:29
+msgid "Your Response"
+msgstr "إجابتك"
+
+#: templates/legacy/grade/oa_grade_complete.html:41
+msgid "Your Upload"
+msgstr "الملفات التي أرسلتها"
+
+#: templates/legacy/grade/oa_grade_complete.html:46
+msgid "Assessments of Your Response"
+msgstr "تقييمات إجابتك"
+
+#: templates/legacy/grade/oa_grade_complete.html:70
+#: templates/legacy/staff_area/oa_student_info_assessment_detail.html:28
+msgid "Points"
+msgstr "الدرجات"
+
+#: templates/legacy/grade/oa_grade_complete.html:96
+msgid "Additional comments on your response"
+msgstr "تعليقات إضافية على إجابتك"
+
+#: templates/legacy/grade/oa_grade_complete.html:117
+msgid "Provide feedback on peer assessments"
+msgstr "قدِّم ملاحظاتك على تقييمات الزملاء"
+
+#: templates/legacy/grade/oa_grade_complete.html:126
+msgid "Submitting Feedback"
+msgstr "أرسِل ملاحظاتك"
+
+#: templates/legacy/grade/oa_grade_complete.html:134
+msgid ""
+"Your feedback has been submitted. Course staff will be able to see this "
+"feedback when they review course records."
+msgstr ""
+"أُرسلت ملاحظاتك. سيتمكن طاقم المساق من رؤيتها عندما يراجعون سِجِلّات المساق."
+
+#: templates/legacy/grade/oa_grade_complete.html:140
+msgid ""
+"Course staff will be able to see any feedback that you provide here when "
+"they review course records."
+msgstr ""
+"سيتمكن طاقم المساق من رؤية أي ملاحظات تكتبها هنا عندما يراجعون سِجِلّات "
+"المساق."
+
+#: templates/legacy/grade/oa_grade_complete.html:187
+msgid ""
+"Provide feedback on the grade or comments that you received from your peers."
+msgstr "قدِّم ملاحظاتك عن الدرجة أو التعليقات التي حلصت عليها من زملائك."
+
+#: templates/legacy/grade/oa_grade_complete.html:190
+msgid "I feel the feedback I received was..."
+msgstr "أشعر بأنّ الملاحظات التي حصلت عليها كانت..."
+
+#: templates/legacy/grade/oa_grade_complete.html:200
+msgid "We could not submit your feedback"
+msgstr "تعذّر إرسال ملاحظاتك"
+
+#: templates/legacy/grade/oa_grade_complete.html:206
+msgid "Submit feedback on peer assessments"
+msgstr "أرسِل ملاحظاتك عن تقييم الزملاء"
+
+#: templates/legacy/grade/oa_grade_incomplete.html:16
+msgid "Not Completed"
+msgstr "غير مكتمل"
+
+#: templates/legacy/grade/oa_grade_incomplete.html:33
+msgid "You have not completed all the steps of this problem."
+msgstr "لم تكمل جميع خطوات هذه المسألة."
+
+#: templates/legacy/grade/oa_grade_waiting.html:33
+msgid ""
+"You have completed your steps in the assignment, but some assessments still "
+"need to be done on your response. When the assessments of your response are "
+"complete, you will see feedback from everyone who assessed your response, "
+"and you will receive your final grade."
+msgstr ""
+"لقد أتممت الخطوات المطلوبة منك لهذا الواجب، إلّا إنّه يتطلب إجراء بعض "
+"التقييمات على إجابتك. ستُعرض لك جميع الملاحظات التي أُبديت على إجابتك، "
+"وستحصل على درجتك النهائية عندما تكتمل التقييمات المطلوبة لإجابتك."
+
+#: templates/legacy/leaderboard/oa_leaderboard_show.html:20
+#, python-format
+msgid "%(num_points)s points"
+msgstr "%(num_points)s درجة"
+
+#: templates/legacy/leaderboard/oa_leaderboard_show.html:24
+#: templates/legacy/peer/oa_peer_assessment.html:84
+#: templates/legacy/peer/oa_peer_turbo_mode.html:53
+msgid "Your peer's response to the prompt above"
+msgstr "إجابة زميلك على السؤال أعلاه"
+
+#: templates/legacy/message/oa_message_cancelled.html:8
+msgid ""
+"Your team’s submission has been cancelled. Your team will receive a grade of"
+" zero unless course staff resets your assessment to allow the team to "
+"resubmit a response."
+msgstr ""
+"أُلغيت إجابة فريقك. سيحصل فريقك على درجة صفر ما لم يُعِد طاقم المساق تقييمك "
+"ليُسمح للفريق بتقديم إجابة أخرى."
+
+#: templates/legacy/message/oa_message_cancelled.html:10
+msgid ""
+"Your submission has been cancelled. You will receive a grade of zero unless "
+"course staff resets your assessment to allow you to resubmit a response."
+msgstr ""
+"أُلغيت إجابتك. ستحصل على درجة صفر ما لم يُعِد طاقم المساق تقييمك ليُسمح لك "
+"بتقديم إجابة أخرى."
+
+#: templates/legacy/message/oa_message_complete.html:8
+msgid ""
+"You have completed this assignment. Your final grade will be available when "
+"the assessments of your response are complete."
+msgstr ""
+"لقد أتممت هذا الواجب. ستُتاح درجتك النهائية عند الانتهاء من تقييم إجاباتك."
+
+#: templates/legacy/message/oa_message_incomplete.html:9
+msgid ""
+"This assignment is in progress. Learner training will close soon. Complete "
+"the learner training step to move on."
+msgstr ""
+"هذا الواجب ما زال جارياً. سيُغلق تدريب المتعلمين قريباً. أكمِل خطوة تدريب "
+"المتعلمين للمتابعة."
+
+#: templates/legacy/message/oa_message_incomplete.html:11
+msgid ""
+"This assignment is in progress. Complete the learner training step to move "
+"on."
+msgstr "هذا الواجب ما زال جارياً. أكمِل خطوة تدريب المتعلمين للمتابعة."
+
+#: templates/legacy/message/oa_message_incomplete.html:15
+#: templates/legacy/message/oa_message_incomplete.html:33
+msgid ""
+"This assignment is in progress. Check back later when the assessment period "
+"has started."
+msgstr "هذا الواجب ما زال جارياً. عُد لاحقاً عندما تبدأ مُهلة التقييم."
+
+#: templates/legacy/message/oa_message_incomplete.html:20
+#, python-format
+msgid ""
+"\n"
+"                                    %(start_strong)sThis assignment is in progress. The self assessment step will close soon.%(end_strong)s You still need to complete the %(start_link)sself assessment%(end_link)s step.\n"
+"                                "
+msgstr ""
+"\n"
+"                                    %(start_strong)sهذا الواجب ما زال جارياً. سيُغلق التقييم الذاتي قريباً.%(end_strong)s ما زلت بحاجة إلى إتمام خطوة %(start_link)sالتقييم الذاتي%(end_link)s.\n"
+"                                "
+
+#: templates/legacy/message/oa_message_incomplete.html:24
+#, python-format
+msgid ""
+"\n"
+"                                    This assignment is in progress. You still need to complete the %(start_link)sself assessment%(end_link)s step.\n"
+"                                "
+msgstr ""
+"\n"
+"                                    هذا الواجب ما زال جارياً. ما زلت بحاجة إلى إتمام خطوة %(start_link)sالتقييم الذاتي%(end_link)s.\n"
+"                                "
+
+#: templates/legacy/message/oa_message_incomplete.html:38
+#, python-format
+msgid ""
+"\n"
+"                                    This assignment is in progress.%(start_strong)sThe peer assessment step will close soon.%(end_strong)s All submitted peer responses have been assessed. Check back later to see if more learners have submitted responses. You still need to complete the %(start_link)speer assessment%(end_link)s step.\n"
+"                                "
+msgstr ""
+"\n"
+"                                    هذا الواجب ما زال جارياً.%(start_strong)s ستُغلق خطوة تقييم الزملاء قريباً.%(end_strong)s لقد قُيّمت كل إجابات الزملاء التي أُرسلت. عُد لاحقاً لترى إذا ما أرسل المزيد من المتعلمين إجاباتهم. ما زلت بحاجة إلى إتمام خطوة %(start_link)sتقييم الزملاء%(end_link)s.\n"
+"                                "
+
+#: templates/legacy/message/oa_message_incomplete.html:42
+#, python-format
+msgid ""
+"\n"
+"                                    This assignment is in progress. All submitted peer responses have been assessed. Check back later to see if more learners have submitted responses. You still need to complete the %(start_link)speer assessment%(end_link)s step.\n"
+"                                "
+msgstr ""
+"\n"
+"                                    هذا الواجب ما زال جارياً. لقد قُيّمت كل إجابات الزملاء التي أُرسلت. عُد لاحقاً لترى إذا ما أرسل المزيد من المتعلمين إجاباتهم. ما زلت بحاجة إلى إتمام خطوة %(start_link)sتقييم الزملاء%(end_link)s.\n"
+"                                "
+
+#: templates/legacy/message/oa_message_incomplete.html:50
+#, python-format
+msgid ""
+"\n"
+"                                    This assignment is in progress. You still need to complete the %(start_link)speer assessment%(end_link)s step.\n"
+"                                "
+msgstr ""
+"\n"
+"                                    هذا الواجب ما زال جارياً. ما زلت بحاجة إلى إتمام خطوة %(start_link)sالتقييم الذاتي%(end_link)s.\n"
+"                                "
+
+#: templates/legacy/message/oa_message_no_team.html:7
+#, python-format
+msgid ""
+"\n"
+"            This is a team assignment for team-set \"%(teamset_name)s\".\n"
+"            You are currently not on a team in team-set \"%(teamset_name)s\".\n"
+"            You must be on a team in team-set \"%(teamset_name)s\" to access this team assignment.\n"
+"            "
+msgstr ""
+"\n"
+"            هذه مهمة فريق لفِرق \"%(teamset_name)s\".\n"
+"            أنت لست في فريق من فِرق \"%(teamset_name)s\".\n"
+"            يجب أن تكون في فريق من فِرق \"%(teamset_name)s\" لتتمكن من الوصول إلى مهمة الفريق هذه.\n"
+"            "
+
+#: templates/legacy/message/oa_message_open.html:7
+#, python-format
+msgid ""
+"\n"
+"                    Assignment submissions will close soon. To receive a grade, first provide a response to the prompt, then complete the steps below the %(start_tag)sYour Response%(end_tag)s field.\n"
+"                "
+msgstr ""
+"\n"
+"                    سيُغلق تسليم الواجبات قريباً. للحصول على الدرجة، عليك أولاً إرسال إجابة لهذا السؤال، ومن ثم إتمام الخطوات الموجودة تحت حقل %(start_tag)sإجابتك%(end_tag)s.\n"
+"                "
+
+#: templates/legacy/message/oa_message_open.html:11
+#, python-format
+msgid ""
+"\n"
+"                    This assignment has several steps. In the first step, you'll provide a response to the prompt. The other steps appear below the %(start_tag)sYour Response%(end_tag)s field.\n"
+"                "
+msgstr ""
+"\n"
+"                    يتضمّن هذا الواجب عدة خطوات. في الخطوة الأولى سترسل ردك على السؤال. أما باقي الخطوات فستظهر تحت حقل %(start_tag)sإجابتك%(end_tag)s.\n"
+"                "
+
+#: templates/legacy/message/oa_message_unavailable.html:6
+msgid "The instructions for this step could not be loaded."
+msgstr "تعذّر تحميل التعليمات الخاصة بهذه الخطوة."
+
+#: templates/legacy/oa_base.html:16 templates/openassessmentblock/base.html:22
+msgid ""
+"This assignment has several steps. In the first step, you'll provide a "
+"response to the prompt. The other steps appear below the Your Response "
+"field."
+msgstr ""
+"يتضمّن هذا الواجب عدة خطوات. في الخطوة الأولى سترسل ردك على السؤال. أما باقي"
+" الخطوات فستظهر تحت حقل إجابتك."
+
+#: templates/legacy/oa_base.html:37 templates/openassessmentblock/base.html:56
+#: templates/openassessmentblock/base.html:105
+msgid "Loading"
+msgstr "جاري التحميل"
+
+#: templates/legacy/oa_rubric.html:53
+msgid "Comments"
+msgstr "التعليقات"
+
+#: templates/legacy/oa_team_uploaded_files.html:9
+msgid "Files that were uploaded by your teammates:"
+msgstr "الملفات التي رفعها زملاؤك في الفريق:"
+
+#: templates/legacy/oa_team_uploaded_files.html:32
+msgid "Uploaded by"
+msgstr "رُفع بواسطة"
+
+#: templates/legacy/oa_uploaded_file.html:16
+msgid "Files that were uploaded by you:"
+msgstr "الملفات التي رفعتها:"
+
+#: templates/legacy/oa_uploaded_file.html:48
+msgid ""
+"Caution: These files were uploaded by another course learner and have not "
+"been verified, screened, approved, reviewed, or endorsed by the site "
+"administrator. If you access the files, you do so at your own risk.)"
+msgstr ""
+"تحذير: رُفعت هذه الملفات بواسطة متعلم آخر في المساق، ولم يتم التحقق منها أو "
+"فحصها أو الموافقة عليها أو مراجعتها، ولم يقرّها مسؤول الموقع. (إذا كنت ترغب "
+"بالوصول إلى هذه الملفات، فإنك تفعل ذلك على مسؤوليتك الشخصية.)"
+
+#: templates/legacy/peer/oa_peer_assessment.html:36
+msgid "Assess Peers"
+msgstr "قيِّم الزملاء"
+
+#. Translators: This string displays a date to the user, then tells them the
+#. time until that date.  Example: "available August 13th, 2014 00:00 UTC (in
+#. 5 days and 45 minutes)"
+#: templates/legacy/peer/oa_peer_assessment.html:44
+#, python-format, python-brace-format
+msgid ""
+"\n"
+"            <span id=\"oa_step_deadline_peer\" class=\"date ora-datetime\" data-datetime=\"%(start_date)s\" data-string=\"available {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+msgstr ""
+"\n"
+"            <span id=\"oa_step_deadline_peer\" class=\"date ora-datetime\" data-datetime=\"%(start_date)s\" data-string=\"available {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+
+#. Translators: This string displays a date to the user, then tells them the
+#. time until that date.  Example: "due August 13th, 2014 00:00 UTC (in 5 days
+#. and 45 minutes)"
+#: templates/legacy/peer/oa_peer_assessment.html:51
+#, python-format, python-brace-format
+msgid ""
+"\n"
+"            <span id=\"oa_step_deadline_peer\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+msgstr ""
+"\n"
+"            <span id=\"oa_step_deadline_peer\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+
+#: templates/legacy/peer/oa_peer_assessment.html:87
+#: templates/legacy/peer/oa_peer_turbo_mode.html:56
+#: templates/legacy/self/oa_self_assessment.html:70
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:45
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:38
+#: templates/legacy/staff_area/oa_student_info.html:63
+msgid "Associated Files"
+msgstr "الملفات المرتبطة بالإجابة"
+
+#: templates/legacy/peer/oa_peer_cancelled.html:19
+#: templates/legacy/response/oa_response_cancelled.html:21
+#: templates/legacy/self/oa_self_cancelled.html:21
+#: templates/legacy/student_training/student_training_cancelled.html:18
+msgid "Cancelled"
+msgstr "أُلغي"
+
+#: templates/legacy/peer/oa_peer_closed.html:20
+#, python-format
+msgid ""
+"\n"
+"            Incomplete (%(num_graded)s of %(num_must_grade)s)\n"
+"        "
+msgstr ""
+"\n"
+"            غير مكتملة (%(num_graded)s من %(num_must_grade)s)\n"
+"        "
+
+#: templates/legacy/peer/oa_peer_closed.html:35
+msgid ""
+"The due date for this step has passed. This step is now closed. You can no "
+"longer complete peer assessments or continue with this assignment, and you "
+"will receive a grade of Incomplete."
+msgstr ""
+"لقد انقضت مهلة هذه الخطوة وأُغلقت. لم يعد بإمكانك إتمام تقييم الزملاء أو "
+"متابعة العمل على هذا الواجب، وستحصل على درجة \"غير مكتمل\"."
+
+#: templates/legacy/peer/oa_peer_complete.html:13
+msgid "Completed"
+msgstr "اكتمل التقييم"
+
+#: templates/legacy/peer/oa_peer_complete.html:31
+#: templates/legacy/peer/oa_peer_turbo_mode.html:41
+#: templates/legacy/peer/oa_peer_turbo_mode_waiting.html:36
+msgid ""
+"You have successfully completed all of the required peer assessments for "
+"this assignment. You may assess additional peer responses if you want to. "
+"Completing additional assessments will not affect your final grade."
+msgstr ""
+"لقد أتممت كل تقييمات الزملاء المطلوبة لهذه المهمة. يمكنك الآن تقييم المزيد "
+"من إجابات الزملاء إذا أحببت. لن يؤثّر إتمام التقييمات الإضافية على درجتك "
+"النهائية."
+
+#: templates/legacy/peer/oa_peer_turbo_mode.html:26
+#: templates/legacy/peer/oa_peer_turbo_mode_waiting.html:20
+#, python-format
+msgid ""
+"\n"
+"        Complete (%(num_graded)s)\n"
+"      "
+msgstr ""
+"\n"
+"        مكتمل (%(num_graded)s)\n"
+"      "
+
+#: templates/legacy/peer/oa_peer_turbo_mode_waiting.html:38
+msgid ""
+"All submitted peer responses have been assessed. Check back later to see if "
+"more learners have submitted responses."
+msgstr ""
+"لقد قُيّمت كل إجابات الزملاء التي أُرسلت. عُد لاحقاً لترى إذا ما أرسل المزيد"
+" من المتعلمين إجاباتهم. "
+
+#: templates/legacy/peer/oa_peer_waiting.html:37
+msgid ""
+"All available peer responses have been assessed. Check back later to see if "
+"more learners have submitted responses. You will receive your grade after "
+"you've completed all the steps for this problem and your peers have assessed"
+" your response."
+msgstr ""
+"لقد قُيّمت كل إجابات الزملاء المتاحة. عُد لاحقاً لترى إذا ما أرسل المزيد من "
+"الزملاء إجاباتهم. ستحصل على درجتك بعد إتمامك جميع خطوات هذه المسألة وبعد "
+"تقييم زملائك لإجابتك."
+
+#: templates/legacy/response/oa_response.html:27
+msgid "Your Team's Response"
+msgstr "إجابة فريقك"
+
+#. Translators: This string displays a date to the user, then tells them the
+#. time until that date.  Example: "available August 13th, 2014 (in 5 days and
+#. 45 minutes)"
+#: templates/legacy/response/oa_response.html:39
+#, python-format, python-brace-format
+msgid ""
+"\n"
+"            <span id=\"oa_step_deadline_response\" class=\"date ora-datetime\" data-datetime=\"%(start_date)s\" data-string=\"available {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+msgstr ""
+"\n"
+"            <span id=\"oa_step_deadline_response\" class=\"date ora-datetime\" data-datetime=\"%(start_date)s\" data-string=\"available {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+
+#. Translators: This string displays a date to the user, then tells them the
+#. time until that date.  Example: "due August 13th, 2014 (in 5 days and 45
+#. minutes)"
+#: templates/legacy/response/oa_response.html:46
+#, python-format, python-brace-format
+msgid ""
+"\n"
+"            <span id=\"oa_step_deadline_response\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+msgstr ""
+"\n"
+"            <span id=\"oa_step_deadline_response\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+
+#: templates/legacy/response/oa_response.html:54
+#: templates/legacy/self/oa_self_assessment.html:56
+msgid "In Progress"
+msgstr "جاري التقييم"
+
+#: templates/legacy/response/oa_response.html:66
+msgid "Enter your team's response to the prompt."
+msgstr "أدخِل إجابة فريقك على السؤال."
+
+#: templates/legacy/response/oa_response.html:68
+msgid ""
+"\n"
+"                        Your work will save automatically and you can return to complete your team's response at any time before the due date\n"
+"                      "
+msgstr ""
+"\n"
+"                        سيُحفظ عملك تلقائياً، ويمكنك العودة لإكمال إجابة فريقك في أيّ وقت قبل تاريخ الاستحقاق.\n"
+"                      "
+
+#: templates/legacy/response/oa_response.html:81
+msgid ""
+"\n"
+"                        Your work will save automatically and you can return to complete your team's response at any time.\n"
+"                      "
+msgstr ""
+"\n"
+"                        سيُحفظ عملك تلقائياً، ويمكنك العودة لإكمال إجابة فريقك في أيّ وقت.\n"
+"                      "
+
+#: templates/legacy/response/oa_response.html:92
+msgid ""
+"Your work will save automatically and you can return to complete your "
+"response at any time before the subsection due date "
+msgstr ""
+"سيُحفظ عملك تلقائياً، ويمكنك العودة لإكمال إجابتك في أيّ وقت قبل تاريخ "
+"استحقاق القسم الفرعي"
+
+#: templates/legacy/response/oa_response.html:94
+msgid ""
+"Your work will save automatically and you can return to complete your "
+"response at any time before the course ends "
+msgstr ""
+"سيُحفظ عملك تلقائياً، ويمكنك العودة لإكمال إجابتك في أيّ وقت قبل انتهاء "
+"المساق"
+
+#: templates/legacy/response/oa_response.html:96
+msgid ""
+"Your work will save automatically and you can return to complete your "
+"response at any time before the due date "
+msgstr ""
+"سيُحفظ عملك تلقائياً، ويمكنك العودة لإكمال إجابتك في أيّ وقت قبل تاريخ "
+"الاستحقاق"
+
+#: templates/legacy/response/oa_response.html:108
+msgid ""
+"Your work will save automatically and you can return to complete your "
+"response at any time."
+msgstr "سيُحفظ عملك تلقائياً، ويمكنك العودة لإكمال إجابتك في أيّ وقت."
+
+#: templates/legacy/response/oa_response.html:150
+msgid "Team Members: "
+msgstr "أعضاء الفريق:"
+
+#: templates/legacy/response/oa_response.html:155
+#, python-format
+msgid ""
+"\n"
+"                                              %(team_members_with_external_submissions)s\n"
+"                                              have/has already submitted a response to this assignment with another team,\n"
+"                                              and will not be a part of your team's submission or assignment grade.\n"
+"                                          "
+msgstr ""
+"\n"
+"                                              لقد أرسل %(team_members_with_external_submissions)s\n"
+"                                              إجابة على هذه المسألة مع فريق آخر،\n"
+"                                              ولن يُعتمد كمشارك في ما سيسلمه فريقك أو في العلامة التي سيحصل عليها فريقك لهذه المسألة.\n"
+"                                          "
+
+#: templates/legacy/response/oa_response.html:173
+msgid "Your Response "
+msgstr "إجابتك"
+
+#: templates/legacy/response/oa_response.html:183
+msgid ""
+"\n"
+"                                              Teams should designate one team member to submit a response on behalf of the\n"
+"                                              entire team.  All team members can use this space to work on draft responses,\n"
+"                                              but you will not be able to see your teammates' drafts made in this space, so\n"
+"                                              please coordinate with them to decide on the final response the designated team\n"
+"                                              member should submit.\n"
+"                                          "
+msgstr ""
+"\n"
+"                                              ينبغي على الفِرق تعيين عضو واحد في الفريق لإرسال إجابة نيابة عن\n"
+"                                              الفريق بأكمله. ويمكن لجميع أعضاء الفريق استخدام هذه المساحة للعمل على مسودات الإجابات.\n"
+"                                              إلا أنه لا يمكنك رؤية مسودات زملائك الموجودة هنا. لذلك\n"
+"                                              يرجى التنسيق معهم للخروج بقرار فيما يخص الإجابة النهائية التي يجب على\n"
+"                                              العضو الممثل للفريق تقديمها.\n"
+"                                          "
+
+#: templates/legacy/response/oa_response.html:211
+#, python-format
+msgid ""
+"\n"
+"                                      You are currently on Team %(team_name)s. Since you were on Team %(previous_team_name)s\n"
+"                                      when they submitted a response to this assignment, you are seeing Team %(previous_team_name)s’s\n"
+"                                      response and will receive the same grade for this assignment as your former teammates.\n"
+"                                      You will not be part of Team %(team_name)s’s submission for this assignment and will not\n"
+"                                      receive a grade for their submission.\n"
+"                                  "
+msgstr ""
+"\n"
+"                                      أنت الآن عضو في فريق %(team_name)s. نظراً لأنك كنت في فريق %(previous_team_name)s \n"
+"                                      عندما أرسلوا رداً على هذا الواجب، فإنك تشاهد إجابة فريق %(previous_team_name)s وستتلقى نفس الدرجة لهذا الواجب مثل\n"
+"                                      زملائك السابقين في الفريق. لن تكون جزءاً من إرسال فريق %(team_name)s لهذا الواجب ولن تتلقى درجة بناءً عليه.\n"
+"                                  "
+
+#: templates/legacy/response/oa_response.html:253
+msgid ""
+"\n"
+"                                  Upload files and review files uploaded by you and your teammates below. Be sure to add\n"
+"                                  descriptions to your files to help your teammates identify them.\n"
+"                              "
+msgstr ""
+"\n"
+"                                  أرسِل الملفات، وراجِع الملفات التي أرسلتها وزملاؤك في الفريق أدناه. \n"
+"                                  تأكد من إضافتك وصفاً لملفاتك لمساعدة فريقك على معرفتها.\n"
+"                              "
+
+#: templates/legacy/response/oa_response.html:280
+msgid "Supported file types: "
+msgstr "أنواع الملفات المدعومة:"
+
+#: templates/legacy/response/oa_response.html:307
+msgid ""
+"One team member should submit a response with the team’s shared files and a "
+"text response on behalf of the entire team."
+msgstr ""
+"يجب على عضو واحد فقط في الفريق تقديم إجابة مرفِقاً بها الملفات التي اشترك "
+"بعملها الفريق وإجابة نصية نيابة عن كل أعضاء الفريق. "
+
+#: templates/legacy/response/oa_response.html:309
+msgid ""
+"One team member should submit a response with the team’s shared files on "
+"behalf of the entire team."
+msgstr ""
+"يجب على عضو واحد فقط في الفريق تقديم إجابة مرفِقاً بها الملفات التي اشترك "
+"بعملها الفريق نيابة عن كل أعضاء الفريق."
+
+#: templates/legacy/response/oa_response.html:315
+msgid ""
+"\n"
+"                  Learn more about team assignments here: (<a target=\"_blank\" href=\"https://support.edx.org/hc/en-us/articles/360000191067-Submit-your-response#h_01FVD8SXM9E5H2DNAG87X25ZHR\">link</a>)\n"
+"                  "
+msgstr ""
+"\n"
+"                  اعرف المزيد حول واجبات الفريق هنا: (<a target=\"_blank\" href=\"https://support.edx.org/hc/en-us/articles/360000191067-Submit-your-response#h_01FVD8SXM9E5H2DNAG87X25ZHR\">رابط</a>)\n"
+"                  "
+
+#: templates/legacy/response/oa_response_cancelled.html:34
+msgid "Your submission was cancelled. "
+msgstr "لقد أُلغي تسليم إجابتك."
+
+#: templates/legacy/response/oa_response_cancelled.html:37
+#, python-format
+msgid ""
+"\n"
+"                                Your submission has been cancelled by %(removed_by_username)s on %(removed_datetime)s\n"
+"                            "
+msgstr ""
+"\n"
+"                                لقد ألغى %(removed_by_username)s إجابتك في %(removed_datetime)s\n"
+"                            "
+
+#: templates/legacy/response/oa_response_cancelled.html:41
+#, python-format
+msgid ""
+"\n"
+"                               Your submission was cancelled on %(removed_datetime)s\n"
+"                            "
+msgstr ""
+"\n"
+"                               لقد أُلغي تسليم إجابتك في %(removed_datetime)s\n"
+"                            "
+
+#: templates/legacy/response/oa_response_closed.html:32
+msgid ""
+"The due date for this step has passed. This step is now closed. You can no "
+"longer submit a response or continue with this problem, and you will receive"
+" a grade of Incomplete. If you saved but did not submit a response, the "
+"response appears in the course records."
+msgstr ""
+"لقد انقضت مهلة هذه الخطوة وأُغلقت. لم يعد بإمكانك إرسال الإجابة أو إتمام هذه"
+" المسألة، وستحصل على درجة \"غير مكتمل\". إذا حفظت إجابتك دون إرسالها، فستظهر"
+" في سِجِلّات المساق."
+
+#: templates/legacy/response/oa_response_graded.html:20
+#: templates/legacy/response/oa_response_submitted.html:20
+#: templates/legacy/self/oa_self_complete.html:18
+#: templates/legacy/student_training/student_training_complete.html:17
+msgid "Complete"
+msgstr "مكتمل"
+
+#: templates/legacy/response/oa_response_graded.html:30
+#: templates/legacy/response/oa_response_submitted.html:51
+#: templates/legacy/self/oa_self_assessment.html:67
+msgid "Your response"
+msgstr "إجابتك"
+
+#: templates/legacy/response/oa_response_graded.html:33
+#: templates/legacy/response/oa_response_submitted.html:54
+msgid "Your Uploaded Files"
+msgstr "الملفات التي رفعتها"
+
+#: templates/legacy/response/oa_response_submitted.html:32
+msgid ""
+"Your response has been submitted. You will receive your grade after all "
+"steps are complete and your response is fully assessed."
+msgstr ""
+"لقد أُرسلت إجابتك. ستحصل على درجتك بعد إنهاء جميعِ الخطوات وبعد تقييم إجابتك"
+" بالكامل."
+
+#: templates/legacy/response/oa_response_submitted.html:34
+#, python-format
+msgid ""
+"\n"
+"                        You still need to complete the %(peer_start_tag)speer assessment%(end_tag)s and %(self_start_tag)sself assessment%(end_tag)s steps.\n"
+"                    "
+msgstr ""
+"\n"
+"                        ما زلت بحاجة لإكمال خطوتي %(peer_start_tag)sتقييم الزملاء%(end_tag)s و %(self_start_tag)sالتقييم الذاتي%(end_tag)s.\n"
+"                    "
+
+#: templates/legacy/response/oa_response_submitted.html:38
+#, python-format
+msgid ""
+"\n"
+"                        You still need to complete the %(start_tag)speer assessment%(end_tag)s step.\n"
+"                    "
+msgstr ""
+"\n"
+"                        ما زلت بحاجة لإكمال خطوة %(start_tag)sتقييم الزملاء%(end_tag)s.\n"
+"                    "
+
+#: templates/legacy/response/oa_response_submitted.html:42
+#, python-format
+msgid ""
+"\n"
+"                        You still need to complete the %(start_tag)sself assessment%(end_tag)s step.\n"
+"                    "
+msgstr ""
+"\n"
+"                        مازلت بحاجة لإكمال خطوة %(start_tag)sالتقييم الذاتي%(end_tag)s.\n"
+"                    "
+
+#: templates/legacy/response/oa_response_submitted.html:69
+msgid "Reset response and submit again"
+msgstr "أعِد تعيين الاجابة وأرسِلها مجدداً"
+
+#: templates/legacy/response/oa_response_team_already_submitted.html:15
+msgid "Error"
+msgstr "خطأ"
+
+#: templates/legacy/response/oa_response_team_already_submitted.html:29
+#, python-format
+msgid ""
+"\n"
+"                            You joined Team %(team_name)s after they submitted a response for this assignment\n"
+"                            and you will not receive a grade for their response. You have also not previously submitted\n"
+"                            a response to this assignment with another team. Please contact course staff to discuss your\n"
+"                            options for this assignment.\n"
+"                        "
+msgstr ""
+"\n"
+"                             لقد انضممت إلى فريق %(team_name)s بعد تقديمهم إجابة على هذا الواجب\n"
+"                            ولن تحصل على درجة تقييمهم ذاتها. كما أنّك لم تقدم إجابة على هذا الواجب ضمن فريق آخر.\n"
+"                            يُرجى التواصل مع طاقم المساق لمناقشة خياراتك لهذا الواجب.\n"
+"                        "
+
+#: templates/legacy/self/oa_self_assessment.html:33
+msgid "Assess Your Response"
+msgstr "قيِّم إجابتك"
+
+#. Translators: This string displays a date to the user, then tells them the
+#. time until that date.  Example: "available August 13th, 2014 (in 5 days and
+#. 45 minutes)"
+#: templates/legacy/self/oa_self_assessment.html:41
+#, python-format, python-brace-format
+msgid ""
+"\n"
+"               <span id=\"oa_step_deadline_self\" class=\"date ora-datetime\" data-datetime=\"%(start_date)s\" data-string=\"available {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"           "
+msgstr ""
+"\n"
+"               <span id=\"oa_step_deadline_self\" class=\"date ora-datetime\" data-datetime=\"%(start_date)s\" data-string=\"available {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"           "
+
+#. Translators: This string displays a date to the user, then tells them the
+#. time until that date.  Example: "due August 13th, 2014 (in 5 days and 45
+#. minutes)"
+#: templates/legacy/self/oa_self_assessment.html:48
+#, python-format, python-brace-format
+msgid ""
+"\n"
+"               <span id=\"oa_step_deadline_self\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"           "
+msgstr ""
+"\n"
+"               <span id=\"oa_step_deadline_self\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"           "
+
+#: templates/legacy/self/oa_self_assessment.html:88
+msgid "Submit your assessment"
+msgstr "أرسِل تقييمك"
+
+#: templates/legacy/self/oa_self_closed.html:32
+msgid ""
+"The due date for this step has passed. This step is now closed. You can no "
+"longer complete a self assessment or continue with this assignment, and you "
+"will receive a grade of Incomplete."
+msgstr ""
+"لقد انقضت مهلة هذه الخطوة وأُغلقت. لم يعد بإمكانك إتمام التقييم الذاتي أو "
+"متابعة العمل على هذا الواجب، وستحصل على درجة \"غير مكتمل\"."
+
+#: templates/legacy/staff/oa_staff_grade.html:13 xblock/grade_mixin.py:369
+msgid "Staff Grade"
+msgstr "تقييم طاقم المساق"
+
+#: templates/legacy/staff_area/oa_staff_area.html:22
+msgid "Demo the new Grading Experience"
+msgstr "اختبِر تجربة التقييم الجديدة"
+
+#: templates/legacy/staff_area/oa_staff_area.html:26
+msgid "View ORA in Studio"
+msgstr "اعرض تقييم الإجابات المفتوحة (ORA) في الاستوديو"
+
+#: templates/legacy/staff_area/oa_staff_area.html:31
+#: templates/legacy/staff_area/oa_staff_area.html:69
+#: templates/legacy/staff_area/oa_staff_area.html:151
+msgid "Close"
+msgstr "أغلِق"
+
+#: templates/legacy/staff_area/oa_staff_area.html:56
+msgid "Submit"
+msgstr "أرسِل"
+
+#: templates/legacy/staff_area/oa_staff_area.html:78
+msgid "Response total"
+msgstr "مجموع الإجابات"
+
+#: templates/legacy/staff_area/oa_staff_area.html:84
+msgid "Location"
+msgstr "الموقع"
+
+#: templates/legacy/staff_area/oa_staff_area.html:90
+msgid "Learner Progress"
+msgstr "تقدم المتعلم"
+
+#: templates/legacy/staff_area/oa_staff_area.html:94
+#: templates/legacy/staff_area/oa_staff_area.html:117
+msgid "Problem Step"
+msgstr "خطوة المسألة"
+
+#: templates/legacy/staff_area/oa_staff_area.html:95
+msgid "Active Learners in Step"
+msgstr "المتعلمون النشطون في الخطوة"
+
+#: templates/legacy/staff_area/oa_staff_area.html:118
+msgid "Release Date"
+msgstr "تاريخ الإصدار"
+
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:14
+msgid "Give this team a grade using the problem's rubric."
+msgstr "امنح هذا الفريق درجة باستخدام معيار تقييم المسألة."
+
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:16
+msgid "Give this learner a grade using the problem's rubric."
+msgstr "امنح هذا المتعلم درجة باستخدام معيار تقييم المسألة."
+
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:34
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:24
+msgid "Learner Response"
+msgstr "إجابة المتعلم"
+
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:64
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:57
+msgid "Submit assessment"
+msgstr "أرسِل التقييم"
+
+#: templates/legacy/staff_area/oa_staff_grade_learners_assessment.html:70
+msgid "Submit assessment and continue grading"
+msgstr "أرسِل التقييم واستمِر في التصحيح"
+
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:7
+msgid "Override this learner's current grade using the problem's rubric."
+msgstr "استبدِل درجة المتعلم الحالية باستخدام معيار تقييم المسألة."
+
+#: templates/legacy/staff_area/oa_staff_override_assessment.html:9
+msgid "Override this team's current grade using the problem's rubric."
+msgstr "استبدل درجة الفريق الحالية باستخدام معيار تقييم المسألة."
+
+#: templates/legacy/staff_area/oa_student_info.html:11
+#, python-format
+msgid ""
+"\n"
+"                    Viewing learner: %(learner)s\n"
+"                "
+msgstr ""
+"\n"
+"                    عرض المتعلم: %(learner)s\n"
+"                "
+
+#: templates/legacy/staff_area/oa_student_info.html:15
+#, python-format
+msgid ""
+"\n"
+"                    Viewing team: %(team)s\n"
+"                "
+msgstr ""
+"\n"
+"                    عرض الفريق: %(team)s\n"
+"                "
+
+#: templates/legacy/staff_area/oa_student_info.html:28
+msgid "Learner's Response"
+msgstr "إجابة المتعلم"
+
+#: templates/legacy/staff_area/oa_student_info.html:39
+#, python-format
+msgid ""
+"\n"
+"                            Learner submission removed by %(removed_by_username)s on %(removed_datetime)s\n"
+"                        "
+msgstr ""
+"\n"
+"                            لقد ألغى %(removed_by_username)s إجابة الطالب في %(removed_datetime)s\n"
+"                        "
+
+#: templates/legacy/staff_area/oa_student_info.html:43
+#, python-format
+msgid ""
+"\n"
+"                            Learner submission removed on %(removed_datetime)s\n"
+"                        "
+msgstr ""
+"\n"
+"                            أُلغيت إجابة الطالب في %(removed_datetime)s\n"
+"                        "
+
+#: templates/legacy/staff_area/oa_student_info.html:81
+msgid "Learner's Self Assessment"
+msgstr "التقييم الذاتي للمتعلم"
+
+#: templates/legacy/staff_area/oa_student_info.html:100
+msgid "Learner's Final Grade"
+msgstr "الدرجة النهائية للمتعلم"
+
+#: templates/legacy/staff_area/oa_student_info.html:102
+msgid "Team's Final Grade"
+msgstr "الدرجة النهائية للفريق"
+
+#: templates/legacy/staff_area/oa_student_info.html:112
+#, python-format
+msgid ""
+"\n"
+"                            Final grade: %(points_earned)s out of %(points_possible)s\n"
+"                        "
+msgstr ""
+"\n"
+"                            الدرجة النهائية: %(points_earned)s من %(points_possible)s\n"
+"                        "
+
+#: templates/legacy/staff_area/oa_student_info.html:119
+msgid "Final Grade Details"
+msgstr "تفاصيل الدرجة النهائية "
+
+#: templates/legacy/staff_area/oa_student_info.html:139
+#, python-format
+msgid ""
+"\n"
+"                                        %(assessment_label)s - %(points)s point\n"
+"                                    "
+msgid_plural ""
+"\n"
+"                                        %(assessment_label)s - %(points)s points\n"
+"                                    "
+msgstr[0] ""
+"\n"
+"                                        %(assessment_label)s - صفر\n"
+"                                    "
+msgstr[1] ""
+"\n"
+"                                        %(assessment_label)s - درجة واحدة\n"
+"                                    "
+msgstr[2] ""
+"\n"
+"                                        %(assessment_label)s - درجتان\n"
+"                                    "
+msgstr[3] ""
+"\n"
+"                                        %(assessment_label)s - %(points)s درجات\n"
+"                                    "
+msgstr[4] ""
+"\n"
+"                                        %(assessment_label)s - %(points)s درجة\n"
+"                                    "
+msgstr[5] ""
+"\n"
+"                                        %(assessment_label)s - %(points)s درجة\n"
+"                                    "
+
+#: templates/legacy/staff_area/oa_student_info.html:154
+msgid "Feedback Recorded"
+msgstr "الملاحظة المسجّلة"
+
+#: templates/legacy/staff_area/oa_student_info.html:170
+msgid ""
+"The learner's submission has been removed from peer assessment. The learner "
+"receives a grade of zero unless you delete the learner's state for the "
+"problem to allow them to resubmit a response."
+msgstr ""
+"حُذف تقديم إجابة المتعلم من قسم \"تقييم الزملاء\". سيحصل الطالب على صفر ما "
+"لم تُحذف \"حالة المتعلم\" لهذه المسألة، وذلك ليُسمح له بتقديم إجابة أخرى."
+
+#: templates/legacy/staff_area/oa_student_info.html:172
+msgid ""
+"The team’s submission has been removed from grading. The team receives a "
+"grade of zero unless you delete the a team member’s state for the problem to"
+" allow the team to resubmit a response."
+msgstr ""
+"حُذفت إجابة الفريق من قسم \"التقييم\". سيحصل الفريق على صفر ما لم تُحذف "
+"\"حالة عضو الفريق\" لهذه المسألة، وذلك ليُسمح للفريق بتقديم إجابة أخرى."
+
+#: templates/legacy/staff_area/oa_student_info.html:177
+msgid "The problem has not been started."
+msgstr "لم تبدأ هذه المسألة بعد."
+
+#: templates/legacy/staff_area/oa_student_info.html:181
+msgid "The problem has not been completed."
+msgstr "لم تكتمل هذه المسألة بعد."
+
+#: templates/legacy/staff_area/oa_student_info.html:193
+msgid "Submit Assessment Grade Override"
+msgstr "أرسِل استبدال درجة التقييم."
+
+#: templates/legacy/staff_area/oa_student_info.html:195
+msgid "Submit Team Grade Override"
+msgstr "أرسل استبدال درجة الفريق."
+
+#: templates/legacy/staff_area/oa_student_info.html:212
+msgid ""
+"This submission has been cancelled and cannot recieve a grade. Refer to "
+"documentation for how to delete the learner’s state for this problem to "
+"allow them to resubmit."
+msgstr ""
+"أُلغيت هذه الإجابة ولا يمكن احتساب أيّ درجة لها، راجِع التوثيق لمعرفة طريقة "
+"حذف \"حالة المتعلم\" لهذه المسألة، وذلك ليُسمح له بتقديم إجابة أخرى."
+
+#: templates/legacy/staff_area/oa_student_info.html:242
+msgid "Caution: This Action Cannot Be Undone"
+msgstr "تحذير: لا يمكن التراجع عن هذه الإجراء لاحقاً."
+
+#: templates/legacy/staff_area/oa_student_info.html:244
+msgid ""
+"Removing a learner's submission cannot be undone and should be done with "
+"caution."
+msgstr ""
+"لا يمكن التراجع عن حذف إجابة المتعلم المُرسلة هذه، مما يوجب الحذر عند تنفيذ "
+"هذا الإجراء."
+
+#: templates/legacy/staff_area/oa_student_info.html:246
+msgid ""
+"Removing a team's submission cannot be undone and should be done with "
+"caution."
+msgstr ""
+"لا يمكن التراجع عن حذف إجابة الفريق المُرسلة هذه، مما يوجب الحذر عند تنفيذ "
+"هذا الإجراء."
+
+#: templates/legacy/staff_area/oa_student_info_assessment_detail.html:27
+msgid "Feedback"
+msgstr "الآراء والملاحظات"
+
+#: templates/legacy/staff_area/oa_student_info_assessment_detail.html:29
+msgid "Points Possible"
+msgstr "الدرجات الممكنة"
+
+#. Translators: This string displays a date to the user, then tells them the
+#. time until that date.  Example: "available August 13th, 2014 (in 5 days and
+#. 45 minutes)"
+#: templates/legacy/student_training/student_training.html:38
+#, python-format, python-brace-format
+msgid ""
+"\n"
+"            <span id=\"oa_step_deadline\" class=\"date ora-datetime\" data-datetime=\"%(start_date)s\" data-string=\"available {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+msgstr ""
+"\n"
+"            <span id=\"oa_step_deadline\" class=\"date ora-datetime\" data-datetime=\"%(start_date)s\" data-string=\"available {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+
+#. Translators: This string displays a date to the user, then tells them the
+#. time until that date.  Example: "due August 13th, 2014 (in 5 days and 45
+#. minutes)"
+#: templates/legacy/student_training/student_training.html:45
+#, python-format, python-brace-format
+msgid ""
+"\n"
+"            <span id=\"oa_step_deadline\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+msgstr ""
+"\n"
+"            <span id=\"oa_step_deadline\" class=\"date ora-datetime\" data-datetime=\"%(due_date)s\" data-string=\"due {date} (in %(time_until)s)\" data-timezone=\"%(user_timezone)s\" data-language=\"%(user_language)s\"></span>\n"
+"            "
+
+#: templates/legacy/student_training/student_training.html:61
+msgid ""
+"Before you begin to assess your peers' responses, you'll learn how to "
+"complete peer assessments by reviewing responses that instructors have "
+"already assessed. If you select the same options for the response that the "
+"instructor selected, you'll move to the next step. If you don't select the "
+"same options, you'll review the response and try again."
+msgstr ""
+"قبل أن تبدأ بتقييم إجابات زملائك، ستتعلم كيفية إتمام تقييمات الزملاء من خلال"
+" مراجعة الإجابات التي سبق أن قيّمها المعلمون. وإذا اخترت خيارات الإجابة "
+"نفسها التي اختارها المعلم، فستنتقل إلى الخطوة التالية. أمّا إذا لم تختَر "
+"الخيارات نفسها، فستُراجِع الإجابة وتعيد المحاولة."
+
+#: templates/legacy/student_training/student_training.html:69
+msgid ""
+"Your assessment differs from the instructor's assessment of this response. "
+"Review the response and consider why the instructor may have assessed it "
+"differently. Then, try the assessment again."
+msgstr ""
+"يختلف تقييمك لهذه الإجابة عن تقييم معلم المساق. راجِع الإجابة وفكّر في "
+"الأسباب المحتملة لاختلاف التقييمين، ثم حاوِل تقييم الإجابة مجدداً."
+
+#: templates/legacy/student_training/student_training.html:101
+msgid "The option you selected is the option that the instructor selected."
+msgstr "الخيار الذي اخترته هو الخيار نفسه الذي اختاره معلم المساق."
+
+#: templates/legacy/student_training/student_training.html:108
+msgid ""
+"The option you selected is not the option that the instructor selected."
+msgstr "الخيار الذي اخترته يختلف عن الخيار الذي اختاره معلم المساق."
+
+#: templates/legacy/student_training/student_training.html:151
+msgid "Compare your selections with the instructor's selections"
+msgstr "قارِن بين اختياراتك واختيارات معلم المساق"
+
+#: templates/legacy/student_training/student_training_closed.html:29
+msgid ""
+"The due date for this step has passed. This step is now closed. You can no "
+"longer continue with this assignment, and you will receive a grade of "
+"Incomplete."
+msgstr ""
+"لقد انقضت مهلة هذه الخطوة وأُغلقت. لم يعد بإمكانك إتمام هذا الواجب، وستحصل "
+"على درجة \"غير مكتمل\"."
+
+#: templates/legacy/student_training/student_training_error.html:21
+msgid "The Learner Training Step of this assignment could not be loaded."
+msgstr "تعذّر تحميل خطوة تدريب المتعلمين الخاصة بهذا الواجب."
+
+#: templates/openassessmentblock/base.html:69
+msgid "Loading Open Response Assessment..."
+msgstr "جاري تحميل تقييم الإجابات المفتوحة..."
+
+#: xblock/grade_mixin.py:78 xblock/leaderboard_mixin.py:61
+msgid "An unexpected error occurred."
+msgstr "حدث خطأ غير متوقع."
+
+#: xblock/grade_mixin.py:182
+msgid "Self Assessment"
+msgstr "التقييم الذاتي"
+
+#: xblock/grade_mixin.py:222
+msgid "Assessment feedback could not be saved."
+msgstr "تعذّر حفظ الآراء والملاحظات على التقييم."
+
+#: xblock/grade_mixin.py:233
+msgid "Feedback saved."
+msgstr "حُفظت الآراء والملاحظات."
+
+#: xblock/grade_mixin.py:394
+msgid "Self Assessment Grade"
+msgstr "درجة التقييم الذاتي"
+
+#: xblock/grade_mixin.py:394
+msgid "Your Self Assessment"
+msgstr "تقييمك الذاتي"
+
+#: xblock/grade_mixin.py:395 xblock/grade_mixin.py:554
+msgid "Your Comments"
+msgstr "تعليقاتك"
+
+#: xblock/grade_mixin.py:508
+msgid "Waiting for peer reviews"
+msgstr "بانتظار مراجعات الزملاء"
+
+#: xblock/grade_mixin.py:677
+msgid "The grade for this problem is determined by your Staff Grade."
+msgstr "الدرجة المستحقة لهذه المسألة يحددها تقييم طاقم المساق."
+
+#: xblock/grade_mixin.py:681
+msgid "The grade for this problem is determined by your Self Assessment."
+msgstr "الدرجة المستحقة لهذه المسألة يحددها تقييمك الذاتي."
+
+#: xblock/grade_mixin.py:687
+#, python-brace-format
+msgid ""
+"You have successfully completed this problem and received a "
+"{earned_points}/{total_points}."
+msgstr ""
+"لقد أتممت حل هذه المسألة بنجاح وحصلت على {earned_points}/{total_points}."
+
+#: xblock/grade_mixin.py:695
+msgid ""
+"You have not yet received all necessary peer reviews to determine your final"
+" grade."
+msgstr "لم تَصِلك بعد جميع مراجعات الزملاء اللازمة لتحديد درجتك النهائية."
+
+#: xblock/grade_mixin.py:710
+msgid ""
+"The grade for this problem is determined by the median score of your Peer "
+"Assessments."
+msgstr "الدرجة المستحقة لهذه المسألة تحددها الدرجة الوسطى لتقييمات الزملاء."
+
+#: xblock/grade_mixin.py:715
+msgid ""
+"The grade for this problem is determined by the mean score of your Peer "
+"Assessments."
+msgstr "الدرجة المستحقة لهذه المسألة تحددها الدرجة الوسطى لتقييمات الزملاء."
+
+#: xblock/openassesment_template_mixin.py:67
+msgid "Self Assessment Only"
+msgstr "التقييم الذاتي فقط"
+
+#: xblock/openassesment_template_mixin.py:68
+msgid "Staff Assessment Only"
+msgstr "تقييم الطاقم فقط"
+
+#: xblock/openassesment_template_mixin.py:69
+msgid "Self Assessment to Peer Assessment"
+msgstr "من تقييم ذاتي إلى تقييم الزملاء"
+
+#: xblock/openassesment_template_mixin.py:70
+msgid "Self Assessment to Staff Assessment"
+msgstr "من تقييم ذاتي إلى تقييم الطاقم"
+
+#: xblock/rubric_reuse_mixin.py:62
+msgid "You must specify a block id from which to copy a rubric."
+msgstr "يجب تحديد معرّف كتلة معيّنة لنسخ معيار التقييم منها. "
+
+#: xblock/rubric_reuse_mixin.py:72
+#, python-brace-format
+msgid ""
+"No Open Response Assessment found in {course_id} with block id {block_id}"
+msgstr ""
+"لم يُعثر على تقييم الإجابات المفتوحة في {course_id} بمعرّف كتلة {block_id}"
+
+#: xblock/staff_area_mixin.py:69
+msgid "You do not have permission to access the ORA staff area"
+msgstr "ليست لديك صلاحية الوصول إلى زاوية طاقم تقييم الإجابات المفتوحة (ORA)"
+
+#: xblock/staff_area_mixin.py:71
+msgid "You do not have permission to access ORA staff grading."
+msgstr "ليست لديك صلاحية الوصول إلى تقييم طاقم تقييم الإجابات المفتوحة (ORA)."
+
+#: xblock/staff_area_mixin.py:241
+msgid "Pending"
+msgstr "في الانتظار"
+
+#: xblock/staff_area_mixin.py:247
+msgid "Submitted"
+msgstr "أُرسل"
+
+#: xblock/staff_area_mixin.py:341
+msgid "Error getting learner information."
+msgstr "حدث خطأ أثناء محاولة الحصول على معلومات المتعلم."
+
+#: xblock/staff_area_mixin.py:387
+msgid "Error getting staff grade information."
+msgstr "حدث خطأ أثناء محاولة الحصول على معلومات تقييم طاقم المساق."
+
+#: xblock/staff_area_mixin.py:408
+msgid "Error getting staff grade ungraded and checked out counts."
+msgstr ""
+"حدث خطأ أثناء جلب أعداد الإجابات التي لم يصححها طاقم المساق بعد، وتلك التي "
+"اطّلع عليها طاقم المساق."
+
+#: xblock/staff_area_mixin.py:703
+msgid "Please enter valid reason to remove the submission."
+msgstr "يُرجى إعطاء سبب صالح لحذف الإجابة."
+
+#: xblock/staff_area_mixin.py:754
+msgid ""
+"The learner submission has been removed from peer assessment. The learner "
+"receives a grade of zero unless you delete the learner's state for the "
+"problem to allow them to resubmit a response."
+msgstr ""
+"حُذف تقديم إجابة المتعلم من قسم \"تقييم الزملاء\". سيحصل الطالب على درجة صفر"
+" ما لم تُحذف \"حالة المتعلم\" لهذه المسألة، وذلك ليُسمح له بتقديم إجابة "
+"أخرى."
+
+#: xblock/staff_area_mixin.py:789
+msgid ""
+"The team’s submission has been removed from grading. The team receives a "
+"grade of zero unless you delete a team member’s state for the problem to "
+"allow the team to resubmit a response."
+msgstr ""
+"حُذفت إجابة الفريق من قسم \"التقييم\". سيحصل الفريق على صفر ما لم تُحذف "
+"\"حالة عضو الفريق\" لهذه المسألة، وذلك ليُسمح للفريق بتقديم إجابة أخرى."
+
+#: xblock/studio_mixin.py:247 xblock/studio_mixin.py:259
+msgid "Error updating XBlock configuration"
+msgstr "حدث خطأ أثناء تحديث إعدادات XBlock"
+
+#: xblock/utils/data_conversion.py:318
+msgid "You must provide overall feedback in the assessment."
+msgstr "يجب أن تقدّم إجمالي الملاحظات والآراء في التقييم."
+
+#: xblock/utils/data_conversion.py:321
+msgid "You must provide feedback for criteria in the assessment."
+msgstr "يجب أن تحدّد الآراء والملاحظات المتعلقة بمقاييس التقييم."
+
+#: xblock/utils/resolve_dates.py:52
+#, python-brace-format
+msgid ""
+"'{date}' is an invalid date format. Make sure the date is formatted as YYYY-"
+"MM-DDTHH:MM:SS."
+msgstr ""
+"تُعد '{date}' صيغة غير صحيحة للتاريخ. يُرجى التأكد من كتابة التاريخ بهذا "
+"التنسق YYYY-MM-DDTHH:MM:SS."
+
+#: xblock/utils/resolve_dates.py:210
+#, python-brace-format
+msgid ""
+"This step's start date '{start}' cannot be earlier than the previous step's "
+"start date '{prev}'."
+msgstr ""
+"لا يمكن أن يكون تاريخ بدء هذه الخطوة '{start}' قبل تاريخ بدء الخطوة السابقة "
+"'{prev}'"
+
+#: xblock/utils/resolve_dates.py:218
+#, python-brace-format
+msgid ""
+"This step's due date '{due}' cannot be later than the next step's due date "
+"'{prev}'."
+msgstr ""
+"لا يمكن أن يكون تاريخ استحقاق هذه الخطوة '{due}' بعد تاريخ استحقاق الخطوة "
+"التالية '{prev}'"
+
+#: xblock/utils/resolve_dates.py:234
+#, python-brace-format
+msgid "The start date '{start}' cannot be later than the due date '{due}'"
+msgstr "لا يمكن أن يكون تاريخ البدء '{start}' بعد تاريخ الاستحقاق '{due}'"
+
+#: xblock/utils/validation.py:124
+msgid "The assessment order you selected is invalid."
+msgstr "ترتيب التقييم الذي اخترته غير صالح."
+
+#: xblock/utils/validation.py:137
+msgid "In peer assessment, the \"Graded By\" value must be a positive integer."
+msgstr "في تقييم الزملاء، يجب أن تكون قيمة \"قُيِّم بواسطة\" عدداً صحيحاً موجباً."
+
+#: xblock/utils/validation.py:141
+msgid ""
+"In peer assessment, the \"Must Grade\" value must be greater than or equal "
+"to the \"Graded By\" value."
+msgstr ""
+"في تقييم الزملاء، يجب أن تكون قيمة \"يجب أن يقيّمه\" عدداً أكبر من قيمة "
+"\"قُيِّم بواسطة\" أو مساوياً له."
+
+#: xblock/utils/validation.py:150
+msgid "You must provide at least one example response for learner training."
+msgstr "يجب أن تحدد إجابة واحدة على الأقل كإجابة نموذجية لتدريب المتعلمين."
+
+#: xblock/utils/validation.py:153
+msgid "Each example response for learner training must be unique."
+msgstr "يجب أن تكون كل إجابة نموذجية معتمدة لتدريب المتعلمين فريدة من نوعها."
+
+#: xblock/utils/validation.py:160
+msgid "The \"required\" value must be true if staff assessment is the only step."
+msgstr ""
+"يجب أن تكون قيمة \"مطلوب\" تساوي \"نعم\" في حال كان تقييم طاقم المساق هو "
+"خطوة التقييم الوحيدة."
+
+#: xblock/utils/validation.py:164
+msgid ""
+"The number of assessments cannot be changed after the problem has been "
+"released."
+msgstr "لا يمكن تغيير عدد التقييمات بعدنشر المسألة."
+
+#: xblock/utils/validation.py:169
+msgid ""
+"The assessment type cannot be changed after the problem has been released."
+msgstr "لا يمكن تغيير نوع التقييم بعد نشر المسألة."
+
+#: xblock/utils/validation.py:176
+msgid ""
+"The grading strategy for peer assessments cannot be changed after the "
+"problem has been released."
+msgstr ""
+"لا يمكن تغيير إستراتيجية التقدير الخاصة بتقييمات الزملاء بعد حل المسألة."
+
+#: xblock/utils/validation.py:200
+msgid "This rubric definition is not valid."
+msgstr "تعريف معيار التقييم هذا غير صالح."
+
+#: xblock/utils/validation.py:209
+#, python-brace-format
+msgid "Options in '{criterion}' have duplicate name(s): {duplicates}"
+msgstr ""
+"تحوي خيارات المقياس ’{criterion}‘ على اسم (أو أسماء) مكرر: {duplicates}"
+
+#: xblock/utils/validation.py:217
+msgid "Criteria with no options must require written feedback."
+msgstr "يجب على المقاييس التي ليس لها خيارات أن تتطلّب ملاحظات مكتوبة."
+
+#: xblock/utils/validation.py:226
+msgid "Prompts cannot be created or deleted after a problem is released."
+msgstr "لا يمكن إنشاء أسئلة أو حذفها بعد نشر المسألة."
+
+#: xblock/utils/validation.py:230
+msgid "The number of criteria cannot be changed after a problem is released."
+msgstr "لا يمكن تغيير عدد المقاييس بعد نشر المسألة."
+
+#: xblock/utils/validation.py:243
+msgid "Criteria names cannot be changed after a problem is released"
+msgstr "لا يمكن تغيير أسماء المقاييس بعد نشر المسألة"
+
+#: xblock/utils/validation.py:248
+msgid "The number of options cannot be changed after a problem is released."
+msgstr "لا يمكن تغيير عدد الخيارات بعد نشر المسألة."
+
+#: xblock/utils/validation.py:253
+msgid "Point values cannot be changed after a problem is released."
+msgstr "لا يمكن تغيير قيم الدرجات بعد نشر المسألة."

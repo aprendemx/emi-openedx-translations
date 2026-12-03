@@ -1,0 +1,910 @@
+# edX translation file.
+# Copyright (C) 2026 EdX
+# This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
+# EdX Team <info@edx.org>, 2026.
+# 
+# Translators:
+# Brian Smith, 2026
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.1a\n"
+"Report-Msgid-Bugs-To: openedx-translation@googlegroups.com\n"
+"POT-Creation-Date: 2023-06-13 08:00+0000\n"
+"PO-Revision-Date: 2026-08-07 10:24+0000\n"
+"Last-Translator: Brian Smith, 2026\n"
+"Language-Team: Thai (https://app.transifex.com/open-edx/teams/6205/th/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: consent/admin/__init__.py:99
+msgid ""
+"Preview the data sharing consent page rendered in the context of a course "
+"enrollment."
+msgstr ""
+"ดูตัวอย่างหน้าความยินยอมในการแบ่งปันข้อมูลที่แสดงผลในบริบทของการลงทะเบียนหลักสูตร"
+
+#: consent/admin/__init__.py:110
+msgid ""
+"Preview the data sharing consent page rendered in the context of a program "
+"enrollment."
+msgstr ""
+"ดูตัวอย่างหน้าความยินยอมในการแบ่งปันข้อมูลที่แสดงผลในบริบทของการลงทะเบียนโปรแกรม"
+
+#: consent/admin/__init__.py:119 enterprise/admin/__init__.py:721
+msgid "Preview (course)"
+msgstr "ดูตัวอย่าง (หลักสูตร)"
+
+#: consent/admin/__init__.py:120 enterprise/admin/__init__.py:734
+msgid "Preview (program)"
+msgstr "ดูตัวอย่าง (โปรแกรม)"
+
+#: consent/models.py:213
+msgid "Name of the user whose consent state is stored."
+msgstr "ชื่อของผู้ใช้ที่จัดเก็บสถานะความยินยอม"
+
+#: consent/models.py:215
+msgid "Whether consent is granted."
+msgstr "ไม่ว่าจะได้รับความยินยอมหรือไม่"
+
+#: consent/models.py:243
+msgid "Data Sharing Consent Record"
+msgstr "บันทึกความยินยอมในการแชร์ข้อมูล"
+
+#: consent/models.py:244
+msgid "Data Sharing Consent Records"
+msgstr "บันทึกความยินยอมในการแชร์ข้อมูล"
+
+#: consent/models.py:252
+msgid "Course key for which data sharing consent is granted."
+msgstr "รหัสหลักสูตรที่ได้รับความยินยอมในการแบ่งปันข้อมูล"
+
+#: consent/models.py:266
+msgid "Data sharing consent text overrides"
+msgstr "การลบล้างข้อความยินยอมในการแชร์ข้อมูล"
+
+#: consent/models.py:269
+msgid ""
+"Fill in a text for first paragraph of page. The following variables may be "
+"available:<br /><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>platform_name: Name of platform.</li><li>item: A string "
+"which is \"course\" or \"program\" depending on the type of "
+"consent.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li><li>course_start_date: Course start date. Available "
+"when type of consent is course.</li></ul>"
+msgstr ""
+"กรอกข้อความสำหรับย่อหน้าแรกของหน้า ตัวแปรต่อไปนี้อาจมีให้ใช้งาน:<br "
+"/><ul><li> Enterprise_customer_name: ชื่อของลูกค้าองค์กร</li><li> "
+"platform_name: ชื่อของแพลตฟอร์ม</li><li> รายการ: สตริงที่เป็น "
+"&quot;หลักสูตร&quot; หรือ &quot;โปรแกรม&quot; "
+"ขึ้นอยู่กับประเภทของความยินยอม</li><li> course_title: ชื่อเรื่องของหลักสูตร "
+"ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li><li> course_start_date: "
+"วันที่เริ่มหลักสูตร ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li></ul>"
+
+#: consent/models.py:279
+msgid ""
+"Fill in a text for policy paragraph at the bottom of page. The following "
+"variables may be available:<br /><ul><li>enterprise_customer_name: A name of"
+" enterprise customer.</li><li>platform_name: Name of platform.</li><li>item:"
+" A string which is \"course\" or \"program\" depending on the type of "
+"consent.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li><li>course_start_date: Course start date. Available "
+"when type of consent is course.</li></ul>"
+msgstr ""
+"กรอกข้อความสำหรับย่อหน้านโยบายที่ด้านล่างของหน้า "
+"ตัวแปรต่อไปนี้อาจมีให้ใช้งาน:<br /><ul><li> Enterprise_customer_name: "
+"ชื่อของลูกค้าองค์กร</li><li> platform_name: ชื่อของแพลตฟอร์ม</li><li> "
+"รายการ: สตริงที่เป็น &quot;หลักสูตร&quot; หรือ &quot;โปรแกรม&quot; "
+"ขึ้นอยู่กับประเภทของความยินยอม</li><li> course_title: ชื่อเรื่องของหลักสูตร "
+"ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li><li> course_start_date: "
+"วันที่เริ่มหลักสูตร ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li></ul>"
+
+#: consent/models.py:289
+msgid ""
+"Fill in a text for left sidebar paragraph. The following variables may be "
+"available:<br /><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>platform_name: Name of platform.</li><li>item: A string "
+"which is \"course\" or \"program\" depending on the type of "
+"consent.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li><li>course_start_date: Course start date. Available "
+"when type of consent is course.</li></ul>"
+msgstr ""
+"กรอกข้อความสำหรับย่อหน้าในแถบด้านข้างซ้าย ตัวแปรต่อไปนี้อาจมีให้ใช้งาน:<br "
+"/><ul><li> Enterprise_customer_name: ชื่อของลูกค้าองค์กร</li><li> "
+"platform_name: ชื่อของแพลตฟอร์ม</li><li> รายการ: สตริงที่เป็น "
+"&quot;หลักสูตร&quot; หรือ &quot;โปรแกรม&quot; "
+"ขึ้นอยู่กับประเภทของความยินยอม</li><li> course_title: ชื่อเรื่องของหลักสูตร "
+"ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li><li> course_start_date: "
+"วันที่เริ่มหลักสูตร ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li></ul>"
+
+#: consent/models.py:299
+msgid ""
+"Fill in a text for dialog which appears when user decline to provide "
+"consent. The following variables may be available:<br "
+"/><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>item: A string which is \"course\" or \"program\" "
+"depending on the type of consent.</li><li>course_title: Title of course. "
+"Available when type of consent is course.</li><li>course_start_date: Course "
+"start date. Available when type of consent is course.</li></ul>"
+msgstr ""
+"กรอกข้อความสำหรับกล่องโต้ตอบที่ปรากฏขึ้นเมื่อผู้ใช้ปฏิเสธที่จะให้ความยินยอม "
+"ตัวแปรต่อไปนี้อาจมีให้ใช้งาน:<br /><ul><li> Enterprise_customer_name: "
+"ชื่อของลูกค้าองค์กร</li><li> รายการ: สตริงที่เป็น &quot;หลักสูตร&quot; หรือ "
+"&quot;โปรแกรม&quot; ขึ้นอยู่กับประเภทของความยินยอม</li><li> course_title: "
+"ชื่อเรื่องของหลักสูตร ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li><li> "
+"course_start_date: วันที่เริ่มหลักสูตร "
+"ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li></ul>"
+
+#: consent/models.py:309
+msgid ""
+"Fill in a text for title of the notification which appears on dashboard when"
+" user decline to provide consent. The following variables may be "
+"available:<br /><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li></ul>"
+msgstr ""
+"กรอกข้อความสำหรับชื่อเรื่องการแจ้งเตือนที่ปรากฏบนแดชบอร์ดเมื่อผู้ใช้ปฏิเสธที่จะให้ความยินยอม"
+" ตัวแปรต่อไปนี้อาจมีให้ใช้งาน:<br /><ul><li> Enterprise_customer_name: "
+"ชื่อของลูกค้าองค์กร</li><li> course_title: ชื่อเรื่องของหลักสูตร "
+"ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li></ul>"
+
+#: consent/models.py:318
+msgid ""
+"Fill in a text for message of the notification which appears on dashboard "
+"when user decline to provide consent. The following variables may be "
+"available:<br /><ul><li>enterprise_customer_name: A name of enterprise "
+"customer.</li><li>course_title: Title of course. Available when type of "
+"consent is course.</li></ul>"
+msgstr ""
+"กรอกข้อความสำหรับข้อความแจ้งเตือนที่ปรากฏบนแดชบอร์ดเมื่อผู้ใช้ปฏิเสธที่จะให้ความยินยอม"
+" ตัวแปรต่อไปนี้อาจมีให้ใช้งาน:<br /><ul><li> Enterprise_customer_name: "
+"ชื่อของลูกค้าองค์กร</li><li> course_title: ชื่อเรื่องของหลักสูตร "
+"ใช้ได้เมื่อมีประเภทความยินยอมแน่นอน</li></ul>"
+
+#: consent/models.py:329
+msgid "Title of page"
+msgstr "ชื่อเรื่องของหน้า"
+
+#: consent/models.py:344
+msgid "Text next to agreement check mark"
+msgstr "ข้อความถัดจากเครื่องหมายถูกข้อตกลง"
+
+#: consent/models.py:348
+msgid "Text of agree button"
+msgstr "ข้อความของปุ่มตกลง"
+
+#: consent/models.py:352
+msgid "Text of decline link"
+msgstr "ข้อความลิงก์ปฏิเสธ"
+
+#: consent/models.py:358
+msgid "Text of policy drop down"
+msgstr "ข้อความนโยบายแบบเลื่อนลง"
+
+#: consent/models.py:367
+msgid ""
+"Heading text of dialog box which appears when user decline to provide "
+"consent"
+msgstr ""
+"ข้อความส่วนหัวของกล่องโต้ตอบที่ปรากฏขึ้นเมื่อผู้ใช้ปฏิเสธที่จะให้ความยินยอม"
+
+#: consent/models.py:374
+msgid "Text of decline button on confirmation dialog box"
+msgstr "ข้อความของปุ่มปฏิเสธในกล่องโต้ตอบการยืนยัน"
+
+#: consent/models.py:378
+msgid "Text of abort decline link on confirmation dialog box"
+msgstr "ข้อความลิงก์ยกเลิกการปฏิเสธในกล่องโต้ตอบการยืนยัน"
+
+#: consent/models.py:393
+msgid "Specifies whether data sharing consent page is published."
+msgstr "ระบุว่าจะเผยแพร่หน้าความยินยอมในการแชร์ข้อมูลหรือไม่"
+
+#: integrated_channels/canvas/models.py:112
+msgid ""
+"Account number to use during api calls. Called account_id in canvas.  "
+"Required to create courses etc."
+msgstr ""
+"หมายเลขบัญชีที่จะใช้ระหว่างการโทร API เรียกว่า account_id ใน Canvas "
+"จำเป็นในการสร้างหลักสูตร ฯลฯ"
+
+#: integrated_channels/canvas/models.py:121
+msgid ""
+"The base URL used for API requests to Canvas, i.e. https://instructure.com."
+msgstr ""
+"URL พื้นฐานที่ใช้สำหรับคำขอ API ไปยัง Canvas เช่น https://instructure.com"
+
+#: integrated_channels/canvas/models.py:128
+msgid ""
+"The refresh token provided by Canvas along with the access token request, "
+"used to re-request the access tokens over multiple client sessions."
+msgstr ""
+"โทเค็นการรีเฟรชที่ Canvas มอบให้พร้อมกับคำขอโทเค็นการเข้าถึง "
+"ใช้เพื่อขอโทเค็นการเข้าถึงอีกครั้งผ่านเซสชันไคลเอนต์หลายเซสชัน"
+
+#: integrated_channels/canvas/models.py:135
+#: integrated_channels/integrated_channel/models.py:155
+#: integrated_channels/moodle/models.py:163
+#: integrated_channels/sap_success_factors/models.py:198
+msgid ""
+"The maximum number of data items to transmit to the integrated channel with "
+"each request."
+msgstr "จำนวนรายการข้อมูลสูงสุดที่จะส่งไปยังช่องทางรวมพร้อมกับคำขอแต่ละรายการ"
+
+#: integrated_channels/canvas/models.py:247
+msgid "The amount of points that the learner scored on the subsection."
+msgstr "จำนวนคะแนนที่ผู้เรียนได้คะแนนในส่วนย่อย"
+
+#: integrated_channels/canvas/models.py:253
+msgid ""
+"The total amount of points that the learner could score on the subsection."
+msgstr "จำนวนคะแนนทั้งหมดที่ผู้เรียนสามารถทำได้ในส่วนย่อย"
+
+#: integrated_channels/canvas/models.py:326
+msgid ""
+"Represents the canvas representation of a timestamp: yyyy-mm-dd, which is "
+"always 10 characters. Can be left unset for audit transmissions."
+msgstr ""
+"แสดงถึงการแสดงแคนวาสของการประทับเวลา: yyyy-mm-dd ซึ่งมีความยาว 10 อักขระเสมอ"
+" สามารถปล่อยทิ้งไว้โดยไม่ได้ตั้งค่าสำหรับการส่งสัญญาณการตรวจสอบ"
+
+#: integrated_channels/cornerstone/models.py:39
+msgid "The API path for making completion POST requests to Cornerstone."
+msgstr "เส้นทาง API สำหรับการส่งคำขอ POST ไปยัง Cornerstone ให้เสร็จสมบูรณ์"
+
+#: integrated_channels/cornerstone/models.py:46
+msgid ""
+"The API path for making OAuth-related POST requests to Cornerstone. This "
+"will be used to gain the OAuth access token which is required for other API "
+"calls."
+msgstr ""
+"เส้นทาง API สำหรับการส่งคำขอ POST ที่เกี่ยวข้องกับ OAuth ไปยัง Cornerstone "
+"สิ่งนี้จะถูกใช้เพื่อรับโทเค็นการเข้าถึง OAuth ซึ่งจำเป็นสำหรับการเรียก API "
+"อื่นๆ"
+
+#: integrated_channels/cornerstone/models.py:55
+msgid "Basic auth username for sending user completion status to cornerstone."
+msgstr ""
+"ชื่อผู้ใช้การรับรองความถูกต้องพื้นฐานสำหรับการส่งสถานะการเสร็จสิ้นของผู้ใช้ไปยังรากฐานที่สำคัญ"
+
+#: integrated_channels/cornerstone/models.py:61
+msgid "Basic auth password for sending user completion status to cornerstone."
+msgstr ""
+"รหัสผ่านการรับรองความถูกต้องพื้นฐานสำหรับการส่งสถานะการเสร็จสิ้นของผู้ใช้ไปยังรากฐานหลัก"
+
+#: integrated_channels/cornerstone/models.py:66
+msgid "Key/value mapping cornerstone subjects to edX subjects list"
+msgstr "การทำแผนที่คีย์/ค่า หัวข้อหลักที่สำคัญไปยังรายการวิชา edX"
+
+#: integrated_channels/cornerstone/models.py:71
+msgid "List of IETF language tags supported by cornerstone"
+msgstr "รายการแท็กภาษา IETF ที่สนับสนุนโดยหลักสำคัญ"
+
+#: integrated_channels/cornerstone/models.py:100
+msgid ""
+"The base URL used for API requests to Cornerstone, i.e. "
+"https://portalName.csod.com"
+msgstr ""
+"URL พื้นฐานที่ใช้สำหรับคำขอ API ไปยัง Cornerstone เช่น "
+"https://portalName.csod.com"
+
+#: integrated_channels/cornerstone/models.py:108
+msgid ""
+"The most current session token provided for authorization to make API calls "
+"to the customer's instance"
+msgstr ""
+"โทเค็นเซสชันล่าสุดที่ให้ไว้เพื่อการอนุญาตในการเรียก API "
+"ไปยังอินสแตนซ์ของลูกค้า"
+
+#: integrated_channels/cornerstone/models.py:116
+msgid "Date time when session token was last provided"
+msgstr "วันที่และเวลาที่ให้โทเค็นเซสชันครั้งล่าสุด"
+
+#: integrated_channels/cornerstone/models.py:124
+msgid "If checked, subjects will not be sent to Cornerstone"
+msgstr "หากทำเครื่องหมาย วิชาจะไม่ถูกส่งไปยัง Cornerstone"
+
+#: integrated_channels/cornerstone/models.py:311
+msgid "This is the edX course key that is used as a unique identifier."
+msgstr "นี่คือคีย์หลักสูตร edX ที่ใช้เป็นตัวระบุเฉพาะ"
+
+#: integrated_channels/cornerstone/models.py:318
+msgid "This is the course key that is being sent to our partners."
+msgstr "นี่คือรหัสหลักสูตรที่ถูกส่งไปยังพันธมิตรของเรา"
+
+#: integrated_channels/integrated_channel/management/commands/__init__.py:67
+msgid ""
+"Transmit data for only this EnterpriseCustomer. Omit this option to transmit"
+" to all EnterpriseCustomers with active integrated channels."
+msgstr ""
+"ส่งข้อมูลสำหรับลูกค้าองค์กรรายนี้เท่านั้น "
+"ละเว้นตัวเลือกนี้เพื่อส่งไปยังลูกค้าองค์กรทั้งหมดที่มีช่องทางรวมที่ใช้งานอยู่"
+
+#: integrated_channels/integrated_channel/management/commands/__init__.py:75
+msgid ""
+"Transmit data to this IntegrateChannel. Omit this option to transmit to all "
+"configured, active integrated channels."
+msgstr ""
+"ส่งข้อมูลไปยัง IntegrateChannel นี้ "
+"ละเว้นตัวเลือกนี้เพื่อส่งไปยังช่องสัญญาณรวมที่กำหนดค่าและใช้งานอยู่ทั้งหมด"
+
+#: integrated_channels/integrated_channel/management/commands/__init__.py:123
+#, python-brace-format
+msgid "Enterprise customer {uuid} not found, or not active"
+msgstr "ไม่พบลูกค้าองค์กร {uuid} หรือไม่ได้ใช้งานอยู่"
+
+#: integrated_channels/integrated_channel/management/commands/__init__.py:147
+#, python-brace-format
+msgid "Invalid integrated channel: {channel}"
+msgstr "ช่องทางรวมไม่ถูกต้อง: {channel}"
+
+#: integrated_channels/integrated_channel/management/commands/backfill_missing_csod_foreign_keys.py:24
+msgid ""
+"\n"
+"    Backfill missing audit record foreign keys for Cornerstone.\n"
+"    "
+msgstr ""
+"\n"
+"ทดแทนคีย์ต่างประเทศของบันทึกการตรวจสอบที่ขาดหายไปสำหรับ Cornerstone\n"
+"    "
+
+#: integrated_channels/integrated_channel/management/commands/backfill_missing_foreign_keys.py:67
+msgid ""
+"\n"
+"    Backfill missing audit record foreign keys.\n"
+"    "
+msgstr ""
+"\n"
+"ทดแทนคีย์ต่างประเทศของบันทึกการตรวจสอบที่ขาดหายไป\n"
+"    "
+
+#: integrated_channels/integrated_channel/management/commands/cleanup_duplicate_assignment_records.py:25
+msgid ""
+"\n"
+"    Verify and remove any duplicated assignments transmitted to the IntegratedChannel(s) configured for the given\n"
+"     EnterpriseCustomer.\n"
+"    "
+msgstr ""
+"\n"
+"ตรวจสอบและลบการกำหนดที่ซ้ำกันที่ส่งไปยัง IntegratedChannel ที่กำหนดค่าไว้สำหรับการกำหนดดังกล่าว\n"
+" ลูกค้าองค์กร\n"
+"    "
+
+#: integrated_channels/integrated_channel/management/commands/cleanup_duplicate_assignment_records.py:39
+#: integrated_channels/integrated_channel/management/commands/transmit_learner_data.py:37
+#: integrated_channels/integrated_channel/management/commands/transmit_subsection_learner_data.py:37
+msgid "Username of a user authorized to fetch grades from the LMS API."
+msgstr "ชื่อผู้ใช้ที่ได้รับอนุญาตให้ดึงคะแนนจาก LMS API"
+
+#: integrated_channels/integrated_channel/management/commands/cleanup_duplicate_assignment_records.py:56
+#: integrated_channels/integrated_channel/management/commands/transmit_learner_data.py:51
+#: integrated_channels/integrated_channel/management/commands/transmit_subsection_learner_data.py:52
+#: enterprise/management/commands/migrate_enterprise_catalogs.py:46
+#, python-brace-format
+msgid "A user with the username {username} was not found."
+msgstr "ไม่พบผู้ใช้ที่มีชื่อผู้ใช้ {username}"
+
+#: integrated_channels/integrated_channel/management/commands/remove_duplicate_learner_transmission_audit_records.py:21
+#: integrated_channels/integrated_channel/management/commands/transmit_learner_data.py:23
+msgid ""
+"\n"
+"    Transmit Enterprise learner course completion data for the given EnterpriseCustomer.\n"
+"    "
+msgstr ""
+"\n"
+"ส่งข้อมูลการสำเร็จหลักสูตรของผู้เรียน Enterprise สำหรับ EnterpriseCustomer ที่กำหนด\n"
+"    "
+
+#: integrated_channels/integrated_channel/management/commands/remove_stale_integrated_channel_api_logs.py:22
+msgid ""
+"\n"
+"    This management command deletes records from the IntegratedChannelAPIRequestLogs model that are older than one month\n"
+"    "
+msgstr ""
+"\n"
+"คำสั่งการจัดการนี้จะลบเร็กคอร์ดออกจากโมเดล IntegratedChannelAPIRequestLogs ที่เก่ากว่าหนึ่งเดือน\n"
+"    "
+
+#: integrated_channels/integrated_channel/management/commands/reset_sapsf_learner_transmissions.py:19
+msgid ""
+"\n"
+"    Reset SAPSF learner transmissions for the given EnterpriseCustomer and Channel between two dates.\n"
+"    "
+msgstr ""
+"\n"
+"รีเซ็ตการส่งสัญญาณของผู้เรียน SAPSF สำหรับ EnterpriseCustomer และ Channel ที่กำหนดระหว่างวันที่สองวัน\n"
+"    "
+
+#: integrated_channels/integrated_channel/management/commands/reset_sapsf_learner_transmissions.py:31
+msgid "Start date and time in YYYY-MM-DDTHH:MM:SSZ format."
+msgstr "วันที่และเวลาเริ่มต้นในรูปแบบ YYYY-MM-DDTHH:MM:SSZ"
+
+#: integrated_channels/integrated_channel/management/commands/reset_sapsf_learner_transmissions.py:38
+msgid "End date and time in YYYY-MM-DDTHH:MM:SSZ format."
+msgstr "วันที่และเวลาสิ้นสุดในรูปแบบ YYYY-MM-DDTHH:MM:SSZ"
+
+#: integrated_channels/integrated_channel/management/commands/transmit_subsection_learner_data.py:23
+msgid ""
+"\n"
+"    Transmit Enterprise learner assessment level reporting data for the given EnterpriseCustomer.\n"
+"    "
+msgstr ""
+"\n"
+"ส่งข้อมูลการรายงานระดับการประเมินผู้เรียน Enterprise สำหรับ EnterpriseCustomer ที่กำหนด\n"
+"    "
+
+#: integrated_channels/integrated_channel/models.py:115
+msgid "A configuration nickname."
+msgstr "ชื่อเล่นการกำหนดค่า"
+
+#: integrated_channels/integrated_channel/models.py:122
+#: integrated_channels/xapi/models.py:30
+msgid "Enterprise Customer associated with the configuration."
+msgstr "ลูกค้าองค์กรที่เกี่ยวข้องกับการกำหนดค่า"
+
+#: integrated_channels/integrated_channel/models.py:130
+msgid "If provided, will be used as IDP slug to locate remote id for learners"
+msgstr "หากมีให้ จะใช้เป็นทาก IDP เพื่อค้นหารหัสระยะไกลสำหรับผู้เรียน"
+
+#: integrated_channels/integrated_channel/models.py:136
+#: integrated_channels/xapi/models.py:40
+msgid "Is this configuration active?"
+msgstr "การกำหนดค่านี้ใช้งานอยู่หรือไม่"
+
+#: integrated_channels/integrated_channel/models.py:143
+msgid "Is this configuration in dry-run mode? (experimental)"
+msgstr "การกำหนดค่านี้อยู่ในโหมดทดลองรันหรือไม่ (ทดลอง)"
+
+#: integrated_channels/integrated_channel/models.py:150
+msgid "Displays course price"
+msgstr "แสดงราคาหลักสูตร"
+
+#: integrated_channels/integrated_channel/models.py:162
+msgid ""
+"Enterprise channel worker username to get JWT tokens for authenticating LMS "
+"APIs."
+msgstr ""
+"ชื่อผู้ใช้ของผู้ปฏิบัติงานช่องทางองค์กรเพื่อรับโทเค็น JWT "
+"สำหรับการตรวจสอบสิทธิ์ LMS API"
+
+#: integrated_channels/integrated_channel/models.py:168
+msgid ""
+"A comma-separated list of catalog UUIDs to transmit. If blank, all customer "
+"catalogs will be transmitted. If there are overlapping courses in the "
+"customer catalogs, the overlapping course metadata will be selected from the"
+" newest catalog."
+msgstr ""
+"รายการ UUID ของแค็ตตาล็อกที่จะส่งโดยคั่นด้วยเครื่องหมายจุลภาค หากเว้นว่างไว้"
+" แค็ตตาล็อกลูกค้าทั้งหมดจะถูกส่งไป "
+"หากมีหลักสูตรที่ทับซ้อนกันในแค็ตตาล็อกลูกค้า "
+"ข้อมูลเมตาของหลักสูตรที่ทับซ้อนกันจะถูกเลือกจากแค็ตตาล็อกใหม่ล่าสุด"
+
+#: integrated_channels/integrated_channel/models.py:176
+msgid ""
+"When set to True, the configured customer will no longer receive learner "
+"data transmissions, both scheduled and signal based"
+msgstr ""
+"เมื่อตั้งค่าเป็น True "
+"ลูกค้าที่กำหนดค่าจะไม่ได้รับการส่งข้อมูลของผู้เรียนอีกต่อไป "
+"ทั้งตามกำหนดการและตามสัญญาณ"
+
+#: integrated_channels/integrated_channel/models.py:537
+#: integrated_channels/integrated_channel/models.py:718
+msgid "Data pertaining to the transmissions API request response."
+msgstr "ข้อมูลที่เกี่ยวข้องกับการตอบสนองคำขอ API การส่งข้อมูล"
+
+#: integrated_channels/moodle/admin/__init__.py:31
+msgid "Cannot set both a Username/Password and Token"
+msgstr "ไม่สามารถกำหนดทั้ง Username/Password และ Token ได้"
+
+#: integrated_channels/moodle/admin/__init__.py:33
+msgid "Must set both a Username and Password, not just one"
+msgstr "ต้องตั้งค่าทั้ง Username และ Password ไม่ใช่เพียงอันเดียว"
+
+#: integrated_channels/moodle/models.py:38
+msgid "The base URL used for API requests to Moodle"
+msgstr "URL พื้นฐานที่ใช้สำหรับคำขอ API ไปยัง Moodle"
+
+#: integrated_channels/moodle/models.py:46
+msgid "The short name for the Moodle webservice."
+msgstr "ชื่อย่อของบริการเว็บ Moodle"
+
+#: integrated_channels/moodle/models.py:55
+msgid "The category ID for what edX courses should be associated with."
+msgstr "รหัสหมวดหมู่ของหลักสูตร edX ที่ควรเชื่อมโยงด้วย"
+
+#: integrated_channels/moodle/models.py:64
+msgid ""
+"The encrypted API user's username used to obtain new tokens. It will be "
+"encrypted when stored in the database."
+msgstr ""
+"ชื่อผู้ใช้ API ของผู้ใช้ที่เข้ารหัสซึ่งใช้เพื่อรับโทเค็นใหม่ "
+"มันจะถูกเข้ารหัสเมื่อเก็บไว้ในฐานข้อมูล"
+
+#: integrated_channels/moodle/models.py:98
+msgid ""
+"The encrypted API user's password used to obtain new tokens. It will be "
+"encrypted when stored in the database."
+msgstr ""
+"รหัสผ่านของผู้ใช้ API ที่เข้ารหัสซึ่งใช้เพื่อรับโทเค็นใหม่ "
+"มันจะถูกเข้ารหัสเมื่อเก็บไว้ในฐานข้อมูล"
+
+#: integrated_channels/moodle/models.py:132
+msgid ""
+"The encrypted API user's token used to obtain new tokens. It will be "
+"encrypted when stored in the database."
+msgstr ""
+"โทเค็นของผู้ใช้ API ที่เข้ารหัสซึ่งใช้เพื่อรับโทเค็นใหม่ "
+"มันจะถูกเข้ารหัสเมื่อเก็บไว้ในฐานข้อมูล"
+
+#: integrated_channels/moodle/models.py:169
+msgid "The maximum grade points for the courses. Default: 100"
+msgstr "คะแนนเกรดสูงสุดสำหรับหลักสูตร ค่าเริ่มต้น: 100"
+
+#: integrated_channels/moodle/models.py:177
+msgid "The name for the grade assigment created for the grade integration."
+msgstr "ชื่อของการมอบหมายเกรดที่สร้างขึ้นสำหรับการผสานรวมเกรด"
+
+#: integrated_channels/moodle/models.py:182
+msgid ""
+"When set to True, the configured customer will receive learner data "
+"transmissions, for incomplete courses as well"
+msgstr ""
+"เมื่อตั้งค่าเป็น True "
+"ลูกค้าที่กำหนดค่าไว้จะได้รับการส่งข้อมูลผู้เรียนสำหรับหลักสูตรที่ไม่สมบูรณ์เช่นกัน"
+
+#: integrated_channels/sap_success_factors/exporters/content_metadata.py:223
+#: integrated_channels/sap_success_factors/exporters/content_metadata.py:298
+#: enterprise/views.py:1608
+msgid "Starts"
+msgstr "เริ่ม"
+
+#: integrated_channels/sap_success_factors/exporters/content_metadata.py:228
+msgid "Enrollment Closed"
+msgstr "ปิดรับสมัครแล้ว"
+
+#: integrated_channels/sap_success_factors/exporters/content_metadata.py:307
+msgid "Ends"
+msgstr "สิ้นสุด"
+
+#: integrated_channels/sap_success_factors/models.py:84
+msgid ""
+"The encrypted OAuth client identifier. It will be encrypted when stored in "
+"the database."
+msgstr ""
+"รหัสประจำตัวไคลเอนต์ OAuth ที่เข้ารหัส จะถูกเข้ารหัสเมื่อจัดเก็บในฐานข้อมูล"
+
+#: integrated_channels/sap_success_factors/models.py:117
+msgid "Base URL of success factors API."
+msgstr "URL พื้นฐานของ API ปัจจัยแห่งความสำเร็จ"
+
+#: integrated_channels/sap_success_factors/models.py:124
+msgid "Success factors company identifier."
+msgstr "ตัวระบุบริษัทปัจจัยแห่งความสำเร็จ"
+
+#: integrated_channels/sap_success_factors/models.py:131
+msgid "Success factors user identifier."
+msgstr "ตัวระบุผู้ใช้ปัจจัยแห่งความสำเร็จ"
+
+#: integrated_channels/sap_success_factors/models.py:140
+msgid ""
+"The encrypted OAuth client secret. It will be encrypted when stored in the "
+"database."
+msgstr ""
+"ความลับไคลเอนต์ OAuth ที่เข้ารหัส จะถูกเข้ารหัสเมื่อจัดเก็บในฐานข้อมูล"
+
+#: integrated_channels/sap_success_factors/models.py:173
+msgid "Type of SAP User (admin or user)."
+msgstr "ประเภทของผู้ใช้ SAP (ผู้ดูแลระบบหรือผู้ใช้)"
+
+#: integrated_channels/sap_success_factors/models.py:179
+msgid "A comma-separated list of additional locales."
+msgstr "รายการสถานที่เพิ่มเติมที่คั่นด้วยเครื่องหมายจุลภาค"
+
+#: integrated_channels/sap_success_factors/models.py:183
+msgid "Transmit Total Hours"
+msgstr "ส่งชั่วโมงทั้งหมด"
+
+#: integrated_channels/sap_success_factors/models.py:184
+msgid "Include totalHours in the transmitted completion data"
+msgstr "รวม TotalHours ในข้อมูลความสำเร็จที่ส่ง"
+
+#: integrated_channels/sap_success_factors/models.py:189
+msgid ""
+"When set to True, the integration will use the generic edX service user "
+"('sapsf_user_id') defined in the SAP Customer Configuration for course "
+"completion."
+msgstr ""
+"เมื่อตั้งค่าเป็น True การรวมจะใช้ผู้ใช้บริการ edX ทั่วไป "
+"(&#39;sapsf_user_id&#39;) ที่กำหนดไว้ใน SAP Customer Configuration "
+"เพื่อการจบหลักสูตร"
+
+#: integrated_channels/xapi/models.py:33
+msgid "Version of xAPI."
+msgstr "เวอร์ชันของ xAPI"
+
+#: integrated_channels/xapi/models.py:34
+msgid "URL of the LRS."
+msgstr "URL ของ LRS"
+
+#: integrated_channels/xapi/models.py:35
+msgid "Key of xAPI LRS."
+msgstr "คีย์ของ xAPI LRS"
+
+#: integrated_channels/xapi/models.py:36
+msgid "secret of xAPI LRS."
+msgstr "ความลับของ xAPI LRS"
+
+#: enterprise/admin/__init__.py:712
+msgid ""
+"Preview the HTML template rendered in the context of a course enrollment."
+msgstr "ดูตัวอย่างเทมเพลต HTML ที่แสดงผลในบริบทของการลงทะเบียนหลักสูตร"
+
+#: enterprise/admin/__init__.py:725
+msgid ""
+"Preview the HTML template rendered in the context of a program enrollment."
+msgstr "ดูตัวอย่างเทมเพลต HTML ที่แสดงผลในบริบทของการลงทะเบียนโปรแกรม"
+
+#: enterprise/admin/forms.py:52
+msgid "To add a single learner, enter an email address or username."
+msgstr "หากต้องการเพิ่มผู้เรียนเพียงคนเดียว ให้ป้อนที่อยู่อีเมลหรือชื่อผู้ใช้"
+
+#: enterprise/admin/forms.py:56
+msgid ""
+"To add multiple learners, upload a .csv file that contains a column of email"
+" addresses."
+msgstr ""
+"หากต้องการเพิ่มผู้เรียนหลายคน ให้อัปโหลดไฟล์ .csv ที่มีคอลัมน์ที่อยู่อีเมล"
+
+#: enterprise/admin/forms.py:61
+msgid ""
+"The .csv file must have a column of email addresses, indicated by the "
+"heading 'email' in the first row. Optionally, the .csv file may contain a "
+"column of course run keys, indicated by the heading 'course_id' in the first"
+" row, to enroll learners in multiple courses."
+msgstr ""
+"ไฟล์ .csv ต้องมีคอลัมน์ที่อยู่อีเมล ซึ่งระบุด้วยหัวข้อ &#39;อีเมล&#39; "
+"ในแถวแรก อีกทางเลือกหนึ่ง ไฟล์ .csv อาจมีคอลัมน์คีย์การเรียกใช้หลักสูตร "
+"ซึ่งระบุโดยหัวข้อ &#39;course_id&#39; ในแถวแรก "
+"เพื่อลงทะเบียนผู้เรียนในหลายหลักสูตร"
+
+#: enterprise/admin/forms.py:68
+msgid "Enroll these learners in this course"
+msgstr "ลงทะเบียนผู้เรียนเหล่านี้ในหลักสูตรนี้"
+
+#: enterprise/admin/forms.py:69
+msgid "To enroll learners in a course, enter a course ID."
+msgstr "หากต้องการลงทะเบียนผู้เรียนในหลักสูตร ให้ป้อนรหัสหลักสูตร"
+
+#: enterprise/admin/forms.py:72
+msgid "Course enrollment track"
+msgstr "ติดตามการลงทะเบียนหลักสูตร"
+
+#: enterprise/admin/forms.py:74 enterprise/api/v1/serializers.py:1642
+msgid "Audit"
+msgstr "ตรวจสอบหลักสูตรนี้"
+
+#: enterprise/admin/forms.py:75 enterprise/api/v1/serializers.py:1643
+msgid "Verified"
+msgstr "ตรวจสอบแล้ว"
+
+#: enterprise/admin/forms.py:76 enterprise/api/v1/serializers.py:1644
+msgid "Professional Education"
+msgstr "การศึกษาวิชาชีพ"
+
+#: enterprise/admin/forms.py:77 enterprise/api/v1/serializers.py:1645
+msgid "Professional Education (no ID)"
+msgstr "การศึกษาวิชาชีพ (ไม่มี ID)"
+
+#: enterprise/admin/forms.py:78 enterprise/api/v1/serializers.py:1646
+msgid "Credit"
+msgstr "หน่วยกิต"
+
+#: enterprise/admin/forms.py:79 enterprise/api/v1/serializers.py:1647
+msgid "Honor"
+msgstr "เป็นเกียรติ"
+
+#: enterprise/admin/forms.py:80 enterprise/api/v1/serializers.py:1648
+msgid "Unpaid Executive Education"
+msgstr "การศึกษาสำหรับผู้บริหารที่ไม่ได้รับค่าตอบแทน"
+
+#: enterprise/admin/forms.py:83
+msgid "Reason for manual enrollment"
+msgstr "เหตุผลในการลงทะเบียนด้วยตนเอง"
+
+#: enterprise/admin/forms.py:84
+msgid "Salesforce Opportunity ID"
+msgstr "รหัสโอกาสของ Salesforce"
+
+#: enterprise/admin/forms.py:86
+msgid "Discount percentage for manual enrollment"
+msgstr "เปอร์เซ็นต์ส่วนลดสำหรับการลงทะเบียนด้วยตนเอง"
+
+#: enterprise/admin/forms.py:87
+msgid "Discount percentage should be from 0 to 100"
+msgstr "เปอร์เซ็นต์ส่วนลดควรอยู่ระหว่าง 0 ถึง 100"
+
+#: enterprise/admin/forms.py:102
+msgid "Notify learners of enrollment"
+msgstr "แจ้งผู้เรียนที่ลงทะเบียนเรียน"
+
+#: enterprise/admin/forms.py:104
+msgid "Send email"
+msgstr "ส่งอีเมล"
+
+#: enterprise/admin/forms.py:105
+msgid "Do not notify"
+msgstr "ไม่ต้องแจ้งให้ทราบ"
+
+#: enterprise/admin/forms.py:310
+msgid "Email/Username"
+msgstr "อีเมล์/ชื่อผู้ใช้"
+
+#: enterprise/admin/forms.py:311
+msgid "Enter an email address or username."
+msgstr "ป้อนที่อยู่อีเมลหรือชื่อผู้ใช้"
+
+#: enterprise/admin/forms.py:315
+msgid "Course"
+msgstr "หลักสูตร"
+
+#: enterprise/admin/forms.py:316
+msgid "Enter the course run key."
+msgstr "ป้อนคีย์การรันหลักสูตร"
+
+#: enterprise/admin/forms.py:436
+msgid "Preview"
+msgstr "แสดงตัวอย่าง"
+
+#: enterprise/admin/forms.py:437
+msgid "Hold Ctrl when clicking on button to open Preview in new tab"
+msgstr "กด Ctrl ค้างไว้เมื่อคลิกที่ปุ่มเพื่อเปิดดูตัวอย่างในแท็บใหม่"
+
+#: enterprise/admin/forms.py:500
+msgid "Identity Provider"
+msgstr "ผู้ให้บริการข้อมูลประจำตัว"
+
+#: enterprise/admin/forms.py:524
+msgid ""
+"The specified Identity Provider does not exist. For more information, "
+"contact a system administrator."
+msgstr ""
+"ไม่มีผู้ให้บริการข้อมูลประจำตัวที่ระบุ สำหรับข้อมูลเพิ่มเติม "
+"โปรดติดต่อผู้ดูแลระบบ"
+
+#: enterprise/admin/forms.py:535
+#, python-brace-format
+msgid ""
+"The site for the selected identity provider ({identity_provider_site}) does "
+"not match the site for this enterprise customer "
+"({enterprise_customer_site}). To correct this problem, select a site that "
+"has a domain of '{identity_provider_site}', or update the identity provider "
+"to '{enterprise_customer_site}'."
+msgstr ""
+"ไซต์สำหรับผู้ให้บริการข้อมูลประจำตัวที่เลือก ( {identity_provider_site} ) "
+"ไม่ตรงกับไซต์สำหรับลูกค้าองค์กรรายนี้ ( {enterprise_customer_site} ) "
+"เมื่อต้องการแก้ไขปัญหานี้ ให้เลือกไซต์ที่มีโดเมน &#39; "
+"{identity_provider_site} &#39; หรืออัปเดตผู้ให้บริการข้อมูลประจำตัวเป็น "
+"&#39; {enterprise_customer_site} &#39;"
+
+#: enterprise/admin/forms.py:613
+#, python-brace-format
+msgid ""
+"\"{data_type}\" data type is not supported for enterprise customer "
+"\"{enterprise_customer.name}\". Please select a different data type."
+msgstr ""
+"ไม่รองรับประเภทข้อมูล &quot;{data_type}&quot; สำหรับลูกค้าองค์กร "
+"&quot;{enterprise_customer.name}&quot; โปรดเลือกประเภทข้อมูลอื่น"
+
+#: enterprise/admin/forms.py:630
+#, python-brace-format
+msgid ""
+"These catalogs for reporting do not match enterprisecustomer "
+"{enterprise_customer}: {invalid_catalogs}"
+msgstr ""
+"แค็ตตาล็อกเหล่านี้สำหรับการรายงานไม่ตรงกับลูกค้าองค์กร {enterprise_customer}"
+" : {invalid_catalogs}"
+
+#: enterprise/admin/forms.py:654
+msgid "Enter enterprise channel worker username."
+msgstr "ป้อนชื่อผู้ใช้ของผู้ปฏิบัติงานช่องทางองค์กร"
+
+#: enterprise/admin/forms.py:723
+msgid ""
+"User specified is not linked to an active Enterprise Customer. Select "
+"`Applies to all contexts` or choose a different user."
+msgstr ""
+"ผู้ใช้ที่ระบุไม่ได้เชื่อมโยงกับลูกค้าองค์กรที่ใช้งานอยู่ เลือก "
+"&quot;ใช้กับทุกบริบท&quot; หรือเลือกผู้ใช้รายอื่น"
+
+#: enterprise/admin/forms.py:783
+msgid ""
+"Please select different date range. There is another notification scheduled "
+"in this date range."
+msgstr "โปรดเลือกช่วงวันที่อื่น มีการแจ้งเตือนอื่นที่กำหนดไว้ในช่วงวันที่นี้"
+
+#: enterprise/admin/views.py:238
+msgid "Successfully requested the Data Sharing consent from learner."
+msgstr "ขอความยินยอมในการแชร์ข้อมูลจากผู้เรียนสำเร็จแล้ว"
+
+#: enterprise/admin/views.py:478
+#, python-brace-format
+msgid "{count} new learner was added to {enterprise_customer_name}."
+msgid_plural "{count} new learners were added to {enterprise_customer_name}."
+msgstr[0] "{count} มีการเพิ่มผู้เรียนใหม่ใน {enterprise_customer_name}"
+
+#: enterprise/admin/views.py:492
+#, python-brace-format
+msgid ""
+"The following learners were already associated with this Enterprise "
+"Customer: {list_of_emails}"
+msgstr "ผู้เรียนต่อไปนี้เชื่อมโยงกับลูกค้าองค์กรรายนี้แล้ว: {list_of_emails}"
+
+#: enterprise/admin/views.py:502
+#, python-brace-format
+msgid ""
+"The following learners are already associated with another Enterprise "
+"Customer. These learners were not added to {enterprise_customer_name}: "
+"{list_of_emails}"
+msgstr ""
+"ผู้เรียนต่อไปนี้เชื่อมโยงกับลูกค้าองค์กรรายอื่นแล้ว "
+"ผู้เรียนเหล่านี้ไม่ได้ถูกเพิ่มใน {enterprise_customer_name} : "
+"{list_of_emails}"
+
+#: enterprise/admin/views.py:514
+#, python-brace-format
+msgid ""
+"The following duplicate email addresses were not added: {list_of_emails}"
+msgstr "ไม่ได้เพิ่มที่อยู่อีเมลที่ซ้ำกันต่อไปนี้: {list_of_emails}"
+
+#: enterprise/admin/views.py:557
+#, python-brace-format
+msgid "Error at line {line}: {message}\n"
+msgstr "เกิดข้อผิดพลาดที่บรรทัด {line} : {message}\n"
+
+#: enterprise/admin/views.py:632
+#, python-brace-format
+msgid "{enrolled_count} learner was enrolled in {enrolled_in}."
+msgid_plural "{enrolled_count} learners were enrolled in {enrolled_in}."
+msgstr[0] "{enrolled_count} ผู้เรียนได้รับการลงทะเบียนใน {enrolled_in}"
+
+#: enterprise/admin/views.py:657
+#, python-brace-format
+msgid ""
+"The following learners could not be enrolled in {enrolled_in}: {user_list}"
+msgstr "ผู้เรียนต่อไปนี้ไม่สามารถลงทะเบียนใน {enrolled_in} : {user_list}"
+
+#: enterprise/admin/views.py:680
+#, python-brace-format
+msgid ""
+"The following learners do not have an account on {platform_name}. They have "
+"not been enrolled in {enrolled_in}. When these learners create an account, "
+"they will be enrolled automatically: {pending_email_list}"
+msgstr ""
+"ผู้เรียนต่อไปนี้ไม่มีบัญชีบน {platform_name} พวกเขาไม่ได้ลงทะเบียนใน "
+"{enrolled_in} เมื่อผู้เรียนเหล่านี้สร้างบัญชี "
+"พวกเขาจะถูกลงทะเบียนโดยอัตโนมัติ: {pending_email_list}"
+
+#: enterprise/admin/views.py:919
+#, python-brace-format
+msgid "Email {email} is not associated with Enterprise Customer {ec_name}"
+msgstr "อีเมล {email} ไม่เกี่ยวข้องกับลูกค้าองค์กร {ec_name}"
+
+#: enterprise/admin/views.py:983
+msgid ""
+"Successfully written the \"Auth org id\" field for this enterprise customer."
+msgstr "เขียนช่อง &quot;Auth org id&quot; สำหรับลูกค้าองค์กรรายนี้สำเร็จแล้ว"
+
+#: enterprise/api/utils.py:357
+#, python-brace-format
+msgid ""
+"{token_email} from {token_enterprise_name} has requested {token_number_codes} additional codes. Please reach out to them.\n"
+"Additional Notes:\n"
+"{token_notes}."
+msgstr ""
+"{token_email} จาก {token_enterprise_name} ได้ขอรหัสเพิ่มเติม {token_number_codes} โปรดติดต่อพวกเขา\n"
+" หมายเหตุเพิ่มเติม:\n"
+" {token_notes} ."
